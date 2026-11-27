@@ -2,6 +2,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
+import { seoRedirects } from './plugins/seo-redirects';
 
 const SITE_TITLE = 'Pregnancy Pal Docs';
 const SITE_TAGLINE =
@@ -29,7 +30,9 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
 
-  trailingSlash: false,
+  // Every page is `<route>/index.html`: GitHub Pages then 301s `/x` to `/x/`. With `false` it served `x.html` and
+  // 404ed every slashed link (`/docs/white-label/`, pregnancy-pal-docs#1, SA-P26).
+  trailingSlash: true,
 
   i18n: {
     defaultLocale: 'en',
@@ -57,6 +60,8 @@ const config: Config = {
             '**/*.test.{js,jsx,ts,tsx}',
             '**/__tests__/**',
             'MANUAL-TASKS.md',
+            // docs/search-consoles/ is the fleet's fixed-path record of search-console work, never a page.
+            'search-consoles/**',
           ],
           editUrl: `${REPO_URL}/edit/main/`,
           showLastUpdateAuthor: true,
@@ -84,6 +89,8 @@ const config: Config = {
       {
         // Addresses from the old docs, so nothing already indexed or bookmarked breaks.
         redirects: [
+          // The retired tag pages, re-checked after every build by plugins/seo-contract.ts.
+          ...seoRedirects(__dirname),
         { from: '/docs/about/credits', to: '/docs/intro' },
         { from: '/docs/about/glossary', to: '/docs/intro' },
         { from: '/docs/features/account/data-export', to: '/docs/account/your-data' },

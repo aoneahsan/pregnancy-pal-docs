@@ -1,6 +1,7 @@
 {
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
+    "allowImportingTsExtensions": true,
     "ignoreDeprecations": "6.0",
     "baseUrl": ".",
     "paths": {

@@ -2,7 +2,6 @@
 title: "Questions about licensing Pregnancy Pal"
 description: "Short answers about white-label licences of Pregnancy Pal: source code, other buyers, iOS, updates, custom work and approvals."
 sidebar_position: 6
-tags: [white-label, faq]
 last_update:
   date: 2026-11-13
 ---

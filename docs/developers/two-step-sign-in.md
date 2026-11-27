@@ -1,7 +1,6 @@
 ---
 title: "Two-step sign-in"
 description: "Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 7 days, a lost phone, and what support can and can't do."
-tags: [developers]
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

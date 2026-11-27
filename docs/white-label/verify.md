@@ -2,7 +2,6 @@
 title: "Verifying a Pregnancy Pal licence"
 description: "How anyone can check a Pregnancy Pal white-label licence by its key or by the domain a deployment runs on, and what each answer means."
 sidebar_position: 5
-tags: [white-label, verify, licence]
 last_update:
   date: 2026-11-13
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Access keys"
 description: "Make a Pregnancy Pal access key that reads, changes or deletes only the parts of your record you tick, show it again, replace it with a day's overlap, or remove it."
-tags: [developers]
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

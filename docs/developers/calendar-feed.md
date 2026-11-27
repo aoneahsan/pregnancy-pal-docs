@@ -1,7 +1,6 @@
 ---
 title: "Calendar feed"
 description: "Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or the names in your record."
-tags: [developers]
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

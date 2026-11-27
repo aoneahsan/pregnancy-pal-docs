@@ -1,7 +1,6 @@
 ---
 title: "The Pregnancy Pal API"
 description: "The Pregnancy Pal REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits, and a curl example for every part of your record."
-tags: [developers]
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

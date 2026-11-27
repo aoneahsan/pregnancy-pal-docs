@@ -2,7 +2,6 @@
 title: "White-label and licensing"
 description: "How an organization can run Pregnancy Pal under its own name and domain, or buy it outright, and where the prices and the licence terms live."
 sidebar_position: 1
-tags: [white-label, licence, organizations]
 last_update:
   date: 2026-11-13
 ---

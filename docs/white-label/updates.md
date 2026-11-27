@@ -2,7 +2,6 @@
 title: "White-label updates and renewals"
 description: "The six months of updates every Pregnancy Pal licence and buyout includes, what counts as an update, and how renewing works."
 sidebar_position: 4
-tags: [white-label, updates, renewal]
 last_update:
   date: 2026-11-13
 ---

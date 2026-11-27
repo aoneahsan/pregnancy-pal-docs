@@ -2,7 +2,6 @@
 title: "Setting up a white-label deployment"
 description: "The steps from paying for a Pregnancy Pal licence to a live deployment on your own domain, with your name, logo and colours."
 sidebar_position: 3
-tags: [white-label, setup, domain]
 last_update:
   date: 2026-11-13
 ---

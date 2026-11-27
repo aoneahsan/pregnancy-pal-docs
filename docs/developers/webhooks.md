@@ -1,7 +1,6 @@
 ---
 title: "Webhooks"
 description: "Pregnancy Pal webhooks: every event and the short payload it sends, the optional payload with what was written, Standard Webhooks verification in Node and Python, retries, and turning an address off."
-tags: [developers]
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood
