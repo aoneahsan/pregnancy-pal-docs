@@ -5,7 +5,10 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## pregnancy-pal-docs#1 — URL-level indexing + AEO fix list · 2026-11-27 · commit: see `git log -- docs/search-consoles/fix-log.md`
 
-Status: boxes 1, 5 and 6 fixed (live proof below once published); 2, 3 and 7 Pending; 4 answered by owner law.
+Status: boxes 1, 5 and 6 live-verified, google-pending (commit `4a1bfce`, gh-pages `18d969f`, IndexNow 200); 2, 3 and 7
+Pending; 4 answered by owner law. Live 2026-11-27: `/docs/white-label` → 301 to `/docs/white-label/` (200, one
+slashed canonical); `/docs/tags/developers/` → refresh `/docs/developers/`; 0 unslashed URLs in `sitemap.xml`. Push
+output: `remote: Bypassed rule violations for refs/heads/main` (owner bypass of the repo ruleset).
 `yarn build` ends with `yarn seo:contract` (`plugins/seo-contract.ts`), which failed on a planted second meta
 description on `/docs/white-label/`, then passed. Rendered at 1440.
 
