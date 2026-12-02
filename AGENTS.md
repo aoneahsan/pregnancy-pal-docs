@@ -1,6 +1,6 @@
 # PregnancyPal Docs — Agent Instructions
 
-**Last Updated**: 2026-10-21. **Next routine context review**: 2026-11-20.
+**Last Updated**: 2026-12-02. **Next routine context review**: 2026-12-20.
 
 Public user documentation site for **PregnancyPal** (the maternal-wellness app). This repo is a public, indexable documentation surface for the product — the app's own source lives in a separate private repository.
 
@@ -12,12 +12,12 @@ Finish the real task fast + correctly FIRST; docs/trackers/sync are a footnote (
 
 This public docs repository is nested under `pregnancypal-root/` and is published by hand to GitHub Pages. It describes the rebuilt app (live 2026-11-07, Supabase); the words come from the app's own catalogues, and old addresses redirect through `plugin-client-redirects`; technical docs and links must remain factual. The workspace fleet tracker records the 30-day context pass and local build/browser verification.
 
-**Docs maintenance (2026-10-21):** Supported packages are current (no GitHub Actions: the site is built and published by hand); immutable install, typecheck, production build, and controlled Chrome desktop/mobile checks pass. Push to `main` deploys the verified build.
+**Docs maintenance (2026-12-02):** Supported packages are current (no GitHub Actions: the site is built and published by hand); immutable install, typecheck, production build, and controlled Chrome desktop/mobile checks pass. Push the verified build to `gh-pages` after `main`. See `docs/PACKAGES.md`.
 
 ## What this project is
 
 - **Type**: Documentation / knowledge-base site (Docusaurus 3).
-- **Stack**: Docusaurus `3.10.2` (preset-classic + theme-mermaid), React `19.3.x`, TypeScript `~6.0`, MDX 3, Yarn `4.18.1` (Berry, `node-modules` linker).
+- **Stack**: Docusaurus `3.10.2` (preset-classic + theme-mermaid), React `19.3.x`, TypeScript `~6.0`, MDX 3, Yarn `4.19.0` (Berry, `node-modules` linker).
 - **Live URL**: https://pregnancypal-docs.aoneahsan.com
 - **Documents the app**: https://pregnancypal.aoneahsan.com (Capacitor app id `com.aoneahsan.pregnancypal`).
 - **Deploy**: by hand. `yarn build`, then commit `build/` plus an empty `.nojekyll` to the `gh-pages` branch from a checkout in the workspace `temp/` and push it through remote `o` (`docusaurus deploy` needs a remote named `origin`, which the fleet doesn't use). No GitHub Actions. The custom domain is `pregnancypal-docs.aoneahsan.com`.
@@ -88,7 +88,7 @@ Three tiers, each tool ONLY for its tier — for the best, most reproducible dev
 ---
 
 ## Package Upgrades: Use `npm-check-updates`
-For dependency upgrades use `npx -y npm-check-updates -u && yarn install` (latest STABLE), NOT `yarn upgrade --latest`. Full rule in global `~/.claude/CLAUDE.md`. Last applied: 2026-10-21 (Docusaurus 3.10.2 / React 19.3 / TypeScript 6.0.3).
+For dependency upgrades use `npx -y npm-check-updates -u && yarn install` (latest STABLE), NOT `yarn upgrade --latest`. Full rule in global `~/.claude/CLAUDE.md`. Last applied: 2026-12-02 (Docusaurus 3.10.2 / React 19.3 / TypeScript 6.0.3; Node 26.14 / Yarn 4.19).
 
 ---
 

@@ -3,6 +3,7 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import { seoRedirects } from './plugins/seo-redirects';
+import noLocalPaths from './plugins/no-local-paths';
 
 const SITE_TITLE = 'Pregnancy Pal Docs';
 const SITE_TAGLINE =
@@ -60,6 +61,7 @@ const config: Config = {
             '**/*.test.{js,jsx,ts,tsx}',
             '**/__tests__/**',
             'MANUAL-TASKS.md',
+            'PACKAGES.md',
             // docs/search-consoles/ is the fleet's fixed-path record of search-console work, never a page.
             'search-consoles/**',
           ],
@@ -84,6 +86,7 @@ const config: Config = {
   ],
 
   plugins: [
+    noLocalPaths,
     [
       '@docusaurus/plugin-client-redirects',
       {
