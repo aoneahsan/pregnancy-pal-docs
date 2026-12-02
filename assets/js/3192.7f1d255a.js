@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkpregnancy_pal_docs=globalThis.webpackChunkpregnancy_pal_docs||[]).push([[3192],{3192(c,e,a){a.d(e,{createArchitectureServices:()=>r.S});var r=a(4549);a(184)}}]);
