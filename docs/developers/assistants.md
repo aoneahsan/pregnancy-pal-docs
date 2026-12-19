@@ -1,5 +1,5 @@
 ---
-title: "Assistants: Claude, ChatGPT, Claude Code and Cursor"
+title: "Assistants: Claude, ChatGPT and Cursor"
 description: "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it."
 last_update:
   date: 2026-11-21

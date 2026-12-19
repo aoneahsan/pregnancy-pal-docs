@@ -1,45 +1,45 @@
 ---
 title: "Moving from Nurture by Glow to Pregnancy Pal"
-description: "How Nurture by Glow and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+description: "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked November 7, 2026."
 sidebar_position: 8
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Nurture by Glow to Pregnancy Pal
 
-A pregnancy app from Glow with week-by-week tracking, a contraction timer and a community of moms. Last checked November 7, 2026.
+Nurture is Glow's pregnancy app. Its App Store page talks about three things: your pregnancy week by week, a contraction timer, and a community of moms. It's a short list, so this is a short comparison. We last checked that page on November 7, 2026.
 
-## How they differ
+## The three things Nurture lists
 
 | What you might need | Nurture by Glow | Pregnancy Pal |
 | --- | --- | --- |
-| Period and cycle tracking | Not stated on the pages we checked | Yes |
 | Week-by-week pregnancy | Yes | Yes |
-| Kick counter | Not stated on the pages we checked | Yes |
 | Contraction timer | Yes | Yes |
-| Medication reminders | Not stated on the pages we checked | Yes: Reminders on Android |
-| A report for your doctor | Not stated on the pages we checked | Yes: On Plus and Family |
-| Sharing with a partner | Not stated on the pages we checked | Yes: On Family |
-| Baby tracking after birth | Not stated on the pages we checked | Yes |
-| Community | Yes | Yes |
-| Export your data | Not stated on the pages we checked | Yes |
-| Works in a web browser | Not stated on the pages we checked | Yes |
-| iPhone app | Yes | No |
+| Community | Yes, a large one | Yes, small rooms by stage |
+| iPhone app | Yes | No. Use Safari |
 
-Choose Nurture if a large community of moms is what you’re after, on iPhone.
+The communities won't feel the same. Ours are small, you can read without posting, and you can report or block anyone. [How the rooms work](../community.md).
 
-Choose Pregnancy Pal if you want kick counts, medication reminders, a partner and a report for visits, and to keep the record going once the baby’s here.
+## Everything its page leaves out
 
-## How to move across
+It doesn't mention a kick counter, medication reminders, a report for your doctor, sharing with a partner, tracking for the baby, period tracking, exporting your data or using it in a browser. Nurture may have some of these and not say so there.
 
-There's no automatic import from Nurture by Glow, so nothing here pretends to bring your history over.
+Pregnancy Pal has all eight in one record. The report needs Plus, and the partner seat needs Family.
 
-1. Before you leave Nurture by Glow, check what it lets you download, and keep that file.
-2. [Sign in to Pregnancy Pal](https://pregnancypal.aoneahsan.com/auth) with Google and set your dates.
-3. Add your next visit and any medicine you're taking. Start logging from today.
-4. If you want your partner to see part of it, [invite them](../record/partner.md).
+## Before you close your Nurture account
 
-Prices and our own plans are side by side on the [Nurture by Glow compare page](https://pregnancypal.aoneahsan.com/compare/nurture).
+1. Tell the people you talk to there that you're going. Nothing from a community can be moved.
+2. Note your due date and anything you've logged that your doctor has asked about.
+3. Check whether you're paying for Glow Premium and, if you are, cancel it wherever you bought it. Deleting an app doesn't usually end a subscription.
+4. [Sign in](https://pregnancypal.aoneahsan.com/auth) to Pregnancy Pal, set your stage and dates, and join the room for your stage when you feel like it.
+
+## What Glow Premium costs
+
+The page lists it at $15.99, $29.99, $35.99 and $59.99, with no word on how long each one lasts. Pregnancy Pal charges by the month: Plus is $3.99 a month and Family is $6.99 a month.
+
+## If it's the people
+
+Stay if the people in it are why you open it. A record can't replace them. If you want somewhere to keep doses, kicks and visits as well, you can use Pregnancy Pal beside it. The wider table is on the [Nurture by Glow compare page](https://pregnancypal.aoneahsan.com/compare/nurture).
 
 Source: <a href="https://apps.apple.com/us/app/nurture-pregnancy-week-by-week/id882398397" target="_blank" rel="noopener noreferrer nofollow">Nurture by Glow on the App Store</a>.

@@ -2,6 +2,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
+import { PROJECT_PAGE_URL, publisherGraph } from './src/data/publisher';
 import { seoRedirects } from './plugins/seo-redirects';
 import noLocalPaths from './plugins/no-local-paths';
 
@@ -16,7 +17,7 @@ const REPO_URL = `${ORG_GITHUB}/pregnancy-pal-docs`;
 const AUTHOR_NAME = 'Ahsan Mahmood';
 const AUTHOR_URL = 'https://aoneahsan.com';
 const AUTHOR_EMAIL = 'aoneahsan@gmail.com';
-const AUTHOR_LINKEDIN = 'https://linkedin.com/in/aoneahsan';
+const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/aoneahsan';
 
 const config: Config = {
   title: SITE_TITLE,
@@ -184,68 +185,17 @@ const config: Config = {
     // Twitter card baseline
     { tagName: 'meta', attributes: { name: 'twitter:card', content: 'summary_large_image' } },
     { tagName: 'meta', attributes: { name: 'twitter:creator', content: '@aoneahsan' } },
-    // JSON-LD: WebSite
+    // The maker, the company, this site and the app, in one graph every page carries.
     {
       tagName: 'script',
       attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        name: 'Pregnancy Pal Documentation',
-        url: SITE_URL,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: `${SITE_URL}/search?q={search_term_string}`,
-          'query-input': 'required name=search_term_string',
-        },
-      }),
-    },
-    // JSON-LD: Organization (with Ahsan as author)
-    {
-      tagName: 'script',
-      attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: 'Pregnancy Pal',
-        url: APP_URL,
-        logo: `${SITE_URL}/img/logo.svg`,
-        founder: {
-          '@type': 'Person',
-          name: AUTHOR_NAME,
-          email: AUTHOR_EMAIL,
-          url: AUTHOR_URL,
-          sameAs: [AUTHOR_LINKEDIN, ORG_GITHUB, 'https://npmjs.com/~aoneahsan'],
-        },
-      }),
-    },
-    // JSON-LD: SoftwareApplication
-    {
-      tagName: 'script',
-      attributes: { type: 'application/ld+json' },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: 'Pregnancy Pal',
-        operatingSystem: 'Web, Android',
-        applicationCategory: 'HealthApplication',
-        url: APP_URL,
-        author: {
-          '@type': 'Person',
-          name: AUTHOR_NAME,
-          url: AUTHOR_URL,
-        },
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'USD',
-        },
-      }),
+      innerHTML: JSON.stringify(publisherGraph(SITE_URL)),
     },
   ],
 
   themeConfig: {
-    image: 'img/og-image.png',
+    // The app's own share image, 1200 by 630. This site has no raster image of its own.
+    image: `${APP_URL}/og/pregnancy-pal.png`,
     metadata: [
       { name: 'keywords', content: 'pregnancy record, period tracker, kick counter, contraction timer, medication reminders, visit report, baby tracker' },
     ],
@@ -309,6 +259,8 @@ const config: Config = {
         {
           title: 'Product',
           items: [
+            { label: 'Pregnancy Pal home', href: APP_URL },
+            { label: 'Plans and prices', href: `${APP_URL}/pricing` },
             { label: 'White-label', to: '/docs/white-label' },
             { label: 'Privacy', href: `${APP_URL}/privacy` },
             { label: 'Terms', href: `${APP_URL}/terms` },
@@ -317,16 +269,13 @@ const config: Config = {
         {
           title: 'Built by Ahsan Mahmood',
           items: [
+            { label: 'The Pregnancy Pal project page', href: PROJECT_PAGE_URL },
+            { label: 'More from Zaions', to: '/ecosystem' },
             { label: 'Portfolio', href: AUTHOR_URL },
             { label: 'LinkedIn', href: AUTHOR_LINKEDIN },
             { label: 'GitHub', href: ORG_GITHUB },
-            { label: 'NPM', href: 'https://npmjs.com/~aoneahsan' },
+            { label: 'NPM', href: 'https://www.npmjs.com/~aoneahsan' },
             { label: 'Email', href: `mailto:${AUTHOR_EMAIL}` },
-          ],
-        },
-        {
-          title: 'Support the project',
-          items: [
           ],
         },
       ],

@@ -1,45 +1,47 @@
 ---
 title: "Moving from What to Expect to Pregnancy Pal"
-description: "How What to Expect and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+description: "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked November 7, 2026."
 sidebar_position: 4
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from What to Expect to Pregnancy Pal
 
-The app from the What to Expect brand, from Everyday Health: week-by-week reading, a community and a free baby tracker. Last checked November 7, 2026.
+What to Expect is the app from the What to Expect brand, made by Everyday Health. You open it to read about the week you're in and to ask other people. You open Pregnancy Pal to write down what happened and find it again at an appointment. Those are different jobs, and some people will want both. What we say about it comes from its App Store page, last checked November 7, 2026.
 
-## How they differ
+## Reading, asking and recording
 
 | What you might need | What to Expect | Pregnancy Pal |
 | --- | --- | --- |
-| Period and cycle tracking | Not stated on the pages we checked | Yes |
 | Week-by-week pregnancy | Yes | Yes |
+| Community | Yes | Yes, rooms by stage |
 | Kick counter | Yes | Yes |
-| Contraction timer | Not stated on the pages we checked | Yes |
-| Medication reminders | Partly: You can log medications; reminders aren’t mentioned | Yes: Reminders on Android |
-| A report for your doctor | Not stated on the pages we checked | Yes: On Plus and Family |
-| Sharing with a partner | Not stated on the pages we checked | Yes: On Family |
+| Medication | You can log it. Reminders aren’t mentioned | You can log it, with reminders on Android |
 | Baby tracking after birth | Yes | Yes |
-| Community | Yes | Yes |
-| Export your data | Not stated on the pages we checked | Yes |
-| Works in a web browser | Not stated on the pages we checked | Yes |
-| iPhone app | Yes | No |
+| iPhone app | Yes | No. Use Safari |
 
-Choose What to Expect if you mostly want something to read each week and a big community to ask, free, on iPhone.
+Its page doesn't mention period tracking, a contraction timer, a report for your doctor, sharing with a partner, exporting your data or a web version. We've left those out of the table because silence on a store page isn't a no.
 
-Choose Pregnancy Pal if you need dose reminders, a report for your doctor and a partner who can see what you choose to share.
+## Using the two together
 
-## How to move across
+Nothing stops you. Read there, and record here. If you read something you want to ask about, open **Today** and write it as a question straight away. Questions go to the top of your [visit report](../record/visit-report.md), so it's in front of you when the doctor asks if there's anything else.
 
-There's no automatic import from What to Expect, so nothing here pretends to bring your history over.
+## Moving what you've logged
 
-1. Before you leave What to Expect, check what it lets you download, and keep that file.
-2. [Sign in to Pregnancy Pal](https://pregnancypal.aoneahsan.com/auth) with Google and set your dates.
-3. Add your next visit and any medicine you're taking. Start logging from today.
-4. If you want your partner to see part of it, [invite them](../record/partner.md).
+There's no import from What to Expect.
 
-Prices and our own plans are side by side on the [What to Expect compare page](https://pregnancypal.aoneahsan.com/compare/what-to-expect).
+1. If you've logged medicines there, open that list beside Pregnancy Pal and copy each one, checking the amount and the time against the label.
+2. [Sign in](https://pregnancypal.aoneahsan.com/auth) and set your due date. Your week is worked out from it.
+3. If you've been counting kicks, start counting here from your next session. Old counts don't need to come across.
+4. Set the reminders you want. They arrive on the Android app a few minutes either side of the time you pick. [More about medication](../record/medication.md).
+
+## Cost
+
+What to Expect is free to download, with no in-app purchases listed. Pregnancy Pal's Free plan covers periods, visits, medication, kicks and feeds. Plus is $3.99 a month and Family is $6.99 a month.
+
+## If reading is the point
+
+Stay with What to Expect if what you enjoy is the reading and a big community, on an iPhone. We keep our rooms small, and [posts that tell people to change their treatment come down](../community.md). Both apps are laid out on the [What to Expect compare page](https://pregnancypal.aoneahsan.com/compare/what-to-expect).
 
 Source: <a href="https://apps.apple.com/us/app/pregnancy-tracker-app-wte/id289560144" target="_blank" rel="noopener noreferrer nofollow">What to Expect on the App Store</a>.

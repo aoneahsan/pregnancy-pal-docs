@@ -105,7 +105,7 @@ Turning it on needs a sign-in from the last 10 minutes, with the six digits when
 
 ## Checking a delivery came from us
 
-Deliveries are signed the [Standard Webhooks](https://www.standardwebhooks.com/) way. Each carries three headers:
+Deliveries are signed the <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a> way. Each carries three headers:
 
 | Header | |
 |---|---|

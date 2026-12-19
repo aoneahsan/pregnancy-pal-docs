@@ -1,0 +1,193 @@
+[
+  {
+    "id": "rentparty",
+    "name": "Rent Party",
+    "liveUrl": "https://rentparty.aoneahsan.com",
+    "docsUrl": "https://rentparty-docs.aoneahsan.com",
+    "main": true,
+    "line": "Put the board away whenever you like. The deeds are where you left them when you come back."
+  },
+  {
+    "id": "lifewell",
+    "name": "LifeWell",
+    "liveUrl": "https://lifewell.aoneahsan.com",
+    "docsUrl": "https://lifewell-docs.aoneahsan.com",
+    "main": true,
+    "line": "Your people come first. The sections for health, mind and life stages are there only if you want them."
+  },
+  {
+    "id": "native-update",
+    "name": "Native Update",
+    "liveUrl": "https://nativeupdate.aoneahsan.com",
+    "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+    "main": true,
+    "line": "You can use the hosted service, or run your own server to the documented contract. It updates Capacitor apps over the air."
+  },
+  {
+    "id": "aoneahsan-portfolio",
+    "name": "Ahsan Mahmood",
+    "visitName": "aoneahsan.com",
+    "liveUrl": "https://aoneahsan.com",
+    "docsUrl": "https://docs.aoneahsan.com",
+    "main": true,
+    "line": "Ahsan Mahmood built Pregnancy Pal and wrote it down here. His own site lists nine services, each scoped on a call before he quotes.",
+    "person": true
+  },
+  {
+    "id": "labflow",
+    "name": "LabFlow",
+    "liveUrl": "https://labflow.aoneahsan.com",
+    "docsUrl": "https://labflow-docs.aoneahsan.com",
+    "main": true,
+    "line": "A lab’s results stay drafts until they’ve been validated. Orders, samples, billing and stock are in the same place."
+  },
+  {
+    "id": "video-controls-plus",
+    "name": "Video Controls Plus",
+    "liveUrl": "https://vcpeai.aoneahsan.com",
+    "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+    "main": true,
+    "line": "Works on HTML5 video, from a tenth of normal speed up to sixteen times, with sound up to 400%."
+  },
+  {
+    "id": "ztools",
+    "name": "ZTools",
+    "liveUrl": "https://ztools.zaions.com",
+    "docsUrl": "https://ztools-docs.zaions.com",
+    "main": true,
+    "line": "Every tool tells you where the work happens, in your own browser or on a server, so you know whether a file leaves your computer."
+  },
+  {
+    "id": "windowsweep",
+    "name": "windowsweep",
+    "liveUrl": "https://windowsweep.aoneahsan.com",
+    "main": true,
+    "line": "Its dry run removes nothing, and it names a path before touching it. For Windows, with npx or as a desktop app."
+  },
+  {
+    "id": "achat",
+    "name": "AchatAI",
+    "liveUrl": "https://achat.aoneahsan.com",
+    "docsUrl": "https://achat-docs.aoneahsan.com",
+    "main": true,
+    "line": "No account is needed for an anonymous room. With one, people reach you by username, invite link or QR code."
+  },
+  {
+    "id": "clearhire",
+    "name": "ClearHire",
+    "liveUrl": "https://clearhire.aoneahsan.com",
+    "docsUrl": "https://clearhire-docs.aoneahsan.com",
+    "main": true,
+    "line": "Nothing about where you’ve worked is public until you publish a profile or a resume link."
+  },
+  {
+    "id": "netcage",
+    "name": "NetCage",
+    "liveUrl": "https://netcage.aoneahsan.com",
+    "docsUrl": "https://netcage-docs.aoneahsan.com",
+    "main": true,
+    "line": "Cuts off only the Android apps you choose, on Wi-Fi, mobile data or both. A profile can do it on set days and times."
+  },
+  {
+    "id": "habitforge",
+    "name": "HabitForge",
+    "liveUrl": "https://habitforge.aoneahsan.com",
+    "docsUrl": "https://habitforge-docs.aoneahsan.com",
+    "main": true,
+    "line": "There’s a leaderboard, and you can leave it. The rope you build by checking in stays yours."
+  },
+  {
+    "id": "empora",
+    "name": "Empora",
+    "liveUrl": "https://empora.aoneahsan.com",
+    "docsUrl": "https://empora-docs.aoneahsan.com",
+    "main": true,
+    "line": "Modules you don’t need stay off. It’s one WordPress plugin for a WooCommerce shop, with a web dashboard for the licences."
+  },
+  {
+    "id": "trizlink",
+    "name": "Trizlink",
+    "liveUrl": "https://trizlink.com",
+    "docsUrl": "https://docs.trizlink.com",
+    "main": true,
+    "line": "It makes short links, QR codes and link-in-bio pages. It drafts social posts too, but doesn’t publish them yet."
+  },
+  {
+    "id": "callvault",
+    "name": "CallVault",
+    "liveUrl": "https://callvault.aoneahsan.com",
+    "docsUrl": "https://callvault-docs.aoneahsan.com",
+    "main": true,
+    "line": "Cloud backup is off until you turn it on, so recorded Android calls stay on the phone."
+  },
+  {
+    "id": "tilawah",
+    "name": "Tilawah",
+    "liveUrl": "https://tilawah.aoneahsan.com",
+    "main": true,
+    "line": "You can leave a lesson and come back to it. Tajweed and Tafseer are recorded; one-on-one recitation is live, and booked."
+  },
+  {
+    "id": "macleanup",
+    "name": "macleanup",
+    "liveUrl": "https://macleanup.aoneahsan.com",
+    "main": true,
+    "line": "Read which sections use the Trash and which delete for good before you run any of them. A dry run deletes nothing."
+  },
+  {
+    "id": "linux-cleanup",
+    "name": "linux-cleanup",
+    "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+    "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+    "main": true,
+    "line": "Scanning deletes nothing, and neither does the dry run. The real cleanup on your Linux computer comes after both."
+  },
+  {
+    "id": "waylock",
+    "name": "Waylock",
+    "liveUrl": "https://waylock.aoneahsan.com",
+    "docsUrl": "https://waylock-docs.aoneahsan.com",
+    "main": true,
+    "line": "There’s no public install of this one yet. It’s an Android app in internal testing that turns a list of stops into a route for Google Maps."
+  },
+  {
+    "id": "capacitor-auth-manager",
+    "name": "Capacitor Auth Manager",
+    "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
+    "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
+    "main": false,
+    "line": "Version 4 signs people in with Google and nothing else, on the web, Android and iOS. Firebase isn’t required."
+  },
+  {
+    "id": "eatthis",
+    "name": "Eat This",
+    "liveUrl": "https://eatthis.aoneahsan.com/",
+    "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+    "main": false,
+    "line": "One serving of a food, and how much of a nutrient it gives. It also names a cheap pick."
+  },
+  {
+    "id": "slackvault",
+    "name": "SlackVault",
+    "liveUrl": "https://slackvault.aoneahsan.com",
+    "docsUrl": "https://slackvault-docs.aoneahsan.com",
+    "main": false,
+    "line": "Read-only by design: it copies a team’s Slack messages and threads and can’t post, edit or delete any of them."
+  },
+  {
+    "id": "smsapp",
+    "name": "SMS App",
+    "liveUrl": "https://smsapp.aoneahsan.com",
+    "docsUrl": "https://smsapp-docs.aoneahsan.com",
+    "main": false,
+    "line": "Until you release a job, no text is sent. After that you can still pause it, resume it or cancel it."
+  },
+  {
+    "id": "strata-storage",
+    "name": "Strata Storage",
+    "liveUrl": "https://stratastorage.aoneahsan.com",
+    "docsUrl": "https://stratastorage-docs.aoneahsan.com",
+    "main": false,
+    "line": "Install this one package and an app can save things in localStorage, IndexedDB, cookies or the phone's own storage, all called the same way."
+  }
+]

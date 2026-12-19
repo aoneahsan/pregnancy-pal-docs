@@ -1,0 +1,15 @@
+/* Plain sections follow the theme. The butter ones have their own background, so their own text and link colours. */
+.section { padding: clamp(3rem, 6vw, 5rem) 1rem; font-size: 1.125rem; }
+.butter { background: var(--butter); color: var(--night); --ifm-heading-color: var(--night); --ifm-link-color: oklch(0.42 0.16 2); --ifm-link-hover-color: oklch(0.36 0.13 355); }
+.inner { max-width: 72rem; margin: 0 auto; }
+.title { font-size: clamp(2rem, 5vw, 3.5rem); margin: 0 0 1.5rem; }
+.prose { max-width: 42rem; }
+.updated { font-size: 0.9375rem; margin: 2rem 0 0; }
+.steps { max-width: 42rem; margin: 0; padding-left: 1.75rem; }
+.steps li { padding-left: 0.5rem; margin-bottom: 1rem; }
+.steps li::marker { font-family: Gloock, Georgia, serif; font-size: 1.5rem; }
+.guides { list-style: none; margin: 0 0 2rem; padding: 0; column-gap: 3rem; }
+.guides li { break-inside: avoid; padding: 0.75rem 0; border-top: 1px solid color-mix(in oklch, currentColor 25%, transparent); }
+.questions { max-width: 46rem; }
+.section a { text-decoration: underline; text-underline-offset: 0.2em; }
+@media (min-width: 60rem) { .guides { columns: 2; } }

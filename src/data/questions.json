@@ -1,0 +1,146 @@
+{
+  "home": [
+    {
+      "q": "Is Pregnancy Pal free?",
+      "a": "The everyday record is: periods, visits, medication, kicks and feeds, with no card needed. Plus is $3.99 a month and adds the visit report and all of your history. Family is $6.99 a month and adds a seat for your partner.",
+      "to": "/docs/plans",
+      "link": "Plans"
+    },
+    {
+      "q": "Can I use it before I'm pregnant, or after the birth?",
+      "a": "Yes, both. You can start with your periods, and the record carries over if you get pregnant. After the birth, the baby gets a section of their own.",
+      "to": "/docs/record/cycle",
+      "link": "Periods and fertile days"
+    },
+    {
+      "q": "Will it work in a hospital with no signal?",
+      "a": "You can read what's kept on your phone, and time contractions, count kicks and log feeds. They sync when you're back. The Android app opens without a connection. A browser tab has to be open already.",
+      "to": "/docs/help/offline-and-updates",
+      "link": "No signal, and updates"
+    },
+    {
+      "q": "Who can see what I write?",
+      "a": "You, and a partner if you invite one. Your partner sees only the parts you switch on and can't change anything. You can take it back at any time.",
+      "to": "/docs/record/partner",
+      "link": "Sharing with a partner"
+    },
+    {
+      "q": "Does it tell me if something is wrong?",
+      "a": "No. It keeps what you write and doesn't diagnose. If you're worried, call your doctor or midwife. In an emergency, contact your local emergency services.",
+      "to": "/docs/intro",
+      "link": "What Pregnancy Pal is"
+    }
+  ],
+  "help": [
+    {
+      "q": "I'm only planning right now. Is it for me?",
+      "a": "Yes. Start with your periods, fertile-day estimates and questions for your doctor. They carry over if you get pregnant.",
+      "to": "/docs/record/cycle",
+      "link": "Periods and fertile days"
+    },
+    {
+      "q": "How does it work out my week?",
+      "a": "From the first day of your last period, or the due date your clinic gave you. Use whichever you have, and change it if your clinic moves the date.",
+      "to": "/docs/getting-started/sign-in",
+      "link": "Sign in and set your dates"
+    },
+    {
+      "q": "Does Pregnancy Pal give medical advice?",
+      "a": "No. It keeps your record and can make suggestions from it. Only your doctor or another qualified professional can tell you what to do.",
+      "to": "/docs/care/suggestions",
+      "link": "What a suggestion is"
+    },
+    {
+      "q": "Can my partner see everything?",
+      "a": "Only what you share, and only after you invite them. The invitation works once, for 7 days, and only for the Google account you made it for. You can take it back whenever you like.",
+      "to": "/docs/record/partner",
+      "link": "Sharing with a partner"
+    },
+    {
+      "q": "What happens to my older history on Free?",
+      "a": "It stays stored, and it's in your export. On Free you look back through your current pregnancy. The rest shows again if you move to Plus or Family.",
+      "to": "/docs/plans",
+      "link": "Plans"
+    },
+    {
+      "q": "Do you count what I do in the app?",
+      "a": "Yes. We count how the app is used, to improve it, and what you log stays out of those counts.",
+      "href": "https://pregnancypal.aoneahsan.com/cookie-policy",
+      "link": "Cookie Policy"
+    },
+    {
+      "q": "Can I connect Claude, ChatGPT or my own app?",
+      "a": "Yes, on every plan. Each one reaches only the parts you tick, and an assistant's delete waits for your yes.",
+      "to": "/docs/developers",
+      "link": "Pregnancy Pal for developers"
+    },
+    {
+      "q": "Is there an iPhone app?",
+      "a": "Not yet. Use it in Safari, with the same Google account and the same record.",
+      "to": "/apps",
+      "link": "Get Pregnancy Pal"
+    },
+    {
+      "q": "Can I bring my history from another app?",
+      "a": "There's no import. You copy your due date, your next visit, your medicines and recent period dates, and carry on from today.",
+      "to": "/docs/compare",
+      "link": "Coming from another app"
+    }
+  ],
+  "whiteLabel": [
+    {
+      "q": "What will the people we look after see?",
+      "a": "Your name, logo and colours on every screen and email, at your own web address. Underneath is the same record these docs describe: periods, visits, medication, kicks, contractions and the baby's feeds.",
+      "to": "/docs/white-label/delivered",
+      "link": "What's delivered"
+    },
+    {
+      "q": "Do we get the source code with a licence?",
+      "a": "No. A licence means we run Pregnancy Pal for you under your name. The code changes hands only with a buyout.",
+      "to": "/docs/white-label",
+      "link": "Licence or buyout"
+    },
+    {
+      "q": "Can another clinic license it too?",
+      "a": "Yes, until somebody buys it outright. After a buyout we stop selling it, and licences sold before then keep their terms."
+    },
+    {
+      "q": "Is there anything to pay after a buyout?",
+      "a": "Yes, a royalty of 7% of the gross revenue Pregnancy Pal earns, not counting sales tax or VAT you collect. You pay it every quarter with a revenue statement, for as long as it earns revenue, and it stays owed if you sell Pregnancy Pal on.",
+      "href": "https://pregnancypal.aoneahsan.com/white-label/license-terms",
+      "link": "Licence terms"
+    },
+    {
+      "q": "What about iPhones?",
+      "a": "The mobile platform covers Android and iOS. We deliver the iOS app once you provide or fund an Apple developer account. Until then, people on an iPhone can use the web app in Safari."
+    },
+    {
+      "q": "What happens after the six months of updates?",
+      "a": "Your deployment keeps running on its last version, and people keep their records. A renewal of 3, 6 or 12 months brings the updates back.",
+      "to": "/docs/white-label/updates",
+      "link": "Updates and renewals"
+    },
+    {
+      "q": "Can we have changes made just for us?",
+      "a": "Yes. Those are quoted and paid for separately.",
+      "href": "https://pregnancypal.aoneahsan.com/white-label/custom-work",
+      "link": "Ask for custom work"
+    },
+    {
+      "q": "Can we offer it as a medical device?",
+      "a": "Not on our word. It keeps a record and gives suggestions, it doesn't diagnose or treat, and it holds no clinical certification. If you offer it to patients, or through a clinic or health service, getting and keeping your own clinical, privacy and regulatory approvals is your responsibility, and so is what you tell your users about it."
+    },
+    {
+      "q": "How can a patient check that we're licensed?",
+      "a": "They enter your web address on our verify page. It shows your organization's name, domains, platforms and dates, and never an email or a price.",
+      "to": "/docs/white-label/verify",
+      "link": "Verifying a licence"
+    },
+    {
+      "q": "Where are the prices?",
+      "a": "On the white-label prices page, which reads them from our licensing service, so they're always the current ones.",
+      "href": "https://pregnancypal.aoneahsan.com/white-label/pricing",
+      "link": "White-label prices"
+    }
+  ]
+}

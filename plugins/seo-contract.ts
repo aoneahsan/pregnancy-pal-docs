@@ -8,12 +8,15 @@
  *   404s the slashed form (SA-P26).
  * - Every page: one `<title>`, one description, one self-canonical in the slashed form, no `noindex` except
  *   the 404 page and `/search`; every JSON-LD block parses (SA-P24, P29, P30).
+ * - Every page: the publisher data, followed links to our own sites only, the product band and the rest of
+ *   `page-contract.ts`; no two pages share a title or a description.
  * - Every `sitemap.xml` URL is slashed and exists in the output.
  * - Every redirect the site promises exists, and lands on a page that exists (SA-P31).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {contentProblems, descriptionOf, titleOf} from './page-contract.ts';
 import {type Redirect, seoRedirects} from './seo-redirects.ts';
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
@@ -87,12 +90,21 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
     if (entry.isDirectory()) return skip.has(entry.name) ? [] : htmlFiles(path.join(outDir, entry.name), outDir);
     return entry.name.endsWith('.html') ? [entry.name] : [];
   });
+  const used = new Map<string, string>();
   for (const file of files) {
     const relative = file.split(path.sep).join('/');
     if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
-    problems.push(...pageProblems(readFileSync(path.join(outDir, file), 'utf8'), relative, siteUrl));
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    problems.push(...pageProblems(html, relative, siteUrl));
+    if (PAGE_EXCEPTIONS.has(relative) || isRedirectPage(html)) continue;
+    problems.push(...contentProblems(html, relative, siteUrl));
+    for (const [kind, words] of [['title', titleOf(html)], ['description', descriptionOf(html)]] as const) {
+      const first = used.get(`${kind} ${words}`);
+      if (first) problems.push(`${relative}: the same ${kind} as ${first}`);
+      else used.set(`${kind} ${words}`, relative);
+    }
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (existsSync(sitemap)) {

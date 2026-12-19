@@ -1,45 +1,52 @@
 ---
 title: "Moving from The Bump to Pregnancy Pal"
-description: "How The Bump and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+description: "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked November 7, 2026."
 sidebar_position: 6
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from The Bump to Pregnancy Pal
 
-A pregnancy and baby app from The Knot, with an album that carries on through the first year. Last checked November 7, 2026.
+The Bump is a pregnancy and baby app from The Knot, with a photo album that carries on through the first year. It also gives you your information as a CSV or PDF file, which helps when you're leaving. We took this from its App Store page, last checked November 7, 2026.
 
-## How they differ
+## Start with the download
+
+Do this before you delete anything.
+
+1. In The Bump, download your information. Take the PDF to read and the CSV if you use spreadsheets.
+2. Save your album photos to your own phone. Pregnancy Pal doesn't have an album, so they can't move here.
+3. [Sign in](https://pregnancypal.aoneahsan.com/auth) to Pregnancy Pal and set your due date, or say that the baby is here.
+4. With the PDF open, add your next visit and your current medicines. There's no way to upload the file itself.
+
+Keep the PDF. If a doctor asks about something from before you changed over, that's where it is.
+
+## Feature by feature
 
 | What you might need | The Bump | Pregnancy Pal |
 | --- | --- | --- |
-| Period and cycle tracking | Not stated on the pages we checked | Yes |
 | Week-by-week pregnancy | Yes | Yes |
 | Kick counter | Yes | Yes |
 | Contraction timer | Yes | Yes |
-| Medication reminders | Not stated on the pages we checked | Yes: Reminders on Android |
-| A report for your doctor | Yes | Yes: On Plus and Family |
-| Sharing with a partner | Not stated on the pages we checked | Yes: On Family |
+| A report for your doctor | Yes | Yes, on Plus and Family |
 | Baby tracking after birth | Yes | Yes |
-| Community | Not stated on the pages we checked | Yes |
-| Export your data | Yes | Yes |
-| Works in a web browser | Not stated on the pages we checked | Yes |
-| iPhone app | Yes | No |
+| Export your data | Yes, CSV or PDF | Yes, on every plan |
+| iPhone app | Yes | No. Use Safari |
 
-Choose The Bump if you’d like a free iPhone app with a keepsake album, and CSV or PDF downloads of your information.
+Period tracking, medication reminders, partner sharing, a community and a web version aren't mentioned on its page. If one of those matters to you, look inside the app before you decide.
 
-Choose Pregnancy Pal if you also track periods or planning before a pregnancy, want dose reminders, or want a partner in on it.
+## What you'd gain here
 
-## How to move across
+Two things, mostly. Your periods and the months of planning before a pregnancy are part of the record, so it doesn't begin at a positive test. And your partner can have a sign-in of their own that shows [only the parts you switch on](../record/partner.md).
 
-There's no automatic import from The Bump, so nothing here pretends to bring your history over.
+You can leave us just as easily. [Export is on every plan](../account/your-data.md), Free included.
 
-1. Before you leave The Bump, check what it lets you download, and keep that file.
-2. [Sign in to Pregnancy Pal](https://pregnancypal.aoneahsan.com/auth) with Google and set your dates.
-3. Add your next visit and any medicine you're taking. Start logging from today.
-4. If you want your partner to see part of it, [invite them](../record/partner.md).
+## What it costs
 
-Prices and our own plans are side by side on the [The Bump compare page](https://pregnancypal.aoneahsan.com/compare/the-bump).
+The Bump is free to download, with no in-app purchases listed. The report and the partner seat are what cost money here: Plus is $3.99 a month, and Family is $6.99 a month.
+
+## If it's the album you love
+
+Stay with The Bump if the keepsake album is the reason you open it, or if you want a free iPhone app. The rest of the comparison is on the [The Bump compare page](https://pregnancypal.aoneahsan.com/compare/the-bump).
 
 Source: <a href="https://apps.apple.com/us/app/the-bump-pregnancy-baby-app/id568940747" target="_blank" rel="noopener noreferrer nofollow">The Bump on the App Store</a>.

@@ -22,7 +22,7 @@
  {
   "to": "/docs/care/food",
   "title": "Food",
-  "description": "Foods grouped as enjoy, limit or avoid, what to focus on each trimester, and what you do not eat."
+  "description": "How the enjoy, limit and avoid lists work in Pregnancy Pal, how to filter for what you do not eat, and why there are no calorie targets."
  },
  {
   "to": "/docs/care/guides",
@@ -30,9 +30,14 @@
   "description": "Short reads picked from your week. Calm, plain, and clear about when to call someone."
  },
  {
+  "to": "/docs/care/speak",
+  "title": "Speak",
+  "description": "Say a weight, a symptom or a feed out loud and check the draft before it is saved. What gets sent, what is deleted after 24 hours, and the monthly count."
+ },
+ {
   "to": "/docs/care/suggestions",
   "title": "Suggestions",
-  "description": "Patterns from your own record, worded so you can ask about them. Off until you turn them on."
+  "description": "Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, and how many you get each month."
  },
  {
   "to": "/docs/care/wellness",
@@ -47,7 +52,7 @@
  {
   "to": "/docs/compare",
   "title": "Coming from another app",
-  "description": "How to move to Pregnancy Pal from Flo, Clue, Ovia and other pregnancy and cycle apps, with what each offers, read from its own pages."
+  "description": "Which of eleven pregnancy and cycle apps you are leaving, what each is best at, and how little you need to copy to start. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/babycenter",
@@ -62,27 +67,27 @@
  {
   "to": "/docs/compare/flo",
   "title": "Moving from Flo to Pregnancy Pal",
-  "description": "How Flo and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/huckleberry",
   "title": "Moving from Huckleberry to Pregnancy Pal",
-  "description": "How Huckleberry and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "Huckleberry is for baby sleep, and we do not do sleep plans. When to use it, when to use Pregnancy Pal, and how feeds carry on. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/nurture",
   "title": "Moving from Nurture by Glow to Pregnancy Pal",
-  "description": "How Nurture by Glow and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/ovia",
   "title": "Moving from Ovia to Pregnancy Pal",
-  "description": "How Ovia and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "Ovia uses one app for the pregnancy and another for the baby. What that means if you would rather keep one record, and how to start. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/pregnancy-plus",
   "title": "Moving from Pregnancy+ to Pregnancy Pal",
-  "description": "How Pregnancy+ and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/sprout",
@@ -92,17 +97,17 @@
  {
   "to": "/docs/compare/stardust",
   "title": "Moving from Stardust to Pregnancy Pal",
-  "description": "How Stardust and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "Stardust has a postpartum mode for you but does not mention tracking a baby. How that compares, prices, and what to copy. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/the-bump",
   "title": "Moving from The Bump to Pregnancy Pal",
-  "description": "How The Bump and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked November 7, 2026."
  },
  {
   "to": "/docs/compare/what-to-expect",
   "title": "Moving from What to Expect to Pregnancy Pal",
-  "description": "How What to Expect and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+  "description": "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked November 7, 2026."
  },
  {
   "to": "/docs/developers",
@@ -121,7 +126,7 @@
  },
  {
   "to": "/docs/developers/assistants",
-  "title": "Assistants: Claude, ChatGPT, Claude Code and Cursor",
+  "title": "Assistants: Claude, ChatGPT and Cursor",
   "description": "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it."
  },
  {
@@ -152,22 +157,22 @@
  {
   "to": "/docs/getting-started/today",
   "title": "Today, your main page",
-  "description": "Your week, your next visit and the things you log most, in one place."
+  "description": "What is on the Today page, from your week to the glass of water you just drank, and what to do if the week looks wrong."
  },
  {
   "to": "/docs/help/contact",
   "title": "Contact and policies",
-  "description": "How to reach us, and where the Privacy Policy and Terms live."
+  "description": "How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, and who to call when it is urgent."
  },
  {
   "to": "/docs/help/faq",
   "title": "Questions people ask",
-  "description": "Short answers about who it is for, plans, partners, privacy, connecting other apps and devices."
+  "description": "Is there an iPhone app? Does it give medical advice? Can my partner see everything? Short answers to what people ask about Pregnancy Pal."
  },
  {
   "to": "/docs/help/offline-and-updates",
   "title": "No signal, and updates",
-  "description": "What works offline, how quick logs sync, and how the app keeps itself up to date."
+  "description": "Which logs save with no signal and which need one, why to keep the tab open, and what signing out does to logs that have not synced."
  },
  {
   "to": "/docs/intro",
@@ -177,17 +182,17 @@
  {
   "to": "/docs/plans",
   "title": "Plans",
-  "description": "What Free, Plus and Family each include, and where the current prices live."
+  "description": "Free, Plus and Family in one table: prices, reminders, history, the visit report, AI suggestions and Speak, and how to tell which one you need."
  },
  {
   "to": "/docs/record/baby",
   "title": "After the birth",
-  "description": "Feeds with a timer, weight and length, and the vaccinations your clinic gave."
+  "description": "Timing a feed with one hand, keeping the vaccination card, and a weight line that belongs to your baby alone. What the page will not tell you."
  },
  {
   "to": "/docs/record/cycle",
   "title": "Periods and fertile days",
-  "description": "Log your periods and get estimates of your next period and fertile days. Estimates are labeled that way everywhere."
+  "description": "Log a period in two fields, see how many periods an estimate is based on, and what to note on the Fertile days page. Not contraception."
  },
  {
   "to": "/docs/record/logging",
@@ -197,7 +202,7 @@
  {
   "to": "/docs/record/medication",
   "title": "Medication",
-  "description": "Copy what was prescribed, tick each dose, and your visit report counts what you took."
+  "description": "Copy a prescription, tick each dose, fix a day you forgot, and see how reminders count. Pregnancy Pal never suggests or checks an amount."
  },
  {
   "to": "/docs/record/partner",
@@ -212,7 +217,7 @@
  {
   "to": "/docs/record/visits",
   "title": "Visits and questions",
-  "description": "Keep each visit with its time, place, reminder and notes, and collect questions for the next one."
+  "description": "Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they are first on your report."
  },
  {
   "to": "/docs/white-label",
@@ -227,21 +232,21 @@
  {
   "to": "/docs/white-label/faq",
   "title": "Questions about licensing Pregnancy Pal",
-  "description": "Short answers about white-label licences of Pregnancy Pal: source code, other buyers, iOS, updates, custom work and approvals."
+  "description": "Source code, iOS, royalties, approvals and what the people you look after will see: answers for an organization thinking of licensing Pregnancy Pal."
  },
  {
   "to": "/docs/white-label/setup",
   "title": "Setting up a white-label deployment",
-  "description": "The steps from paying for a Pregnancy Pal licence to a live deployment on your own domain, with your name, logo and colours."
+  "description": "From a Wise transfer to a pregnancy record on your own domain: the six steps, what to have ready, and how to try it the way a patient would."
  },
  {
   "to": "/docs/white-label/updates",
   "title": "White-label updates and renewals",
-  "description": "The six months of updates every Pregnancy Pal licence and buyout includes, what counts as an update, and how renewing works."
+  "description": "What six months of updates means for a pregnancy record your patients use every day, what happens when they end, and renewal dates worked out."
  },
  {
   "to": "/docs/white-label/verify",
   "title": "Verifying a Pregnancy Pal licence",
-  "description": "How anyone can check a Pregnancy Pal white-label licence by its key or by the domain a deployment runs on, and what each answer means."
+  "description": "Check that a pregnancy app run by your clinic or employer is licensed from us, by its address or its key, and what each of the seven answers means."
  }
 ]

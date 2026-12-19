@@ -1,16 +1,22 @@
 ---
 title: "Moving from Ovia to Pregnancy Pal"
-description: "How Ovia and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+description: "Ovia uses one app for the pregnancy and another for the baby. What that means if you would rather keep one record, and how to start. Last checked November 7, 2026."
 sidebar_position: 3
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Ovia to Pregnancy Pal
 
-A cycle and pregnancy tracker from Ovuline, with a separate Ovia Parenting app for after the birth. Last checked November 7, 2026.
+Ovia tracks your cycle and your pregnancy in one app, and the baby in another, called Ovia Parenting & Baby Tracker. Both come from Ovuline. That split is the main difference between us, so this page starts there. It's based on Ovia's App Store page, last checked November 7, 2026.
 
-## How they differ
+## One app or two
+
+In Pregnancy Pal the baby gets a section in the record you already have. On the day after the birth your feeds, your own visits and your medication are in the same place as the pregnancy was. You can look back at what you noted in week 30 while you're timing a feed. [After the birth](../record/baby.md) shows what's in that section.
+
+With Ovia you would open the second app for the baby. Some people like the clean break.
+
+## The tools, side by side
 
 | What you might need | Ovia | Pregnancy Pal |
 | --- | --- | --- |
@@ -18,28 +24,29 @@ A cycle and pregnancy tracker from Ovuline, with a separate Ovia Parenting app f
 | Week-by-week pregnancy | Yes | Yes |
 | Kick counter | Yes | Yes |
 | Contraction timer | Yes | Yes |
-| Medication reminders | Not stated on the pages we checked | Yes: Reminders on Android |
-| A report for your doctor | Not stated on the pages we checked | Yes: On Plus and Family |
-| Sharing with a partner | Yes | Yes: On Family |
-| Baby tracking after birth | Partly: In a separate app, Ovia Parenting & Baby Tracker | Yes |
-| Community | Not stated on the pages we checked | Yes |
-| Export your data | Not stated on the pages we checked | Yes |
-| Works in a web browser | Not stated on the pages we checked | Yes |
-| iPhone app | Yes | No |
+| Sharing with a partner | Yes | Yes, on Family |
+| Baby tracking after birth | In the separate app | Yes, in the same record |
+| iPhone app | Yes | No. Use Safari |
 
-Choose Ovia if you want a free iPhone app, with no in-app purchases listed, and its more than 2,000 expert articles.
+Ovia's page says nothing either way about medication reminders, a report for your doctor, a community, exporting your data or a web version.
 
-Choose Pregnancy Pal if you want before, during and after in one record instead of two apps, and a report to take to appointments.
+## The price
 
-## How to move across
+Ovia is free to download, with no in-app purchases listed. We have a Free plan for the everyday record. What you'd pay us for is the [visit report](../record/visit-report.md), all of your history and more reminders (Plus, $3.99 a month), or a seat for your partner as well (Family, $6.99 a month).
 
-There's no automatic import from Ovia, so nothing here pretends to bring your history over.
+## Changing over partway through a pregnancy
 
-1. Before you leave Ovia, check what it lets you download, and keep that file.
-2. [Sign in to Pregnancy Pal](https://pregnancypal.aoneahsan.com/auth) with Google and set your dates.
-3. Add your next visit and any medicine you're taking. Start logging from today.
-4. If you want your partner to see part of it, [invite them](../record/partner.md).
+We can't import from Ovia. You don't need much to start, though.
 
-Prices and our own plans are side by side on the [Ovia compare page](https://pregnancypal.aoneahsan.com/compare/ovia).
+1. Write down your due date and your next appointment from Ovia.
+2. [Sign in](https://pregnancypal.aoneahsan.com/auth) to Pregnancy Pal, put in the due date, then add the appointment under **Visits** with a reminder.
+3. Copy your medicines from the prescription or the label, never from memory.
+4. Keep Ovia installed until your next visit, in case you want to check an older note.
+
+If your partner followed along in Ovia, they'll need a new invitation here. [You choose each part they can see](../record/partner.md).
+
+## When Ovia is the better choice
+
+Choose Ovia if you want a free iPhone app and you read a lot: Ovia says it has more than 2,000 expert articles. Our [guides](../care/guides.md) are a short shelf beside that. Prices and features for both are on the [Ovia compare page](https://pregnancypal.aoneahsan.com/compare/ovia).
 
 Source: <a href="https://apps.apple.com/us/app/ovia-cycle-pregnancy-tracker/id570244389" target="_blank" rel="noopener noreferrer nofollow">Ovia on the App Store</a>.

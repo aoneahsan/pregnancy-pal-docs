@@ -8,13 +8,16 @@ export default function DocsSitemap(): ReactNode {
     <Layout title="Every page in the docs" description="Every page in the Pregnancy Pal docs, in one list.">
       <main className="container margin-vert--xl">
         <h1>Every page in the docs</h1>
-        <p>Every page in the Pregnancy Pal docs, in one list. The same list for machines is at /sitemap.xml.</p>
+        <p>Every page in the Pregnancy Pal docs, in one list. The same list for machines is at <a href="/sitemap.xml">/sitemap.xml</a>.</p>
         <ul>
           {docs.map((doc) => (
             <li key={doc.to}>
               <Link to={doc.to}>{doc.title}</Link>: {doc.description}
             </li>
           ))}
+          <li><Link to="/apps">Get Pregnancy Pal</Link>: the web app, the Android app and these docs.</li>
+          <li><Link to="/feed">What’s new in the docs</Link>: which pages changed, and when.</li>
+          <li><Link to="/ecosystem">More from Zaions</Link>: the other products from the people who make Pregnancy Pal.</li>
         </ul>
       </main>
     </Layout>

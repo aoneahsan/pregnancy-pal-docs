@@ -1,25 +1,52 @@
 ---
 title: "Coming from another app"
-description: "How to move to Pregnancy Pal from Flo, Clue, Ovia and other pregnancy and cycle apps, with what each offers, read from its own pages."
+description: "Which of eleven pregnancy and cycle apps you are leaving, what each is best at, and how little you need to copy to start. Last checked November 7, 2026."
 sidebar_position: 8
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Coming from another app
 
-If you're using another app now, these pages say how the two differ and how to start here. What we say about each one comes from its own pages. Last checked November 7, 2026.
+Pregnancy Pal can't import another app's history, from any app on this list, and it's better to know that before you sign in. What you can do is copy a few lines from the old one and carry on from today.
 
-- [Flo](./flo.md)
-- [Clue](./clue.md)
-- [Ovia](./ovia.md)
-- [What to Expect](./what-to-expect.md)
-- [BabyCenter](./babycenter.md)
-- [The Bump](./the-bump.md)
-- [Pregnancy+](./pregnancy-plus.md)
-- [Nurture by Glow](./nurture.md)
-- [Sprout](./sprout.md)
-- [Huckleberry](./huckleberry.md)
-- [Stardust](./stardust.md)
+## What to copy, whichever app it is
 
-Prices and features side by side are on the [compare page](https://pregnancypal.aoneahsan.com/compare).
+- The due date your clinic gave you, or the first day of your last period.
+- Your next appointment, and anything you want to ask at it.
+- Each medicine you take now, copied from the label.
+- If you track your cycle, the start dates of your last few periods.
+
+Kick counts, old symptoms and old feeds can stay where they are. Save whatever file the old app gives you, and keep it.
+
+Then [sign in and set your dates](../getting-started/sign-in.md).
+
+## Find your app
+
+Each page says what the app is good at and when you'd be better off staying with it.
+
+**You mostly track your cycle**
+
+- [Flo](./flo.md): a cycle tracker with a pregnancy mode, its own cycle report and Secret Chats.
+- [Clue](./clue.md): a cycle tracker from BioWink in Berlin, with modes for trying to conceive, pregnancy and perimenopause.
+- [Stardust](./stardust.md): periods with a partner kept in step, and a postpartum mode for you.
+
+**You're pregnant and want to read and ask**
+
+- [What to Expect](./what-to-expect.md): weekly reading and a big community.
+- [BabyCenter](./babycenter.md): week by week, a kick counter, a contraction timer and a parents’ community.
+- [Nurture by Glow](./nurture.md): week by week, a contraction timer and a community of moms.
+- [Pregnancy+](./pregnancy-plus.md): weekly guides and a birth plan you can export.
+- [Sprout](./sprout.md): a timeline of the weeks. Its newborn and cycle apps are separate.
+
+**You're thinking about after the birth**
+
+- [Ovia](./ovia.md): one app for the pregnancy, another for the baby.
+- [The Bump](./the-bump.md): a photo album for the first year, and CSV or PDF downloads.
+- [Huckleberry](./huckleberry.md): sleep, which we don't do.
+
+## Where these facts come from
+
+Each app's own pages, read on November 7, 2026. Store pages change and leave things out, so when one didn't mention a feature we say that, and we don't count it as a no. Prices for all eleven are on the [compare page](https://pregnancypal.aoneahsan.com/compare).
+
+None of these apps, ours included, replaces your doctor or midwife.
