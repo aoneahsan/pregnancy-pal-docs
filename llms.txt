@@ -4,71 +4,78 @@
 
 The app: https://pregnancypal.aoneahsan.com
 
-
 ## Get Pregnancy Pal
 
-- [All apps](https://pregnancypal-docs.aoneahsan.com/apps): every released surface of Pregnancy Pal.
+- [All apps](https://pregnancypal-docs.aoneahsan.com/apps/): every released surface of Pregnancy Pal.
 - [Pregnancy Pal web app](https://pregnancypal.aoneahsan.com)
 - [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal)
 
 ## Pages
 
-- /docs/account/appearance: Appearance and units. One control for colours, light and dark, text size and motion. Readings are shown in the units you choose.
-- /docs/account/old-record: Claiming an older record. If we wrote to you about an older account, sign in with the same Google account to bring your record across.
-- /docs/account/your-data: Export or delete your data. Your whole record as a file you keep, and deleting your account, on every plan.
-- /docs/care/exercise: Exercise. Exercises for your stage with step-by-step instructions, all optional. No streaks.
-- /docs/care/food: Food. Foods grouped as enjoy, limit or avoid, what to focus on each trimester, and what you do not eat.
-- /docs/care/guides: Guides. Short reads picked from your week. Calm, plain, and clear about when to call someone.
-- /docs/care/suggestions: Suggestions. Patterns from your own record, worded so you can ask about them. Off until you turn them on.
-- /docs/care/wellness: Wellness and reminders. Water, posture, eye breaks, doses and visits. You choose which reminders you want and when they stay quiet.
-- /docs/community: Community. Small rooms by stage. Read without posting, report or block anyone, and posts telling people to change treatment come down.
-- /docs/compare/babycenter: Moving from BabyCenter to Pregnancy Pal. How BabyCenter and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/clue: Moving from Clue to Pregnancy Pal. How Clue and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/flo: Moving from Flo to Pregnancy Pal. How Flo and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/huckleberry: Moving from Huckleberry to Pregnancy Pal. How Huckleberry and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare: Coming from another app. How to move to Pregnancy Pal from Flo, Clue, Ovia and other pregnancy and cycle apps, with what each offers, read from its own pages.
-- /docs/compare/nurture: Moving from Nurture by Glow to Pregnancy Pal. How Nurture by Glow and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/ovia: Moving from Ovia to Pregnancy Pal. How Ovia and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/pregnancy-plus: Moving from Pregnancy+ to Pregnancy Pal. How Pregnancy+ and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/sprout: Moving from Sprout to Pregnancy Pal. How Sprout and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/stardust: Moving from Stardust to Pregnancy Pal. How Stardust and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/the-bump: Moving from The Bump to Pregnancy Pal. How The Bump and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/compare/what-to-expect: Moving from What to Expect to Pregnancy Pal. How What to Expect and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
-- /docs/getting-started/sign-in: Sign in and set your dates. Sign in with Google, tell us your stage and dates, and your week is worked out from them.
-- /docs/getting-started/today: Today, your main page. Your week, your next visit and the things you log most, in one place.
-- /docs/help/contact: Contact and policies. How to reach us, and where the Privacy Policy and Terms live.
-- /docs/help/faq: Questions people ask. Short answers about who it is for, plans, partners, privacy, connecting other apps and devices.
-- /docs/help/offline-and-updates: No signal, and updates. What works offline, how quick logs sync, and how the app keeps itself up to date.
-- /docs/intro: What Pregnancy Pal is. One record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs and what it will not do.
-- /docs/plans: Plans. What Free, Plus and Family each include, and where the current prices live.
-- /docs/record/baby: After the birth. Feeds with a timer, weight and length, and the vaccinations your clinic gave.
-- /docs/record/cycle: Periods and fertile days. Log your periods and get estimates of your next period and fertile days. Estimates are labeled that way everywhere.
-- /docs/record/logging: Logging readings and symptoms. Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line, with no borrowed averages.
-- /docs/record/medication: Medication. Copy what was prescribed, tick each dose, and your visit report counts what you took.
-- /docs/record/partner: Sharing with a partner. Nothing is shared until you switch it on. Invite your partner with a link and choose each part they can see.
-- /docs/record/visit-report: The visit report. One page for your doctor, built live from your own record, with your questions first. Print it or save a PDF.
-- /docs/record/visits: Visits and questions. Keep each visit with its time, place, reminder and notes, and collect questions for the next one.
+- [Appearance and units](https://pregnancypal-docs.aoneahsan.com/docs/account/appearance/): One control for colours, light and dark, text size and motion. Readings are shown in the units you choose.
+- [Claiming an older record](https://pregnancypal-docs.aoneahsan.com/docs/account/old-record/): If we wrote to you about an older account, sign in with the same Google account to bring your record across.
+- [Export or delete your data](https://pregnancypal-docs.aoneahsan.com/docs/account/your-data/): Your whole record as a file you keep, and deleting your account, on every plan.
+- [Exercise](https://pregnancypal-docs.aoneahsan.com/docs/care/exercise/): Exercises for your stage with step-by-step instructions, all optional. No streaks.
+- [Food](https://pregnancypal-docs.aoneahsan.com/docs/care/food/): How the enjoy, limit and avoid lists work in Pregnancy Pal, how to filter for what you do not eat, and why there are no calorie targets.
+- [Guides](https://pregnancypal-docs.aoneahsan.com/docs/care/guides/): Short reads picked from your week. Calm, plain, and clear about when to call someone.
+- [Speak](https://pregnancypal-docs.aoneahsan.com/docs/care/speak/): Say a weight, a symptom or a feed out loud and check the draft before it is saved. What gets sent, what is deleted after 24 hours, and the monthly count.
+- [Suggestions](https://pregnancypal-docs.aoneahsan.com/docs/care/suggestions/): Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, and how many you get each month.
+- [Wellness and reminders](https://pregnancypal-docs.aoneahsan.com/docs/care/wellness/): Water, posture, eye breaks, doses and visits. You choose which reminders you want and when they stay quiet.
+- [Community](https://pregnancypal-docs.aoneahsan.com/docs/community/): Small rooms by stage. Read without posting, report or block anyone, and posts telling people to change treatment come down.
+- [Moving from BabyCenter to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/babycenter/): How BabyCenter and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
+- [Moving from Clue to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/clue/): How Clue and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
+- [Moving from Flo to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/flo/): How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked November 7, 2026.
+- [Moving from Huckleberry to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/huckleberry/): Huckleberry is for baby sleep, and we do not do sleep plans. When to use it, when to use Pregnancy Pal, and how feeds carry on. Last checked November 7, 2026.
+- [Coming from another app](https://pregnancypal-docs.aoneahsan.com/docs/compare/): Which of eleven pregnancy and cycle apps you are leaving, what each is best at, and how little you need to copy to start. Last checked November 7, 2026.
+- [Moving from Nurture by Glow to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/nurture/): Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked November 7, 2026.
+- [Moving from Ovia to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/ovia/): Ovia uses one app for the pregnancy and another for the baby. What that means if you would rather keep one record, and how to start. Last checked November 7, 2026.
+- [Moving from Pregnancy+ to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/pregnancy-plus/): Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked November 7, 2026.
+- [Moving from Sprout to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/sprout/): How Sprout and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026.
+- [Moving from Stardust to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/stardust/): Stardust has a postpartum mode for you but does not mention tracking a baby. How that compares, prices, and what to copy. Last checked November 7, 2026.
+- [Moving from The Bump to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/the-bump/): The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked November 7, 2026.
+- [Moving from What to Expect to Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/compare/what-to-expect/): What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked November 7, 2026.
+- [Sign in and set your dates](https://pregnancypal-docs.aoneahsan.com/docs/getting-started/sign-in/): Sign in with Google, tell us your stage and dates, and your week is worked out from them.
+- [Today, your main page](https://pregnancypal-docs.aoneahsan.com/docs/getting-started/today/): What is on the Today page, from your week to the glass of water you just drank, and what to do if the week looks wrong.
+- [Contact and policies](https://pregnancypal-docs.aoneahsan.com/docs/help/contact/): How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, and who to call when it is urgent.
+- [Questions people ask](https://pregnancypal-docs.aoneahsan.com/docs/help/faq/): Is there an iPhone app? Does it give medical advice? Can my partner see everything? Short answers to what people ask about Pregnancy Pal.
+- [No signal, and updates](https://pregnancypal-docs.aoneahsan.com/docs/help/offline-and-updates/): Which logs save with no signal and which need one, why to keep the tab open, and what signing out does to logs that have not synced.
+- [What Pregnancy Pal is](https://pregnancypal-docs.aoneahsan.com/docs/intro/): One record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs and what it will not do.
+- [Plans](https://pregnancypal-docs.aoneahsan.com/docs/plans/): Free, Plus and Family in one table: prices, reminders, history, the visit report, AI suggestions and Speak, and how to tell which one you need.
+- [After the birth](https://pregnancypal-docs.aoneahsan.com/docs/record/baby/): Timing a feed with one hand, keeping the vaccination card, and a weight line that belongs to your baby alone. What the page will not tell you.
+- [Periods and fertile days](https://pregnancypal-docs.aoneahsan.com/docs/record/cycle/): Log a period in two fields, see how many periods an estimate is based on, and what to note on the Fertile days page. Not contraception.
+- [Logging readings and symptoms](https://pregnancypal-docs.aoneahsan.com/docs/record/logging/): Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line, with no borrowed averages.
+- [Medication](https://pregnancypal-docs.aoneahsan.com/docs/record/medication/): Copy a prescription, tick each dose, fix a day you forgot, and see how reminders count. Pregnancy Pal never suggests or checks an amount.
+- [Sharing with a partner](https://pregnancypal-docs.aoneahsan.com/docs/record/partner/): Nothing is shared until you switch it on. Invite your partner with a link and choose each part they can see.
+- [The visit report](https://pregnancypal-docs.aoneahsan.com/docs/record/visit-report/): One page for your doctor, built live from your own record, with your questions first. Print it or save a PDF.
+- [Visits and questions](https://pregnancypal-docs.aoneahsan.com/docs/record/visits/): Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they are first on your report.
 
 ## Developers
 
 Your own Pregnancy Pal record from a script, an assistant (Claude, ChatGPT, Claude Code, Cursor), webhooks or a calendar feed. API base URL: https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1 (OpenAPI: /openapi.json, /openapi.md). MCP server: https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp. Access keys start with pp_pat_.
 
-- /docs/developers: Pregnancy Pal for developers. Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your own server or your calendar, and what an outside app can never touch.
-- /docs/developers/access-keys: Access keys. Make a Pregnancy Pal access key that reads, changes or deletes only the parts of your record you tick, show it again, replace it with a day's overlap, or remove it.
-- /docs/developers/api: The Pregnancy Pal API. The Pregnancy Pal REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits, and a curl example for every part of your record.
-- /docs/developers/assistants: Assistants: Claude, ChatGPT, Claude Code and Cursor. Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it.
-- /docs/developers/webhooks: Webhooks. Pregnancy Pal webhooks: every event and the short payload it sends, the optional payload with what was written, Standard Webhooks verification in Node and Python, retries, and turning an address off.
-- /docs/developers/calendar-feed: Calendar feed. Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or the names in your record.
-- /docs/developers/two-step-sign-in: Two-step sign-in. Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 7 days, a lost phone, and what support can and can't do.
-- /docs/developers/changelog: Developers changelog. What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first.
+- [Pregnancy Pal for developers](https://pregnancypal-docs.aoneahsan.com/docs/developers/): Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your own server or your calendar, and what an outside app can never touch.
+- [Access keys](https://pregnancypal-docs.aoneahsan.com/docs/developers/access-keys/): Make a Pregnancy Pal access key that reads, changes or deletes only the parts of your record you tick, show it again, replace it with a day's overlap, or remove it.
+- [The Pregnancy Pal API](https://pregnancypal-docs.aoneahsan.com/docs/developers/api/): The Pregnancy Pal REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits, and a curl example for every part of your record.
+- [Assistants: Claude, ChatGPT and Cursor](https://pregnancypal-docs.aoneahsan.com/docs/developers/assistants/): Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it.
+- [Webhooks](https://pregnancypal-docs.aoneahsan.com/docs/developers/webhooks/): Pregnancy Pal webhooks: every event and the short payload it sends, the optional payload with what was written, Standard Webhooks verification in Node and Python, retries, and turning an address off.
+- [Calendar feed](https://pregnancypal-docs.aoneahsan.com/docs/developers/calendar-feed/): Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or the names in your record.
+- [Two-step sign-in](https://pregnancypal-docs.aoneahsan.com/docs/developers/two-step-sign-in/): Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 7 days, a lost phone, and what support can and can't do.
+- [Developers changelog](https://pregnancypal-docs.aoneahsan.com/docs/developers/changelog/): What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first.
 
 ## White-label and licensing
 
 Organizations can run Pregnancy Pal under their own name and domain, or buy it outright. Prices live on the app's pricing page: https://pregnancypal.aoneahsan.com/white-label/pricing
 
-- /docs/white-label: White-label and licensing. How an organization can run Pregnancy Pal under its own name and domain, or buy it outright, and where the prices and the licence terms live.
-- /docs/white-label/delivered: What's delivered with a licence or a buyout. What each platform in a Pregnancy Pal white-label licence covers, what the buyout hands over, and what stays with us.
-- /docs/white-label/faq: Questions about licensing Pregnancy Pal. Short answers about white-label licences of Pregnancy Pal: source code, other buyers, iOS, updates, custom work and approvals.
-- /docs/white-label/setup: Setting up a white-label deployment. The steps from paying for a Pregnancy Pal licence to a live deployment on your own domain, with your name, logo and colours.
-- /docs/white-label/updates: White-label updates and renewals. The six months of updates every Pregnancy Pal licence and buyout includes, what counts as an update, and how renewing works.
-- /docs/white-label/verify: Verifying a Pregnancy Pal licence. How anyone can check a Pregnancy Pal white-label licence by its key or by the domain a deployment runs on, and what each answer means.
+- [White-label and licensing](https://pregnancypal-docs.aoneahsan.com/docs/white-label/): How an organization can run Pregnancy Pal under its own name and domain, or buy it outright, and where the prices and the licence terms live.
+- [What's delivered with a licence or a buyout](https://pregnancypal-docs.aoneahsan.com/docs/white-label/delivered/): What each platform in a Pregnancy Pal white-label licence covers, what the buyout hands over, and what stays with us.
+- [Questions about licensing Pregnancy Pal](https://pregnancypal-docs.aoneahsan.com/docs/white-label/faq/): Source code, iOS, royalties, approvals and what the people you look after will see: answers for an organization thinking of licensing Pregnancy Pal.
+- [Setting up a white-label deployment](https://pregnancypal-docs.aoneahsan.com/docs/white-label/setup/): From a Wise transfer to a pregnancy record on your own domain: the six steps, what to have ready, and how to try it the way a patient would.
+- [White-label updates and renewals](https://pregnancypal-docs.aoneahsan.com/docs/white-label/updates/): What six months of updates means for a pregnancy record your patients use every day, what happens when they end, and renewal dates worked out.
+- [Verifying a Pregnancy Pal licence](https://pregnancypal-docs.aoneahsan.com/docs/white-label/verify/): Check that a pregnancy app run by your clinic or employer is licensed from us, by its address or its key, and what each of the seven answers means.
+
+## Who makes it
+
+Pregnancy Pal is made by Zaions (https://zaions.com), founded by Ahsan Mahmood (https://aoneahsan.com).
+
+- [The Pregnancy Pal project page](https://aoneahsan.com/projects/com.aoneahsan.pregnancypal): what it is and how it was made, on his site.
+- [More from Zaions](https://pregnancypal-docs.aoneahsan.com/ecosystem/): its other products, one line each.
