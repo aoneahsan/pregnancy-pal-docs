@@ -5,7 +5,7 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## pregnancy-pal-docs#1: home, compare, white-label and guide pages · 2026-12-20
 
-Status: done in source and in built output. Live proof: pending deploy.
+Status: done in source and in built output. Live proof: live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`).
 
 `yarn build` still ends with `yarn seo:contract`. It now also reads each page with `plugins/page-contract.ts`
 (`contentProblems`, line 115, called at `plugins/seo-contract.ts:102`): title of 70 characters or fewer, titles and descriptions
@@ -16,11 +16,11 @@ followed and everyone else's `nofollow`, the product band complete and before th
 
 | Box | What was wrong | Fix | Live proof |
 |---|---|---|---|
-| Home, and (A) | a hero and six cards, 1 `h1` outside `<main>` | `src/pages/index.tsx`, `src/components/HomeGuide/index.tsx:27`: introduction, Start here (5 steps), Popular guides (12), 5 questions with FAQPage, visible date | pending deploy |
-| 9 compare pages | one template with the app name changed | `docs/compare/{index,flo,huckleberry,nurture,ovia,pregnancy-plus,stardust,the-bump,what-to-expect}.md`: each has its own sections, prices and moving steps. Nothing new was read from the other apps, so "Last checked November 7, 2026" stays | pending deploy |
-| 4 white-label pages | short, and close to pages for other products | `docs/white-label/{faq,setup,updates,verify}.md`: a first-day check, a renewal table, what to do after each answer, ten questions | pending deploy |
-| 12 other pages | a few lines each, few links in | `docs/care/{food,speak,suggestions}.md`, `docs/getting-started/today.md`, `docs/help/{contact,faq,offline-and-updates}.md`, `docs/plans.md`, `docs/record/{baby,cycle,medication,visits}.md`: rewritten, each linked from at least two other pages | pending deploy |
-| (B) More from Zaions | no link to our other products | `src/components/MoreFromZaions/index.tsx`, placed before the footer at `src/theme/Footer/index.tsx:13`; `/ecosystem/` (`src/pages/ecosystem.tsx`); footer link to the project page (`docusaurus.config.ts:272`) | pending deploy |
+| Home, and (A) | a hero and six cards, 1 `h1` outside `<main>` | `src/pages/index.tsx`, `src/components/HomeGuide/index.tsx:27`: introduction, Start here (5 steps), Popular guides (12), 5 questions with FAQPage, visible date | live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`) |
+| 9 compare pages | one template with the app name changed | `docs/compare/{index,flo,huckleberry,nurture,ovia,pregnancy-plus,stardust,the-bump,what-to-expect}.md`: each has its own sections, prices and moving steps. Nothing new was read from the other apps, so "Last checked November 7, 2026" stays | live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`) |
+| 4 white-label pages | short, and close to pages for other products | `docs/white-label/{faq,setup,updates,verify}.md`: a first-day check, a renewal table, what to do after each answer, ten questions | live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`) |
+| 12 other pages | a few lines each, few links in | `docs/care/{food,speak,suggestions}.md`, `docs/getting-started/today.md`, `docs/help/{contact,faq,offline-and-updates}.md`, `docs/plans.md`, `docs/record/{baby,cycle,medication,visits}.md`: rewritten, each linked from at least two other pages | live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`) |
+| (B) More from Zaions | no link to our other products | `src/components/MoreFromZaions/index.tsx`, placed before the footer at `src/theme/Footer/index.tsx:13`; `/ecosystem/` (`src/pages/ecosystem.tsx`); footer link to the project page (`docusaurus.config.ts:272`) | live 2026-12-20 (`eb2e0fa`, gh-pages `bd2cd32b`) |
 
 Also fixed: a search action pointing at a `/search` page that doesn't exist, an app price of 0 for every plan
 (`src/data/publisher.ts` now has all three, used at `docusaurus.config.ts:192`), a share image that was never in `static/img`, an empty footer column, the
