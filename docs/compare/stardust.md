@@ -1,6 +1,6 @@
 ---
 title: "Moving from Stardust to Pregnancy Pal"
-description: "Stardust has a postpartum mode for you but does not mention tracking a baby. How that compares, prices, and what to copy. Last checked November 7, 2026."
+description: "Stardust has a postpartum mode for you but does not mention tracking a baby. How that compares, prices, and what to copy. Last checked December 20, 2026."
 sidebar_position: 11
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from Stardust to Pregnancy Pal
 
-Stardust tracks periods, ovulation and pregnancy, and keeps a partner in step with you. It also has a postpartum mode, for your own body after a birth. This page is for someone who started with Stardust for their cycle and is now pregnant, or thinking about it. The facts come from its App Store page, last checked November 7, 2026.
+Stardust tracks periods, ovulation and pregnancy, and keeps a partner in step with you. It also has a postpartum mode, for your own body after a birth. This page is for someone who started with Stardust for their cycle and is now pregnant, or thinking about it. The facts come from its App Store page, last checked December 20, 2026.
 
 ## What "after the birth" means in each
 

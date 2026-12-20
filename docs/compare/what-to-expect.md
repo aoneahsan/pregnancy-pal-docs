@@ -1,6 +1,6 @@
 ---
 title: "Moving from What to Expect to Pregnancy Pal"
-description: "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked November 7, 2026."
+description: "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked December 20, 2026."
 sidebar_position: 4
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from What to Expect to Pregnancy Pal
 
-What to Expect is the app from the What to Expect brand, made by Everyday Health. You open it to read about the week you're in and to ask other people. You open Pregnancy Pal to write down what happened and find it again at an appointment. Those are different jobs, and some people will want both. What we say about it comes from its App Store page, last checked November 7, 2026.
+What to Expect is the app from the What to Expect brand, made by Everyday Health. You open it to read about the week you're in and to ask other people. You open Pregnancy Pal to write down what happened and find it again at an appointment. Those are different jobs, and some people will want both. What we say about it comes from its App Store page, last checked December 20, 2026.
 
 ## Reading, asking and recording
 

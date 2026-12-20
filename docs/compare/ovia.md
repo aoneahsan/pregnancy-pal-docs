@@ -1,6 +1,6 @@
 ---
 title: "Moving from Ovia to Pregnancy Pal"
-description: "Ovia uses one app for the pregnancy and another for the baby. What that means if you would rather keep one record, and how to start. Last checked November 7, 2026."
+description: "Ovia now keeps its parenting reading in the same app as the pregnancy. What its page says about the baby, what it leaves out, and how to start here. Last checked December 20, 2026."
 sidebar_position: 3
 last_update:
   date: 2026-12-20
@@ -8,13 +8,13 @@ last_update:
 
 # Moving from Ovia to Pregnancy Pal
 
-Ovia tracks your cycle and your pregnancy in one app, and the baby in another, called Ovia Parenting & Baby Tracker. Both come from Ovuline. That split is the main difference between us, so this page starts there. It's based on Ovia's App Store page, last checked November 7, 2026.
+Ovia tracks your cycle and your pregnancy, and it comes from Ovia Health by Labcorp. When we first read its App Store page, on November 7, 2026, the baby had a separate app. The page now says the Ovia app includes the Ovia Parenting experience, so that split is gone. What's left to compare is what each app does once the baby is here, and this page starts there. It's based on Ovia's App Store page, last checked December 20, 2026.
 
-## One app or two
+## After the birth: reading or logging
 
 In Pregnancy Pal the baby gets a section in the record you already have. On the day after the birth your feeds, your own visits and your medication are in the same place as the pregnancy was. You can look back at what you noted in week 30 while you're timing a feed. [After the birth](../record/baby.md) shows what's in that section.
 
-With Ovia you would open the second app for the baby. Some people like the clean break.
+Ovia's page lists parenting articles, reading on how a child develops, and information about vaccinations and well visits. It doesn't mention logging a feed or a weight. It may do both and not say so there, so ask before you count on it.
 
 ## The tools, side by side
 
@@ -25,7 +25,7 @@ With Ovia you would open the second app for the baby. Some people like the clean
 | Kick counter | Yes | Yes |
 | Contraction timer | Yes | Yes |
 | Sharing with a partner | Yes | Yes, on Family |
-| Baby tracking after birth | In the separate app | Yes, in the same record |
+| Baby tracking after birth | Parenting reading and child health information. Logging a baby's day isn't mentioned | Yes: feeds, weight, length and vaccinations |
 | iPhone app | Yes | No. Use Safari |
 
 Ovia's page says nothing either way about medication reminders, a report for your doctor, a community, exporting your data or a web version.

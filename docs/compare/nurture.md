@@ -1,6 +1,6 @@
 ---
 title: "Moving from Nurture by Glow to Pregnancy Pal"
-description: "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked November 7, 2026."
+description: "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked December 20, 2026."
 sidebar_position: 8
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from Nurture by Glow to Pregnancy Pal
 
-Nurture is Glow's pregnancy app. Its App Store page talks about three things: your pregnancy week by week, a contraction timer, and a community of moms. It's a short list, so this is a short comparison. We last checked that page on November 7, 2026.
+Nurture is Glow's pregnancy app. Its App Store page talks about three things: your pregnancy week by week, a contraction timer, and a community of moms. It's a short list, so this is a short comparison. We last checked that page on December 20, 2026.
 
 ## The three things Nurture lists
 
@@ -36,7 +36,7 @@ Pregnancy Pal has all eight in one record. The report needs Plus, and the partne
 
 ## What Glow Premium costs
 
-The page lists it at $15.99, $29.99, $35.99 and $59.99, with no word on how long each one lasts. Pregnancy Pal charges by the month: Plus is $3.99 a month and Family is $6.99 a month.
+The page lists it at $15.99, $29.99, $35.99 and $59.99. Its description says $29.99 buys 3 months and $59.99 buys a year. It doesn't say what the other two buy. Pregnancy Pal charges by the month: Plus is $3.99 a month and Family is $6.99 a month.
 
 ## If it's the people
 

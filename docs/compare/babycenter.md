@@ -1,45 +1,51 @@
 ---
 title: "Moving from BabyCenter to Pregnancy Pal"
-description: "How BabyCenter and Pregnancy Pal differ, and how to start here if you are moving across. Read from its own pages, last checked November 7, 2026."
+description: "BabyCenter is free, with a kick counter, a contraction timer and a parents' community. What Pregnancy Pal adds on either side of that, and how to start. Last checked December 20, 2026."
 sidebar_position: 5
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from BabyCenter to Pregnancy Pal
 
-A pregnancy app from Everyday Health: week-by-week tracking, a kick counter, a contraction timer and a parents’ community. Last checked November 7, 2026.
+BabyCenter is a pregnancy app from Everyday Health. It follows the weeks, counts kicks, times contractions, tracks the baby afterwards and has a community of parents. It's free to download, and its App Store page lists no in-app purchases. Much of that we do too, so this page is mostly about what sits on either side of it. From its App Store page, last checked December 20, 2026.
 
-## How they differ
+## What both have
 
 | What you might need | BabyCenter | Pregnancy Pal |
 | --- | --- | --- |
-| Period and cycle tracking | Not stated on the pages we checked | Yes |
 | Week-by-week pregnancy | Yes | Yes |
 | Kick counter | Yes | Yes |
 | Contraction timer | Yes | Yes |
-| Medication reminders | Not stated on the pages we checked | Yes: Reminders on Android |
-| A report for your doctor | Not stated on the pages we checked | Yes: On Plus and Family |
-| Sharing with a partner | Not stated on the pages we checked | Yes: On Family |
-| Baby tracking after birth | Yes | Yes |
-| Community | Yes | Yes |
-| Export your data | Not stated on the pages we checked | Yes |
-| Works in a web browser | Not stated on the pages we checked | Yes |
-| iPhone app | Yes | No |
+| Baby tracking after birth | Yes | Yes, in the same record |
+| Community | Yes, a parents' community | Yes, small rooms by stage |
+| iPhone app | Yes | No. Use Safari |
 
-Choose BabyCenter if you want free weekly reading, tools for late pregnancy and a community, on iPhone.
+## What its page doesn't mention
 
-Choose Pregnancy Pal if you want periods, doses and visits in the same record, and a report for appointments.
+Period tracking, medication reminders, a report for your doctor, sharing with a partner, exporting your data and a web version. BabyCenter may have some of them and not say so there.
 
-## How to move across
+In Pregnancy Pal, [periods](../record/cycle.md) and [medication](../record/medication.md) are on Free, with the reminders on Android. The [visit report](../record/visit-report.md) is on Plus and Family, and a [partner's seat](../record/partner.md) is on Family.
 
-There's no automatic import from BabyCenter, so nothing here pretends to bring your history over.
+## The price
 
-1. Before you leave BabyCenter, check what it lets you download, and keep that file.
-2. [Sign in to Pregnancy Pal](https://pregnancypal.aoneahsan.com/auth) with Google and set your dates.
-3. Add your next visit and any medicine you're taking. Start logging from today.
-4. If you want your partner to see part of it, [invite them](../record/partner.md).
+BabyCenter costs nothing to download. Our Free plan holds the everyday record. You'd pay us for the visit report and all of your history (Plus, $3.99 a month), or for your partner's seat as well (Family, $6.99 a month).
 
-Prices and our own plans are side by side on the [BabyCenter compare page](https://pregnancypal.aoneahsan.com/compare/babycenter).
+## Using both
+
+You can read BabyCenter each week and keep your record here. A community can't be moved from one app to another, and the people you talk to there are a good reason to keep it.
+
+## Starting here late in pregnancy
+
+There's no import from BabyCenter.
+
+1. [Sign in](https://pregnancypal.aoneahsan.com/auth) to Pregnancy Pal and enter your due date as the clinic gave it.
+2. Add the appointments you have left under [Visits](../record/visits.md).
+3. Copy your medicines from the label, never from memory.
+4. Count kicks and time contractions from **Log** from today. The old counts can stay in BabyCenter. If your baby is moving less than usual, call your midwife or clinic. Don't wait for a counter.
+
+## Who should stay with BabyCenter
+
+Stay if free weekly reading and the community are what you use it for, or if you want an iPhone app. Every row we checked is on the [BabyCenter compare page](https://pregnancypal.aoneahsan.com/compare/babycenter).
 
 Source: <a href="https://apps.apple.com/us/app/babycenter-pregnancy-tracker/id386022579" target="_blank" rel="noopener noreferrer nofollow">BabyCenter on the App Store</a>.

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Flo to Pregnancy Pal"
-description: "How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked November 7, 2026."
+description: "How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked December 20, 2026."
 sidebar_position: 1
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from Flo to Pregnancy Pal
 
-Flo is a period and ovulation tracker that also has a pregnancy mode. It comes from Flo Health. If it's the app you've logged your cycle in for a while, this page covers what changes when the pregnancy becomes the main thing you're writing down. We read Flo's own App Store page for it, last checked November 7, 2026.
+Flo is a period and ovulation tracker that also has a pregnancy mode. It comes from Flo Health. If it's the app you've logged your cycle in for a while, this page covers what changes when the pregnancy becomes the main thing you're writing down. We read Flo's own App Store page for it, last checked December 20, 2026.
 
 ## Where the two overlap
 

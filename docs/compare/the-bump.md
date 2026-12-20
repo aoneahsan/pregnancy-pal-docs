@@ -1,6 +1,6 @@
 ---
 title: "Moving from The Bump to Pregnancy Pal"
-description: "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked November 7, 2026."
+description: "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked December 20, 2026."
 sidebar_position: 6
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from The Bump to Pregnancy Pal
 
-The Bump is a pregnancy and baby app from The Knot, with a photo album that carries on through the first year. It also gives you your information as a CSV or PDF file, which helps when you're leaving. We took this from its App Store page, last checked November 7, 2026.
+The Bump is a pregnancy and baby app from The Knot, with a photo album that carries on through the first year. It also gives you your information as a CSV or PDF file, which helps when you're leaving. We took this from its App Store page, last checked December 20, 2026.
 
 ## Start with the download
 

@@ -1,6 +1,6 @@
 ---
 title: "Moving from Pregnancy+ to Pregnancy Pal"
-description: "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked November 7, 2026."
+description: "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked December 20, 2026."
 sidebar_position: 7
 last_update:
   date: 2026-12-20
@@ -8,7 +8,7 @@ last_update:
 
 # Moving from Pregnancy+ to Pregnancy Pal
 
-Pregnancy+ is made by Philips Digital UK. It has guides for each week, a kick counter, a contraction timer and a birth plan you can export. It's an app about the pregnancy itself. Pregnancy Pal begins before that and carries on after it. These notes come from the Pregnancy+ App Store page, last checked November 7, 2026.
+Pregnancy+ is made by Philips Digital UK. It has guides for each week, a kick counter, a contraction timer and a birth plan you can export. It's an app about the pregnancy itself. Pregnancy Pal begins before that and carries on after it. These notes come from the Pregnancy+ App Store page, last checked December 20, 2026.
 
 ## Take your birth plan first
 
@@ -24,7 +24,7 @@ Pregnancy Pal has no birth plan form. If you'd like to write one again from scra
 | Kick counter | Yes | Yes |
 | Contraction timer | Yes | Yes |
 | Sharing with a partner | Yes | Yes, on Family |
-| Community | Yes | Yes |
+| Community | The page invites you to join its worldwide community. A forum or groups aren't described | Yes, small rooms by stage |
 | Export your data | Birth plan only | Your whole record |
 | iPhone app | Yes | No. Use Safari |
 

@@ -48,5 +48,7 @@
 }
 
 .footer a { text-decoration: underline; }
+/* The credit line's link took the page's magenta, 2.3:1 on the night footer. */
+.footer__copyright a { color: inherit; }
 .markdown h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
 .markdown td, .markdown th { vertical-align: top; }
