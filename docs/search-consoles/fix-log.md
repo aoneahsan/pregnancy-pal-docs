@@ -5,24 +5,28 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 
 ## pregnancy-pal-docs#1: compare pages brought up to the refreshed facts · 2026-12-20
 
-Status: done in source. Live proof: pending deploy. `yarn typecheck` passes. `yarn seo:contract` reads built pages and
-was not run, because no build was made.
+Status: live-verified 2026-12-20, google-pending. Commit `9433fd6`, gh-pages `69a8dbd9`. The 11 compare pages are
+byte-identical to the build. Typecheck and the SEO contract passed. Rendered at 1440 and 390, light and dark, no errors.
+IndexNow accepted the sitemap (200).
 
 All 11 apps' own pages were read again on 2026-12-20, so every compare page now says "Last checked December 20, 2026".
 The facts are those in `pregnancy-pal/docs/comparison-hub/competitors.json`.
 
 | Box | What was wrong | Fix | Live proof |
 |---|---|---|---|
-| Huckleberry price | Plus shown at $58.99. Its page now lists $68.99 | `docs/compare/huckleberry.md:45`, with the earlier price and its date. Report row at `:21` names Enhanced Reports on Plus | pending deploy |
-| Ovia, one app or two | the page said the baby has a separate app. Ovia now carries its parenting reading in the same app | `docs/compare/ovia.md:3`, `:11`, `:13-17`, `:28`: the section is now about reading against logging after the birth | pending deploy |
-| Pregnancy+ community | a plain Yes. The listing invites you to a community and describes no forum | `docs/compare/pregnancy-plus.md:27` | pending deploy |
-| Nurture prices | "no word on how long each one lasts". Two of the four are stated | `docs/compare/nurture.md:39`: $29.99 for 3 months, $59.99 for a year | pending deploy |
-| Clue, Sprout and BabyCenter | the older shared template: a 12-row table, no prices, the same four steps | `docs/compare/{clue,sprout,babycenter}.md` rewritten in the shape of the other nine, each with its own sections, prices, steps and a who-should-stay section | pending deploy |
-| Dates | "November 7, 2026" on every compare page | December 20, 2026 on all 12. Two sentences keep the earlier date on purpose, to say what changed since (`ovia.md:11`, `huckleberry.md:45`) | pending deploy |
-| Lists that repeat the descriptions | four descriptions changed | `src/pages/doc-list.json`, `static/llms.txt` and `static/feed.xml` are kept by hand, no script writes them. The three rewritten pages moved up the feed with today's date | pending deploy |
+| Huckleberry price | Plus shown at $58.99. Its page now lists $68.99 | `docs/compare/huckleberry.md:45`, with the earlier price and its date. Report row at `:21` names Enhanced Reports on Plus | live, with the new date and words |
+| Ovia, one app or two | the page said the baby has a separate app. Ovia now carries its parenting reading in the same app | `docs/compare/ovia.md:3`, `:11`, `:13-17`, `:28`: the section is now about reading against logging after the birth | live, with the new date and words |
+| Pregnancy+ community | a plain Yes. The listing invites you to a community and describes no forum | `docs/compare/pregnancy-plus.md:27` | live, with the new date and words |
+| Nurture prices | "no word on how long each one lasts". Two of the four are stated | `docs/compare/nurture.md:39`: $29.99 for 3 months, $59.99 for a year | live, with the new date and words |
+| Clue, Sprout and BabyCenter | the older shared template: a 12-row table, no prices, the same four steps | `docs/compare/{clue,sprout,babycenter}.md` rewritten in the shape of the other nine, each with its own sections, prices, steps and a who-should-stay section | live, with the new date and words |
+| Dates | "November 7, 2026" on every compare page | December 20, 2026 on all 12. Two sentences keep the earlier date on purpose, to say what changed since (`ovia.md:11`, `huckleberry.md:45`) | live, with the new date and words |
+| Lists that repeat the descriptions | four descriptions changed | `src/pages/doc-list.json`, `static/llms.txt` and `static/feed.xml` are kept by hand, no script writes them. The three rewritten pages moved up the feed with today's date | live, with the new date and words |
 
 Each of the 11 app pages has a price, a checked date, who should stay with the other app, and a `nofollow` link to that
 app's own page. Clue has two sources, its App Store page and helloclue.com.
+
+Also fixed: the credit link in the footer was magenta on near-black, 2.3:1. It now takes the footer text colour:
+`src/css/custom.css`.
 
 ## pregnancy-pal-docs#1: home, compare, white-label and guide pages · 2026-12-20
 
