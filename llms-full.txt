@@ -1,0 +1,2834 @@
+# Pregnancy Pal docs
+
+> Pregnancy Pal is one record for before, during and after pregnancy, for you and your partner.
+
+# How each part of your record works.
+
+Source: https://pregnancypal-docs.aoneahsan.com/
+
+Pregnancy Pal docs
+Pregnancy Pal is one record for before, during and after pregnancy, for you and your partner. This is where to look when you want to know what a page does, what it keeps and who can see it.
+Read the docs Open the app
+Also on Google Play All apps →
+It keeps your record and can make suggestions from it. It doesn’t diagnose or treat.
+
+## What you’ll find here
+
+Pregnancy Pal is a place to write down a pregnancy as it happens: the due date, the appointments, what you were prescribed, how many kicks you counted on Tuesday evening. It can start earlier, with your periods, and it goes on after the birth with feeds and vaccinations.
+These docs go through it one page at a time. Each guide says what a page is for, what it saves, what needs a connection, and what it leaves to your doctor or midwife. That last part matters. Pregnancy Pal doesn’t diagnose, it never suggests a dose, and a cycle estimate in it isn’t contraception.
+You can use it in a browser or on an Android phone , and it’s the same record in both. There’s no iPhone app yet, so people on an iPhone use Safari. The everyday record is free, and the plans page has what Plus and Family add.
+Some pages here are for other readers. Developers covers the API, assistants and calendar feeds. White-label is for clinics and employers who’d like to offer it under their own name.
+Last updated December 20, 2026
+
+## Start here
+
+- Sign in and set your dates . Use the due date your clinic gave you, or the first day of your last period.
+- Add your next appointment , with a reminder and one thing you want to ask.
+- Copy in anything you take , from the prescription or the label.
+- Open Today when something happens. Most days that’s a press or two.
+- Before the appointment, look over the visit report . It comes with Plus and Family.
+
+## Popular guides
+
+- The visit report : your questions first, then what changed since the last appointment, on one page.
+- Logging readings and symptoms : blood pressure, weight, kicks and contractions, each with its date.
+- Medication : copying a prescription, ticking a dose and fixing a day you forgot.
+- Visits and questions : adding a scan, moving it, and keeping what you were told.
+- Periods and fertile days : how the estimates are worked out, and how rough they can be.
+- After the birth : timing feeds with one hand, the vaccination card, weight and length.
+- Sharing with a partner : the four parts they can see, and how to take one back.
+- Food : what to enjoy, limit and avoid, and how to hide what you don’t eat.
+- Speak : say what happened, check the draft, then save it.
+- No signal, and updates : what still saves in a hospital basement.
+- Export or delete your data : the whole record as a file, on every plan.
+- Coming from another app : what to copy from Flo, Ovia, The Bump and eight others.
+Every page in the docs
+
+## Questions before you start
+
+### Is Pregnancy Pal free?
+
+The everyday record is: periods, visits, medication, kicks and feeds, with no card needed. Plus is $3.99 a month and adds the visit report and all of your history. Family is $6.99 a month and adds a seat for your partner.
+Plans
+
+### Can I use it before I'm pregnant, or after the birth?
+
+Yes, both. You can start with your periods, and the record carries over if you get pregnant. After the birth, the baby gets a section of their own.
+Periods and fertile days
+
+### Will it work in a hospital with no signal?
+
+You can read what's kept on your phone, and time contractions, count kicks and log feeds. They sync when you're back. The Android app opens without a connection. A browser tab has to be open already.
+No signal, and updates
+
+### Who can see what I write?
+
+You, and a partner if you invite one. Your partner sees only the parts you switch on and can't change anything. You can take it back at any time.
+Sharing with a partner
+
+### Does it tell me if something is wrong?
+
+No. It keeps what you write and doesn't diagnose. If you're worried, call your doctor or midwife. In an emergency, contact your local emergency services.
+What Pregnancy Pal is
+
+There are more in questions people ask , or you can write to the team .
+If you’re worried about your health or your baby, call your doctor or midwife. Don’t wait for an answer from us.
+
+---
+
+# Get Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/apps/
+
+Pregnancy Pal web app
+
+## In your browser
+
+Keep your pregnancy record, read it back by week and share it with someone you choose, from any computer.
+Open Pregnancy Pal
+
+---
+
+# Appearance and units
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/account/appearance/
+
+The ring icon at the top opens one panel with every appearance choice: light or dark, colours, corners, spacing, text size, typeface, and motion.
+
+Your readings are stored one way and shown in the units you choose, in Profile . English is the only language for now.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Claiming an older record
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/account/old-record/
+
+Most accounts have already moved to the new Pregnancy Pal. A few couldn't be matched safely, so they're held, sealed, until their owner asks for them.
+
+If we wrote to you, open the link in the email and sign in with Google. We only match the address Google has verified as yours.
+
+After 60 days a record that hasn't been claimed goes into a locked archive. Write to us from the same Google account and we'll bring it back. The contact page reaches us.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Export or delete your data
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/account/your-data/
+
+Both are free on every plan.
+
+Export. In Profile , under Security , you can download your whole record as a file you keep.
+
+Delete. You can delete your account when you're ready, which deletes your record with it. The steps are on the delete account page .
+
+Who can see your record. You, and anyone you invite, one part at a time. The database itself refuses anyone else's request. The Privacy Policy has the details.
+
+Other apps you connect. An access key, an assistant such as Claude, a webhook or a calendar feed reaches only the parts you tick, and you can take each one back in Account , Other apps . Two-step sign-in adds a code after Google. See Pregnancy Pal for developers and two-step sign-in .
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Exercise
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/exercise/
+
+Open any exercise to see its steps. Mark the ones you've been shown, and they stay together under Shown to me .
+
+Press Done today when you've done one. It isn't a streak, and nothing happens if you rest.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Food
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/food/
+
+Every food here is in one of three groups: enjoy, limit or avoid. Where a rule comes from a health body or another source, we name it, so you can look it up or show it to your midwife.
+
+## Set what you don't eat first
+
+Under What you don't eat you can show only foods that are vegetarian, dairy free, gluten free or nut free. The list changes as you press them. There's also a box for allergies. That one is a note in your own record. It doesn't filter the foods, so keep reading labels the way you do now.
+
+## Find a food quickly
+
+Search by name, or press a group to see only that one. If you look something up often, press Keep on it and it goes under Kept . That's handy in a shop, when you want three foods and not the whole list.
+
+## The week you're in
+
+If you're pregnant, the page has a part for your week, and you can read ahead by trimester. It says what to pay attention to now. It isn't a meal plan.
+
+## What it won't do
+
+We don't set calorie targets. Your doctor is the right person for that conversation. The page is general guidance, so check any new supplement or big change with your doctor or a dietitian, especially if you have an allergy or a condition such as diabetes.
+
+If you've felt sick after eating something and want to mention it, log the symptom with a note. It'll be on your visit report .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Guides
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/guides/
+
+Search, or pick a topic. Some are picked from the week in your record. Press Save on anything you want to find again, on every device.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Speak
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/speak/
+
+Speak is for when your hands are full. You say what happened, we set it out as records, and you check them. Nothing joins your record until you press Save .
+
+## What you can say
+
+Weights, blood pressure, symptoms, kicks, water, feeds, and doses of medicines already on your list. Talk the way you'd tell a friend:
+
+I weighed 68 kilos this morning, my back has been aching, and I had three glasses of water.
+
+That comes back as three drafts: a weight, a symptom and a water count. Each one shows the words it came from. Change a number, take out what's wrong, or leave the whole draft out.
+
+A medicine that isn't on your list won't be added this way. Put it in on the Medication page first, copied from the label.
+
+## What happens to what you say
+
+Speak stays off until you turn it on. Once it's on:
+
+- Your browser may show your words as you talk, using its maker's speech service. The Android app doesn't do this.
+
+- The sound is stored privately, sent to our transcription provider, and deleted after 24 hours.
+
+- The words, the names of your medicines and today's date go to the AI provider to draft your records.
+
+Your name, email, partner's details, doctor, clinic and the rest of your record stay out of it.
+
+What we heard stays on the page until you delete it, and it's in your export . Deleting it removes its sound too.
+
+## If it can't draft right now
+
+What you said is kept. If the AI provider is away, the draft waits and tries again by itself, and you can press Try again . Speak needs a signal, so with none, use the quick logs that work offline .
+
+## How many you get
+
+20 drafts a month on Free, and 100 on Plus and Family. If you've used them all, what you said stays there until your count starts again. See plans .
+
+## Where it stops
+
+Speak writes down what you say. It doesn't answer health questions or check your readings. If you think it's an emergency, contact your local emergency services.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Suggestions
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/suggestions/
+
+Suggestions are patterns from your own record, worded so you can ask your doctor about them. They're suggestions, never final advice. They stay off until you turn them on.
+
+## What gets sent, and what never does
+
+Before you turn them on, the page shows the exact facts that would go to the AI provider, read from your record at that moment.
+
+Sent each time you ask | Always left out |
+Your stage, and your week if you're pregnant | Your name and email |
+Symptoms from the last 30 days, as a count of days | Your doctor, your clinic and your partner's details |
+Blood pressure and weight from the last 30 days | Your notes and any files |
+Doses ticked in the last 7 days | Dose amounts and exact dates |
+
+Nothing goes on its own. It's sent when you press Look for patterns . You can turn the whole thing off again at any time.
+
+## What comes back
+
+Each suggestion says which part of your record it came from, such as your symptom logs or your medication chart. From there you can:
+
+- press Ask my doctor , which puts it on your question list and at the top of your visit report ;
+
+- press Hide , and undo that if you change your mind.
+
+Sometimes nothing comes back. That means there was no pattern to point out. It isn't a medical all-clear, so if something's on your mind, ask your doctor anyway.
+
+## How many a month
+
+5 on Free, 25 on Plus and 25 on Family. If the provider fails, or there's nothing in your last 30 days to look through, it doesn't count. Your number starts again each month. What else each plan includes .
+
+## What it can't do
+
+It doesn't diagnose, and it doesn't know anything you haven't logged. If you think it's an emergency, contact your local emergency services.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Wellness and reminders
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/care/wellness/
+
+One tap for each: water here is the same count as on Today.
+
+Choose which reminders you want. Times and quiet hours are in each tracker, and the number of reminders depends on your plan . Medical reminders and safety notes are on all three plans.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Community
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/community/
+
+Pick a room and read. You don't have to post. A post appears with your first name and your week.
+
+Replies come from other people at about the same stage: their experience, not medical advice. Share what happened to you, not instructions. Posts that tell people to stop or change treatment come down.
+
+You can report a post or block someone at any time. They won't be told who did.
+
+An app you connect can read the rooms but never post, reply or report in them. See what an outside app can reach .
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Coming from another app
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/
+
+Pregnancy Pal can't import another app's history, from any app on this list, and it's better to know that before you sign in. What you can do is copy a few lines from the old one and carry on from today.
+
+## What to copy, whichever app it is
+
+- The due date your clinic gave you, or the first day of your last period.
+
+- Your next appointment, and anything you want to ask at it.
+
+- Each medicine you take now, copied from the label.
+
+- If you track your cycle, the start dates of your last few periods.
+
+Kick counts, old symptoms and old feeds can stay where they are. Save whatever file the old app gives you, and keep it.
+
+Then sign in and set your dates .
+
+## Find your app
+
+Each page says what the app is good at and when you'd be better off staying with it.
+
+You mostly track your cycle
+
+- Flo : a cycle tracker with a pregnancy mode, its own cycle report and Secret Chats.
+
+- Clue : a cycle tracker with a mode for perimenopause, which we don't have.
+
+- Stardust : periods with a partner kept in step, and a postpartum mode for you.
+
+You're pregnant and want to read and ask
+
+- What to Expect : weekly reading and a big community.
+
+- BabyCenter : free, with a kick counter, a contraction timer and a parents' community.
+
+- Nurture by Glow : week by week, a contraction timer and a community of moms.
+
+- Pregnancy+ : weekly guides and a birth plan you can export.
+
+- Sprout : a timeline of the weeks and a journal you can keep as a PDF. Its newborn and cycle apps are separate.
+
+You're thinking about after the birth
+
+- Ovia : cycle, pregnancy and parenting reading in one app, with more than 2,000 articles.
+
+- The Bump : a photo album for the first year, and CSV or PDF downloads.
+
+- Huckleberry : sleep, which we don't do. Its Plus price went up since November.
+
+## Where these facts come from
+
+Each app's own pages, read on December 20, 2026. Store pages change and leave things out, so when one didn't mention a feature we say that, and we don't count it as a no. Prices for all eleven are on the compare page .
+
+None of these apps, ours included, replaces your doctor or midwife.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from BabyCenter to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/babycenter/
+
+BabyCenter is a pregnancy app from Everyday Health. It follows the weeks, counts kicks, times contractions, tracks the baby afterwards and has a community of parents. It's free to download, and its App Store page lists no in-app purchases. Much of that we do too, so this page is mostly about what sits on either side of it. From its App Store page, last checked December 20, 2026.
+
+## What both have
+
+What you might need | BabyCenter | Pregnancy Pal |
+Week-by-week pregnancy | Yes | Yes |
+Kick counter | Yes | Yes |
+Contraction timer | Yes | Yes |
+Baby tracking after birth | Yes | Yes, in the same record |
+Community | Yes, a parents' community | Yes, small rooms by stage |
+iPhone app | Yes | No. Use Safari |
+
+## What its page doesn't mention
+
+Period tracking, medication reminders, a report for your doctor, sharing with a partner, exporting your data and a web version. BabyCenter may have some of them and not say so there.
+
+In Pregnancy Pal, periods and medication are on Free, with the reminders on Android. The visit report is on Plus and Family, and a partner's seat is on Family.
+
+## The price
+
+BabyCenter costs nothing to download. Our Free plan holds the everyday record. You'd pay us for the visit report and all of your history (Plus, $3.99 a month), or for your partner's seat as well (Family, $6.99 a month).
+
+## Using both
+
+You can read BabyCenter each week and keep your record here. A community can't be moved from one app to another, and the people you talk to there are a good reason to keep it.
+
+## Starting here late in pregnancy
+
+There's no import from BabyCenter.
+
+- Sign in to Pregnancy Pal and enter your due date as the clinic gave it.
+
+- Add the appointments you have left under Visits .
+
+- Copy your medicines from the label, never from memory.
+
+- Count kicks and time contractions from Log from today. The old counts can stay in BabyCenter. If your baby is moving less than usual, call your midwife or clinic. Don't wait for a counter.
+
+## Who should stay with BabyCenter
+
+Stay if free weekly reading and the community are what you use it for, or if you want an iPhone app. Every row we checked is on the BabyCenter compare page .
+
+Source: BabyCenter on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Clue to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/clue/
+
+Clue is a period and cycle tracker from BioWink in Berlin. You switch it between modes: period tracking, trying to conceive, pregnancy and perimenopause. If Clue holds years of your cycle and you're now pregnant, or planning to be, this page is about what changes when you keep the pregnancy here. We read Clue's App Store page and its own site, last checked December 20, 2026.
+
+## Where the two meet
+
+What you might need | Clue | Pregnancy Pal |
+Period and cycle tracking | Yes | Yes |
+Week-by-week pregnancy | Yes | Yes |
+Sharing with a partner | Yes | Yes, on Family |
+Medication reminders | Custom reminders, and you can log a contraceptive method. Medication isn't named | Yes, on Android |
+iPhone app | Yes | No. Use Safari |
+
+## What Clue's pages don't mention
+
+A kick counter, a contraction timer, a report for your doctor, tracking for the baby, a community, exporting your data and a version for the web browser. Clue may have some of these and not say so. Pregnancy Pal has all seven, and the visit report needs Plus.
+
+## Perimenopause
+
+Clue has a mode for perimenopause. We don't, and nothing in Pregnancy Pal stands in for one. If that's where you are, Clue is the better choice.
+
+## What Clue Plus costs
+
+The App Store page lists Clue Plus at $9.99 for 1 month and $39.99 for 12 months. In Pregnancy Pal, periods are on Free. Plus is $3.99 a month and Family is $6.99 a month.
+
+## Bringing your period dates
+
+There's no import from Clue. The dates are the only part worth copying by hand.
+
+- In Clue, find the first day of each of your last few periods and write them down.
+
+- Sign in to Pregnancy Pal and choose your stage. If you're pregnant, enter the due date your clinic gave you.
+
+- Open Cycle and add the dates. With more of them the estimate follows your own pattern more closely. While you're recorded as pregnant the estimates pause, and the history stays.
+
+- If someone followed your cycle in Clue, send them a new invitation here. You choose each part they can see .
+
+## Who should stay with Clue
+
+Stay if your cycle is all you're tracking for now, or if you want an iPhone app. How we handle cycles is in Periods and fertile days , and every row we checked is on the Clue compare page .
+
+Sources: Clue on the App Store and helloclue.com .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Flo to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/flo/
+
+Flo is a period and ovulation tracker that also has a pregnancy mode. It comes from Flo Health. If it's the app you've logged your cycle in for a while, this page covers what changes when the pregnancy becomes the main thing you're writing down. We read Flo's own App Store page for it, last checked December 20, 2026.
+
+## Where the two overlap
+
+Both follow your cycle, both go through a pregnancy week by week, both can share with a partner, and both make a report.
+
+What you might need | Flo | Pregnancy Pal |
+Period and cycle tracking | Yes | Yes |
+Week-by-week pregnancy | Yes | Yes |
+A report for your doctor | Yes | Yes, on Plus and Family |
+Sharing with a partner | Yes | Yes, on Family |
+Community | Secret Chats, for tips from other members | Rooms by stage |
+iPhone app | Yes | No. Use Safari |
+
+The reports start from different places. Flo's is about your cycle. Ours is built for an appointment: your questions first, then what has changed since your last visit. See what goes on it .
+
+## What Flo's page doesn't mention
+
+A kick counter, a contraction timer, medication reminders, tracking for the baby, exporting your data and a version for the web browser. Flo may have some of these and not say so there. All six are in Pregnancy Pal, with the medication reminders on Android.
+
+## What each one costs
+
+Flo's page lists Flo Premium at $1.99, $14.99 and $59.99, and Flo Pregnancy Tracker at $49.99, all as in-app purchases. It doesn't say how long each one lasts. Pregnancy Pal's Plus is $3.99 a month and Family is $6.99 a month, and the everyday record is on Free.
+
+## Bringing your cycle history
+
+There's no import from Flo. The part worth copying by hand is short: the first day of each of your last few periods.
+
+- In Flo, find those start dates, and save anything it lets you download.
+
+- Sign in to Pregnancy Pal and choose your stage. If you're pregnant, put in the due date your clinic gave you.
+
+- Open Cycle and add the start dates. The more there are, the closer the estimate gets to your own pattern. If you're recorded as pregnant, the estimates pause and the history stays.
+
+- Log kicks, doses and visits here from today.
+
+## Who should stay with Flo
+
+Stay if your cycle is still your main interest, or if you want an iPhone or Apple Watch app. We have neither. More on how we handle cycles is in Periods and fertile days , and the full table is on the Flo compare page .
+
+Source: Flo on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Huckleberry to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/huckleberry/
+
+Huckleberry is a baby tracker known for sleep, from Huckleberry Labs. We don't offer sleep plans, and we don't track naps. If your baby is here and sleep is what you need help with, Huckleberry is the better choice and you can stop reading. The rest is for people who also want the pregnancy, their own health or their visits in one place. Based on its App Store page, last checked December 20, 2026.
+
+## The part we share: the newborn weeks
+
+What you might need | Huckleberry | Pregnancy Pal |
+Baby tracking after birth | Yes, with a focus on sleep | Feeds, weight, length and vaccinations |
+Contraction timer | Yes | Yes |
+Medication reminders | Yes | Yes, on Android |
+Sharing with a partner | Yes | Yes, on Family |
+A report for your doctor | You can share trends with your pediatrician, and Plus adds Enhanced Reports. A report made for a doctor's visit isn't described | Yes, on Plus and Family |
+iPhone app | Yes | No. Use Safari |
+
+Huckleberry's page doesn't cover your periods, the pregnancy week by week, kicks, a community, exporting your data or a web version.
+
+## If you feed at night with one hand
+
+You press a side to start and the other side to switch. The timer keeps going when the phone locks, and the page shows which side to start on next. If you fall asleep before you stop it, add the feed by hand in the morning. After the birth has the rest.
+
+## Changing over with a newborn
+
+There's no import, and nobody with a newborn should be copying out old feeds. Try this instead.
+
+- Keep Huckleberry for sleep if it's working.
+
+- Sign in to Pregnancy Pal and tell us the baby is here.
+
+- Add the last weight and length from the clinic's note, and the vaccinations already given. Those are the numbers people ask for.
+
+- Start the next feed here, and forget the old ones.
+
+If two of you log feeds, stay with Huckleberry for now: a partner seat here can't see the baby's section.
+
+We never say what a weight means or which vaccination is due. Your baby's doctor or clinic does that. If you're worried about your baby, call them.
+
+## The prices on its page
+
+Huckleberry Plus is listed at $11.99 and $68.99, Huckleberry Premium at $14.99 and $119.99, and a Sleep Improvement Plan at $49.99. The page doesn't say how long each lasts. The higher Plus price was $58.99 when we read the page on November 7, 2026. Pregnancy Pal's Plus is $3.99 a month and Family is $6.99 a month. Feeds are on Free.
+
+Every feature we checked is on the Huckleberry compare page .
+
+Source: Huckleberry on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Nurture by Glow to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/nurture/
+
+Nurture is Glow's pregnancy app. Its App Store page talks about three things: your pregnancy week by week, a contraction timer, and a community of moms. It's a short list, so this is a short comparison. We last checked that page on December 20, 2026.
+
+## The three things Nurture lists
+
+What you might need | Nurture by Glow | Pregnancy Pal |
+Week-by-week pregnancy | Yes | Yes |
+Contraction timer | Yes | Yes |
+Community | Yes, a large one | Yes, small rooms by stage |
+iPhone app | Yes | No. Use Safari |
+
+The communities won't feel the same. Ours are small, you can read without posting, and you can report or block anyone. How the rooms work .
+
+## Everything its page leaves out
+
+It doesn't mention a kick counter, medication reminders, a report for your doctor, sharing with a partner, tracking for the baby, period tracking, exporting your data or using it in a browser. Nurture may have some of these and not say so there.
+
+Pregnancy Pal has all eight in one record. The report needs Plus, and the partner seat needs Family.
+
+## Before you close your Nurture account
+
+- Tell the people you talk to there that you're going. Nothing from a community can be moved.
+
+- Note your due date and anything you've logged that your doctor has asked about.
+
+- Check whether you're paying for Glow Premium and, if you are, cancel it wherever you bought it. Deleting an app doesn't usually end a subscription.
+
+- Sign in to Pregnancy Pal, set your stage and dates, and join the room for your stage when you feel like it.
+
+## What Glow Premium costs
+
+The page lists it at $15.99, $29.99, $35.99 and $59.99. Its description says $29.99 buys 3 months and $59.99 buys a year. It doesn't say what the other two buy. Pregnancy Pal charges by the month: Plus is $3.99 a month and Family is $6.99 a month.
+
+## If it's the people
+
+Stay if the people in it are why you open it. A record can't replace them. If you want somewhere to keep doses, kicks and visits as well, you can use Pregnancy Pal beside it. The wider table is on the Nurture by Glow compare page .
+
+Source: Nurture by Glow on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Ovia to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/ovia/
+
+Ovia tracks your cycle and your pregnancy, and it comes from Ovia Health by Labcorp. When we first read its App Store page, on November 7, 2026, the baby had a separate app. The page now says the Ovia app includes the Ovia Parenting experience, so that split is gone. What's left to compare is what each app does once the baby is here, and this page starts there. It's based on Ovia's App Store page, last checked December 20, 2026.
+
+## After the birth: reading or logging
+
+In Pregnancy Pal the baby gets a section in the record you already have. On the day after the birth your feeds, your own visits and your medication are in the same place as the pregnancy was. You can look back at what you noted in week 30 while you're timing a feed. After the birth shows what's in that section.
+
+Ovia's page lists parenting articles, reading on how a child develops, and information about vaccinations and well visits. It doesn't mention logging a feed or a weight. It may do both and not say so there, so ask before you count on it.
+
+## The tools, side by side
+
+What you might need | Ovia | Pregnancy Pal |
+Period and cycle tracking | Yes | Yes |
+Week-by-week pregnancy | Yes | Yes |
+Kick counter | Yes | Yes |
+Contraction timer | Yes | Yes |
+Sharing with a partner | Yes | Yes, on Family |
+Baby tracking after birth | Parenting reading and child health information. Logging a baby's day isn't mentioned | Yes: feeds, weight, length and vaccinations |
+iPhone app | Yes | No. Use Safari |
+
+Ovia's page says nothing either way about medication reminders, a report for your doctor, a community, exporting your data or a web version.
+
+## The price
+
+Ovia is free to download, with no in-app purchases listed. We have a Free plan for the everyday record. What you'd pay us for is the visit report , all of your history and more reminders (Plus, $3.99 a month), or a seat for your partner as well (Family, $6.99 a month).
+
+## Changing over partway through a pregnancy
+
+We can't import from Ovia. You don't need much to start, though.
+
+- Write down your due date and your next appointment from Ovia.
+
+- Sign in to Pregnancy Pal, put in the due date, then add the appointment under Visits with a reminder.
+
+- Copy your medicines from the prescription or the label, never from memory.
+
+- Keep Ovia installed until your next visit, in case you want to check an older note.
+
+If your partner followed along in Ovia, they'll need a new invitation here. You choose each part they can see .
+
+## When Ovia is the better choice
+
+Choose Ovia if you want a free iPhone app and you read a lot: Ovia says it has more than 2,000 expert articles. Our guides are a short shelf beside that. Prices and features for both are on the Ovia compare page .
+
+Source: Ovia on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Pregnancy+ to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/pregnancy-plus/
+
+Pregnancy+ is made by Philips Digital UK. It has guides for each week, a kick counter, a contraction timer and a birth plan you can export. It's an app about the pregnancy itself. Pregnancy Pal begins before that and carries on after it. These notes come from the Pregnancy+ App Store page, last checked December 20, 2026.
+
+## Take your birth plan first
+
+The birth plan is the one thing its page says you can export. Get it out before you change apps, and keep the file where your birth partner can find it too.
+
+Pregnancy Pal has no birth plan form. If you'd like to write one again from scratch, we have a post on fitting it on one page .
+
+## During the pregnancy
+
+What you might need | Pregnancy+ | Pregnancy Pal |
+Week-by-week pregnancy | Yes | Yes |
+Kick counter | Yes | Yes |
+Contraction timer | Yes | Yes |
+Sharing with a partner | Yes | Yes, on Family |
+Community | The page invites you to join its worldwide community. A forum or groups aren't described | Yes, small rooms by stage |
+Export your data | Birth plan only | Your whole record |
+iPhone app | Yes | No. Use Safari |
+
+## Before it and after it
+
+Its page doesn't mention period tracking or tracking for the baby, and those are the two ends of our record. Periods and fertile days covers the first and After the birth covers the second. Medication reminders, a report for your doctor and a web version aren't mentioned either.
+
+## Paying for it
+
+Pregnancy+ lists $3.59 for a week, $5.99 for a month, $12.99 for three months and $34.99 for a year. Ours are monthly: Plus is $3.99 a month and Family is $6.99 a month, with the everyday record on Free.
+
+## Starting here in the third trimester
+
+Many doctors ask you to count kicks around now, so set that up first.
+
+- Sign in and enter your due date as the clinic gave it.
+
+- Open Log . Kicks and contractions are timed from that page, and both save with no signal.
+
+- Add the appointments you have left, with the questions you want to ask at each.
+
+- Ask your midwife or clinic when they'd want you to call. If your baby is moving less than usual, call them. Don't wait, and don't rely on a counter in any app.
+
+Step by step: Logging readings and symptoms .
+
+## Staying put
+
+If you like its weekly guides and you're on an iPhone, Pregnancy+ may suit you better. For both sets of prices in one place, see the Pregnancy+ compare page .
+
+Source: Pregnancy+ on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Sprout to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/sprout/
+
+Sprout is a pregnancy app from Med ART Studios, built around a timeline of the weeks, with a kick counter and a contraction timer. Its App Store page points to two more Sprout apps, one for the newborn and one for periods. Someone who uses Sprout from before a pregnancy to after it ends up with three apps, and that's the difference this page is about. Read from its App Store page, last checked December 20, 2026.
+
+## Save the journal first
+
+Sprout's page says you can turn your pregnancy journal into a PDF, to print or to share as a keepsake. Make that file before you change anything. It's the only export the page describes. Pregnancy Pal can't read it in, so it's yours to keep.
+
+## One app or three
+
+What you might need | Sprout | Pregnancy Pal |
+Week-by-week pregnancy | Yes, as a timeline | Yes |
+Kick counter | Yes | Yes |
+Contraction timer | Yes | Yes |
+Medication | You can track medications. Reminders aren't mentioned | Reminders, on Android |
+Period and cycle tracking | In a separate app, Fertility & Period Tracker | Yes, in the same record |
+Baby tracking after birth | In a separate app, Baby Tracker & Newborn Log | Yes, in the same record |
+Export your data | A journal PDF, as a keepsake | Your whole record |
+iPhone app | Yes, and iPad and Apple Watch | No. Use Safari |
+
+Sprout's page doesn't mention a report for your doctor, sharing with a partner, a community or a web version. Here the visit report is on Plus and Family, and the partner seat is on Family.
+
+## What Sprout Premium costs
+
+The page lists Premium at $3.99 for a week, $12.99 for a month and $49.99 for a year. It also lists a Sprout PREMIUM purchase at $7.99 and doesn't say how long that lasts. Pregnancy Pal's everyday record is on Free, Plus is $3.99 a month and Family is $6.99 a month.
+
+## Starting here
+
+Nothing comes across by itself, and old kick counts can stay in Sprout.
+
+- Make the journal PDF in Sprout and put it somewhere safe.
+
+- Sign in to Pregnancy Pal and enter your due date as the clinic gave it.
+
+- Copy each medicine from its label into Medication , with the times you take it.
+
+- Add your next appointment under Visits , with what you want to ask.
+
+## Who should stay with Sprout
+
+Stay if the timeline and the journal are why you open it, or if you want it on an iPad or an Apple Watch. We have no app for either. Both sets of prices are on the Sprout compare page .
+
+Source: Sprout on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from Stardust to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/stardust/
+
+Stardust tracks periods, ovulation and pregnancy, and keeps a partner in step with you. It also has a postpartum mode, for your own body after a birth. This page is for someone who started with Stardust for their cycle and is now pregnant, or thinking about it. The facts come from its App Store page, last checked December 20, 2026.
+
+## What "after the birth" means in each
+
+In Stardust it's about you. Its page doesn't mention tracking the baby.
+
+In Pregnancy Pal there are two records in one. Yours carries on, with your visits, readings and medication. The baby gets a section of their own for feeds, weight, length and vaccinations.
+
+## How the rest lines up
+
+What you might need | Stardust | Pregnancy Pal |
+Period and cycle tracking | Yes | Yes |
+Week-by-week pregnancy | Yes | Yes |
+Sharing with a partner | Yes | Yes, on Family |
+After the birth | A postpartum mode for your own body | You and the baby |
+iPhone app | Yes | No. Use Safari |
+
+Kicks, contractions, medication reminders, a report for your doctor, a community, exporting your data and a web version don't come up on its page.
+
+## Your partner's view
+
+If your partner already follows your cycle in Stardust, tell them before you change, because they won't see it here. A partner seat can show visits, kicks, medication and symptoms, and nothing about your cycle. None of those four is shared until you send a link and switch it on. The link works once, for 7 days. They need their own Google account, and they can read but never edit .
+
+## What to copy
+
+- The start dates of your recent periods. They go on the Cycle page, and with them you get an estimate of the next one.
+
+- Any waking temperatures you want to keep. They go on Fertile days , in Celsius or Fahrenheit.
+
+- Your due date, if you have one. Estimates pause once you're recorded as pregnant, and your cycle history stays.
+
+To begin, sign in with Google. There's no import from Stardust. An estimate in either app isn't contraception or a fertility test.
+
+## Price
+
+Stardust lists a monthly plan at $6.99, an annual plan at $29.99, and All Access at $24.99 without saying how long that lasts. In Pregnancy Pal, cycles are on Free. Plus is $3.99 a month and Family is $6.99 a month.
+
+## Reasons to keep Stardust
+
+Keep it if you're on an iPhone, your cycle comes first and your partner likes it there. For the whole list, open the Stardust compare page .
+
+Source: Stardust on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from The Bump to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/the-bump/
+
+The Bump is a pregnancy and baby app from The Knot, with a photo album that carries on through the first year. It also gives you your information as a CSV or PDF file, which helps when you're leaving. We took this from its App Store page, last checked December 20, 2026.
+
+## Start with the download
+
+Do this before you delete anything.
+
+- In The Bump, download your information. Take the PDF to read and the CSV if you use spreadsheets.
+
+- Save your album photos to your own phone. Pregnancy Pal doesn't have an album, so they can't move here.
+
+- Sign in to Pregnancy Pal and set your due date, or say that the baby is here.
+
+- With the PDF open, add your next visit and your current medicines. There's no way to upload the file itself.
+
+Keep the PDF. If a doctor asks about something from before you changed over, that's where it is.
+
+## Feature by feature
+
+What you might need | The Bump | Pregnancy Pal |
+Week-by-week pregnancy | Yes | Yes |
+Kick counter | Yes | Yes |
+Contraction timer | Yes | Yes |
+A report for your doctor | Yes | Yes, on Plus and Family |
+Baby tracking after birth | Yes | Yes |
+Export your data | Yes, CSV or PDF | Yes, on every plan |
+iPhone app | Yes | No. Use Safari |
+
+Period tracking, medication reminders, partner sharing, a community and a web version aren't mentioned on its page. If one of those matters to you, look inside the app before you decide.
+
+## What you'd gain here
+
+Two things, mostly. Your periods and the months of planning before a pregnancy are part of the record, so it doesn't begin at a positive test. And your partner can have a sign-in of their own that shows only the parts you switch on .
+
+You can leave us just as easily. Export is on every plan , Free included.
+
+## What it costs
+
+The Bump is free to download, with no in-app purchases listed. The report and the partner seat are what cost money here: Plus is $3.99 a month, and Family is $6.99 a month.
+
+## If it's the album you love
+
+Stay with The Bump if the keepsake album is the reason you open it, or if you want a free iPhone app. The rest of the comparison is on the The Bump compare page .
+
+Source: The Bump on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Moving from What to Expect to Pregnancy Pal
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/compare/what-to-expect/
+
+What to Expect is the app from the What to Expect brand, made by Everyday Health. You open it to read about the week you're in and to ask other people. You open Pregnancy Pal to write down what happened and find it again at an appointment. Those are different jobs, and some people will want both. What we say about it comes from its App Store page, last checked December 20, 2026.
+
+## Reading, asking and recording
+
+What you might need | What to Expect | Pregnancy Pal |
+Week-by-week pregnancy | Yes | Yes |
+Community | Yes | Yes, rooms by stage |
+Kick counter | Yes | Yes |
+Medication | You can log it. Reminders aren’t mentioned | You can log it, with reminders on Android |
+Baby tracking after birth | Yes | Yes |
+iPhone app | Yes | No. Use Safari |
+
+Its page doesn't mention period tracking, a contraction timer, a report for your doctor, sharing with a partner, exporting your data or a web version. We've left those out of the table because silence on a store page isn't a no.
+
+## Using the two together
+
+Nothing stops you. Read there, and record here. If you read something you want to ask about, open Today and write it as a question straight away. Questions go to the top of your visit report , so it's in front of you when the doctor asks if there's anything else.
+
+## Moving what you've logged
+
+There's no import from What to Expect.
+
+- If you've logged medicines there, open that list beside Pregnancy Pal and copy each one, checking the amount and the time against the label.
+
+- Sign in and set your due date. Your week is worked out from it.
+
+- If you've been counting kicks, start counting here from your next session. Old counts don't need to come across.
+
+- Set the reminders you want. They arrive on the Android app a few minutes either side of the time you pick. More about medication .
+
+## Cost
+
+What to Expect is free to download, with no in-app purchases listed. Pregnancy Pal's Free plan covers periods, visits, medication, kicks and feeds. Plus is $3.99 a month and Family is $6.99 a month.
+
+## If reading is the point
+
+Stay with What to Expect if what you enjoy is the reading and a big community, on an iPhone. We keep our rooms small, and posts that tell people to change their treatment come down . Both apps are laid out on the What to Expect compare page .
+
+Source: What to Expect on the App Store .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Pregnancy Pal for developers
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/
+
+Your record can be read and changed from outside Pregnancy Pal, by things you connect yourself. A script with an access key, an assistant such as Claude or ChatGPT, a server that hears about each change, or a calendar that shows your visits. You set them all up in Account , then Other apps , on every plan, Free included.
+
+What comes back is your record exactly as you wrote it. Nothing is worked out from it, and nothing is advice.
+
+## Four ways in
+
+Way | What it's for | Read |
+Access key and the API | Your own script or tool reads and changes your record, the way you would in the app | Access keys , The API |
+An assistant | Ask Claude, ChatGPT, Claude Code or Cursor to "add a question for my next visit" | Assistants |
+Webhooks | Pregnancy Pal tells your server when something changes | Webhooks |
+Calendar feed | Your visits, medication times and due date in Google Calendar or on an iPhone | Calendar feed |
+
+## What an outside app can reach
+
+| What |
+Read and change | Your own records: pregnancy, periods and cycles, fertility notes, readings, vitals, wellness, medication and doses, visits and visit questions, diet plans, baby, reminders and preferences |
+Read only | The partner view (what a partner shares with you), your partner link, and the community rooms. Other people are part of these, so only Pregnancy Pal itself changes them |
+Never | Anything in the list below |
+
+Deleting is a tick of its own for each part, off unless you tick it. An assistant never deletes in one step: it asks, and nothing goes until you say yes on Pregnancy Pal.
+
+### What an outside app can never do
+
+- Read anyone else's record. A partner's key sees only what that person chose to show them.
+
+- Post, reply, like or report in the community rooms. It can read them, nothing more.
+
+- See your sign-in, your two-step codes, your keys or your payments.
+
+- Change your plan, your email or who your partner is.
+
+- Delete anything an assistant asks to delete, until you say yes on Pregnancy Pal.
+
+- Get advice from us. It gets your records exactly as you wrote them, and nothing worked out from them.
+
+Two switches also stay in the app whatever a key can do: Suggestions and Speak . Both send parts of your record to an AI provider, so only you turn them on, in the app.
+
+## Limits by plan
+
+| Free | Plus | Family |
+Access keys | 5 | 25 | 50 |
+Requests a day | 5,000 | 50,000 | 100,000 |
+Webhook addresses | 3 | 20 | 40 |
+Assistant connections | 3 | 10 | 25 |
+Calendar feeds | 2 | 10 | 20 |
+
+Requests a day count every key and assistant of yours together, and the count starts again at midnight UTC. Use against your plan , on the same page, shows how many you've used today.
+
+## The addresses
+
+| |
+API base URL | https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1 |
+OpenAPI document, no key needed | https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1/openapi.json |
+The same, as Markdown | https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1/openapi.md |
+MCP server, for assistants | https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp |
+
+What changed and when: the changelog . Questions: the contact page .
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Access keys
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/access-keys/
+
+An access key lets a tool you run yourself use your record through the API . It reaches only the parts you tick, and it works like a password, so keep it out of anything you share. Keys start with pp_pat_ .
+
+## Making a key
+
+- In Account , open Other apps and press Make a key .
+
+- Say what it's for, such as "Kick count on my watch". Only you see the name.
+
+- Tick Read , Change or Delete for each part it needs. Delete is off unless you tick it.
+
+- Choose when it runs out: 30 days , 90 days , 365 days or Never .
+
+- Copy the key into your tool. This is the one time it shows without asking.
+
+Never is only for a key that reads. A key that can change or delete always runs out; untick Change and Delete to keep one for good.
+
+We email you each time a key is made. The key itself is never emailed.
+
+You can't widen a key later. Make a new one with the parts you need, and remove the old one.
+
+## What each tick reaches
+
+Part | Read | Change | Delete |
+Pregnancy | pregnancy:read | pregnancy:write | pregnancy:delete |
+Periods and cycles | cycle:read | cycle:write | cycle:delete |
+Readings and wellness | readings:read | readings:write | readings:delete |
+Medication | medication:read | medication:write | medication:delete |
+Visits | visits:read | visits:write | visits:delete |
+Food plans | food:read | food:write | food:delete |
+Baby | baby:read | baby:write | baby:delete |
+Reminders | reminders:read | reminders:write | reminders:delete |
+Preferences | preferences:read | preferences:write | |
+Shared with you by a partner | partner:read | | |
+Community rooms | rooms:read | | |
+
+The last two are read only, whatever else the key can do. Which records sit under each part is on the API page .
+
+## Showing a key again
+
+Press Show the key . It shows only if you signed in within the last 10 minutes; otherwise Pregnancy Pal asks you to choose your Google account again and brings you straight back. With two-step sign-in on, it asks for the six digits too, even on a browser that skips the code.
+
+## Replacing a key
+
+Press Replace . You get a new key at once, and the old one keeps working for 24 hours, so you have time to swap it in. Then it stops. The new key has the same name and ticks, and runs out after 90 days; a read-only key that never ran out gets one that never runs out either. Getting it needs the same fresh sign-in as showing it.
+
+## Removing a key
+
+Press Remove , then press again. It stops working straight away.
+
+## Checking what a key can do
+
+```
+curl -s "https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1/token" \
+
+-H "Authorization: Bearer $PP_KEY"
+```
+
+The answer names the kind of credential and its scopes:
+
+```
+{
+
+"data": {
+
+"kind": "pat",
+
+"user_id": "…",
+
+"client_id": null,
+
+"scopes": ["visits:read", "visits:write"]
+
+}
+
+}
+```
+
+## How many you can have
+
+5 keys on Free, 25 on Plus and 50 on Family. Every key in your list counts, including one that has run out, until you remove it. Replacing a key works even when you're at the limit.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# The Pregnancy Pal API
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/api/
+
+The API answers at one base URL, takes an access key as a bearer token and answers in JSON. The full machine description is the OpenAPI document ; this page is the same thing for people.
+
+```
+BASE=https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1
+
+PP_KEY=pp_pat_your_key_here
+```
+
+Every example below uses those two. The OpenAPI document needs no key, and neither does its Markdown copy:
+
+```
+curl -s "$BASE/openapi.json"
+
+curl -s "$BASE/openapi.md"
+```
+
+## Signing requests
+
+Send the key in the Authorization header:
+
+```
+curl -s "$BASE/appointments" -H "Authorization: Bearer $PP_KEY"
+```
+
+An assistant you connected through Pregnancy Pal's own sign-in page sends its token the same way. The API is for scripts and servers; it doesn't answer web pages on other sites.
+
+## What comes back
+
+One record is wrapped in data . A list adds meta :
+
+```
+{
+
+"data": [
+
+{
+
+"id": "…",
+
+"body": "Can I keep swimming in the third trimester?",
+
+"created_at": "2026-11-21T08:02:11.401Z"
+
+}
+
+],
+
+"meta": { "next_cursor": null, "limit": 20 }
+
+}
+```
+
+A new record answers 201 and a change 200 , each with the record. A delete with an access key answers 204 with no body; a delete from an assistant answers 202 and waits for your yes (see Assistants ). Bodies you send are JSON objects with Content-Type: application/json , 64 KB at most. Fields you don't send on a change stay as they are.
+
+## Errors
+
+Every error has the same shape. correlation_id lets us find the request in our logs if you write to us:
+
+```
+{
+
+"error": {
+
+"code": "invalid_token",
+
+"message": "The credential is missing, invalid, expired or revoked.",
+
+"correlation_id": "req_e179961729fddfc7"
+
+}
+
+}
+```
+
+That one is real: it's what curl -s "$BASE/readings" answers without a key.
+
+Code | Status | What happened |
+invalid_request | 400 | A field, filter, sort, limit or cursor isn't valid. details.issues names the fields |
+invalid_token | 401 | No key, or it's mistyped, has run out, was replaced more than 24 hours ago, or was removed |
+scope_required | 403 | The key wasn't given this. details.scope names the tick it needs |
+not_found | 404 | Nothing at this address for this key. Someone else's record answers the same |
+method_not_allowed | 405 | This address doesn't do that, such as writing to the community rooms |
+conflict | 409 | It already exists, or a rule in your record says no; the message says which |
+payload_too_large | 413 | The body is over 64 KB |
+rate_limited | 429 | Over 120 a minute for this key, or your plan's requests a day |
+internal | 500 | Our side. Try again, and quote the correlation_id if it keeps happening |
+
+## Pages of results
+
+A list returns 20 records unless you ask for between 1 and 50 with limit . When there are more, meta.next_cursor holds a cursor; send it back as cursor , with the same sort and filters, for the next page. null means the last page. A cursor that doesn't match its query, or has run out, answers 400 : start again without it.
+
+```
+curl -s "$BASE/readings?limit=50&sort=occurred_at" -H "Authorization: Bearer $PP_KEY"
+
+curl -s "$BASE/readings?limit=50&sort=occurred_at&cursor=CURSOR_FROM_META" -H "Authorization: Bearer $PP_KEY"
+```
+
+Filters are query parameters named after a field and a test, such as day.gte=2026-11-01&day.lt=2026-12-01 or kind.eq=kicks . Each list below names the ones it takes and the sorts it allows; the first sort is the default.
+
+## Rate limits
+
+Every answer carries RateLimit-Limit , RateLimit-Remaining and RateLimit-Reset (seconds until that window starts again) for whichever limit is closest. A 429 adds Retry-After . Each key may make 120 requests a minute. Each person may make 5,000 a day on Free, 50,000 on Plus and 100,000 on Family, across every key and assistant, counted again from midnight UTC. Over the day's count, apps are asked to wait; nothing you wrote is touched.
+
+## Your record
+
+Dates are YYYY-MM-DD , times of day HH:MM , and moments ISO 8601 with a time zone. Fields ending in _kg are kilograms and _cm centimetres, whatever units the app shows you. id , created_at and updated_at are set by Pregnancy Pal and never sent.
+
+### Pregnancy
+
+Scopes pregnancy:read , pregnancy:write , pregnancy:delete . Your pregnancy as you wrote it down.
+
+Fields: stage ( planning , pregnant or after ), expected_due_date , last_menstrual_period , baby_count , is_high_risk (whether your midwife or doctor called it high risk), clinic , doctor . A new one needs stage , baby_count and is_high_risk . Sort -updated_at or updated_at .
+
+```
+curl -s "$BASE/pregnancy" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X PATCH "$BASE/pregnancy/PREGNANCY_ID" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"clinic":"Riverside Clinic"}'
+```
+
+### Periods and fertility notes
+
+Scopes cycle:read , cycle:write , cycle:delete .
+
+Periods ( /periods ): start_date , end_date (once it has ended), is_active , notes . A new one needs start_date . Filters start_date.gte , start_date.lt ; sort -start_date or start_date .
+
+Fertility notes ( /fertility_notes ): what you noticed on a day while planning: day , temperature_c , mucus ( sticky , creamy or egg_white ), ovulation_test ( negative or positive ), note . Written once and removed, never changed, as on the cycle page. A new one needs day . Filters day.gte , day.lt ; sort -day or day .
+
+```
+curl -s "$BASE/periods?start_date.gte=2026-01-01" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X POST "$BASE/periods" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"start_date":"2026-11-18T00:00:00Z"}'
+
+curl -s "$BASE/fertility_notes?day.gte=2026-11-01" -H "Authorization: Bearer $PP_KEY"
+```
+
+### Readings, vitals and wellness
+
+Scopes readings:read , readings:write , readings:delete .
+
+Readings ( /readings ): one row per entry. kind is weight , blood_pressure , symptom , kicks or contraction ; then day , occurred_at , and the fields for that kind: weight_kg , systolic and diastolic , symptom and severity ( mild , moderate or bad ), kick_count , or duration_seconds and gap_seconds . Any reading can carry a note . A new one needs kind and day . A contraction's length and gap are written once, as in the app. Filters kind.eq , day.gte , day.lt ; sort -occurred_at or occurred_at .
+
+Vitals ( /vitals ): the daily rows carried over from before the record moved to separate entries: date , weight , systolic , diastolic , heart_rate , temperature , blood_sugar , mood (1 to 5), sleep_hours , water_glasses , kick_count , notes . A new one needs date and mood . Filters date.gte , date.lt ; sort -date or date .
+
+Wellness logs ( /wellness_logs ): one row each time you pressed. kind is water , movement , posture , eye_break or exercise ; then day , occurred_at , glasses , times , exercise_slug , note . Taking one back is a row of -1 , so rows are added or removed, never changed. A new one needs kind and day . Filters kind.eq , day.gte , day.lt .
+
+Wellness days ( /wellness_days ): how a day felt, as you scored it: date , mood , stress_level and energy_level (each 1 to 5), sleep_hours , sleep_quality ( poor , fair , good or excellent ), water_glasses , mood_emoji , notes . A new one needs date , mood , sleep_quality , stress_level and energy_level . Filters date.gte , date.lt .
+
+```
+curl -s "$BASE/readings?kind.eq=kicks&day.gte=2026-11-01" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X POST "$BASE/readings" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"kind":"kicks","day":"2026-11-21","kick_count":10}'
+
+curl -s -X POST "$BASE/wellness_logs" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"kind":"water","day":"2026-11-21","glasses":1}'
+
+curl -s -X DELETE "$BASE/readings/READING_ID" -H "Authorization: Bearer $PP_KEY"
+```
+
+### Medication and doses
+
+Scopes medication:read , medication:write , medication:delete .
+
+Medications ( /medications ): the tablets on your list, as your doctor or midwife wrote them: name , dose , first_time , second_time , prescribed_by , refill_note , remind , removed_at . A new one needs name , dose and first_time . There is no delete: setting removed_at takes a tablet off your list, and the row stays because the doses already pressed point at it. Sort first_time .
+
+Doses ( /doses ): each time you marked a dose taken or not taken: medication_id , day , scheduled_time (which of its times), taken , occurred_at , note . The last press on a time is what counts. A new one needs medication_id , day , scheduled_time and taken . Filters medication_id.eq , day.gte , day.lt .
+
+```
+curl -s "$BASE/medications" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X POST "$BASE/doses" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" \
+
+-d '{"medication_id":"MEDICATION_ID","day":"2026-11-21","scheduled_time":"08:00","taken":true}'
+
+curl -s -X PATCH "$BASE/medications/MEDICATION_ID" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"removed_at":"2026-11-21T10:00:00Z"}'
+```
+
+### Visits and visit questions
+
+Scopes visits:read , visits:write , visits:delete .
+
+Visits ( /appointments ): your visits and scans: title , type ( checkup , ultrasound , test , specialist or class ), provider , location , date (when it starts), duration_minutes , notes , status ( scheduled , completed , cancelled or rescheduled ), cancellation_reason . A cancel or a move is a change. A new one needs title , type , date and duration_minutes . Filters date.gte , date.lt ; sort date or -date .
+
+Visit questions ( /visit_questions ): the questions kept for your next visit, each a body of up to 500 characters. Written and removed, never changed.
+
+```
+curl -s "$BASE/appointments?date.gte=2026-11-21T00:00:00Z" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X POST "$BASE/appointments" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" \
+
+-d '{"title":"Booking visit","type":"checkup","date":"2026-12-03T09:30:00Z","duration_minutes":30,"location":"Riverside Clinic"}'
+
+curl -s -X POST "$BASE/visit_questions" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"body":"Which scans are booked after week 20?"}'
+```
+
+### Food plans
+
+Scopes food:read , food:write , food:delete . Diet plans ( /diet_plans ): name , description , trimester (1 to 3), total_calories , is_active , pregnancy_profile_id , and a daily range for each target as target_<name>_min and target_<name>_max , where the names are calories , protein , carbohydrates , fat , fiber , calcium , iron , folate and vitamin_d . A new plan needs name , trimester , total_calories and every target range. The meals inside a plan stay in the app. Sort -updated_at or updated_at .
+
+```
+curl -s "$BASE/diet_plans" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X PATCH "$BASE/diet_plans/PLAN_ID" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"name":"Second trimester, vegetarian"}'
+```
+
+### Baby
+
+Scopes baby:read , baby:write , baby:delete . All three are written and removed, never changed.
+
+Feeds ( /baby_feeds ): day , started_at , side ( left or right ), minutes . All four are needed. Filters day.gte , day.lt ; sort -started_at or started_at .
+
+Growth ( /baby_growth ): what the clinic measured: age_weeks , weight_kg , length_cm . A new one needs age_weeks and weight_kg . Sort age_weeks or -age_weeks .
+
+Vaccinations ( /baby_vaccinations ): what the clinic gave or booked, in the clinic's words: visit_name , vaccine , given_on , status ( given or booked ). A new one needs visit_name and status . We never say which vaccination is due: schedules differ by country.
+
+```
+curl -s "$BASE/baby_feeds?day.gte=2026-11-20" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X POST "$BASE/baby_vaccinations" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"visit_name":"Eight-week visit","status":"booked"}'
+```
+
+### Reminders
+
+Scopes reminders:read , reminders:write , reminders:delete .
+
+Visit reminders ( /visit_reminders ): appointment_id (the visit it belongs to), time (when it goes off), method ( push , email or sms ), and sent , which Pregnancy Pal sets. A new one needs appointment_id and time . Sort time or -time .
+
+Wellness reminders ( /wellness_reminders ): one per tracker, so its id is the tracker's name: water , movement , posture or eye_break . Fields kind , enabled , from_time , until_time , every_minutes (30, 60 or 120). A new one needs kind .
+
+```
+curl -s -X POST "$BASE/visit_reminders" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"appointment_id":"APPOINTMENT_ID","time":"2026-12-02T18:00:00Z"}'
+
+curl -s -X PATCH "$BASE/wellness_reminders/water" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"enabled":true,"from_time":"09:00","until_time":"18:00","every_minutes":60}'
+```
+
+### Preferences
+
+Scopes preferences:read , preferences:write . One row, which you can read and change but not add or remove: language , weight_unit , height_unit , temperature_unit , time_zone , the notify_appointments , notify_medication , notify_daily_tips , notify_diet_reminders and notify_milestones switches, quiet_from and quiet_to , diet_tags (any of vegetarian , dairy-free , gluten-free , nut-free ) and allergies . The look of the app and the two AI switches, Suggestions and Speak, stay in the app.
+
+```
+curl -s "$BASE/preferences" -H "Authorization: Bearer $PP_KEY"
+
+curl -s -X PATCH "$BASE/preferences/PREFERENCES_ID" -H "Authorization: Bearer $PP_KEY" \
+
+-H "Content-Type: application/json" -d '{"quiet_from":"22:00","quiet_to":"07:00"}'
+```
+
+## Shared with other people, read only
+
+These answer GET only. Writing to them answers 405 , whatever the key can do.
+
+Partner view ( /partner_view , scope partner:read ): what a partner shares with you, only the parts they switched on and only while they share: active , owner_name , and the visits , kicks , meds and symptoms lists. It's exactly what the partner page shows you in the app.
+
+Partner link ( /partner_link , scope partner:read ): whether the partner you invited has accepted: state ( pending , accepted , revoked or taken_back ), invited_at , accepted_at , closed_at , expires_at . The invited address and the invite itself stay out.
+
+Community rooms (scope rooms:read ): /rooms with name , description , category , members (a count) and joined ; /room_posts with author_name (first name), author_week , body , tags and mine , filter room_id.eq , newest first; /room_replies , filter post_id.eq , oldest first.
+
+```
+curl -s "$BASE/partner_view" -H "Authorization: Bearer $PP_KEY"
+
+curl -s "$BASE/room_posts?room_id.eq=ROOM_ID&limit=10" -H "Authorization: Bearer $PP_KEY"
+```
+
+## Calendar events
+
+/calendar (scope visits:read ) lists what a calendar feed would show, as events with part ( visits , meds , due or reminders ), title , starts_at and ends_at , earliest first. A key sees only the parts its scopes reach. To put them in a calendar app, use a calendar feed .
+
+```
+curl -s "$BASE/calendar" -H "Authorization: Bearer $PP_KEY"
+```
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Assistants
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/assistants/
+
+An assistant such as Claude can read and change your record when you connect it to Pregnancy Pal's MCP server. You sign in on Pregnancy Pal, tick what it may reach, and from then on you can ask it things like "move my scan to Thursday at 10" or "what questions am I keeping for the next visit?". It gets your records exactly as you wrote them, never advice from us.
+
+The address to give your assistant:
+
+```
+https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp
+```
+
+It's also under Account , Other apps , Assistants , with a copy button.
+
+## Connecting
+
+### Claude
+
+- In Claude, open Settings , then Connectors .
+
+- Choose Add custom connector . Call it Pregnancy Pal and paste the address above.
+
+- Press Connect . Claude opens Pregnancy Pal, where you sign in and tick what it can do.
+
+- In a chat, switch the connector on from the tools menu when you want it.
+
+### ChatGPT
+
+- In ChatGPT, open Settings , then Apps and Connectors .
+
+- Under Advanced settings , turn on Developer mode , then choose Create .
+
+- Call it Pregnancy Pal, paste the address above, and choose OAuth for signing in.
+
+- ChatGPT opens Pregnancy Pal. Sign in and tick what it can do.
+
+### Claude Code
+
+-
+In a terminal, run:
+
+```
+claude mcp add --transport http pregnancy-pal https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp
+```
+
+-
+Start Claude Code and type /mcp . Choose pregnancy-pal , then Authenticate .
+
+-
+Your browser opens Pregnancy Pal. Sign in and tick what it can do.
+
+### Cursor
+
+-
+Open ~/.cursor/mcp.json , or create it, and add:
+
+```
+{
+
+"mcpServers": {
+
+"pregnancy-pal": { "url": "https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp" }
+
+}
+
+}
+```
+
+-
+In Cursor Settings, open MCP and press Connect beside pregnancy-pal .
+
+-
+Your browser opens Pregnancy Pal. Sign in and tick what it can do.
+
+## What you agree to
+
+Connecting opens a Pregnancy Pal page that names the app and the address it sends you back to. If that isn't where you came from, press Deny . Below it are the same parts as for an access key , each with Read and Change , and Ask to delete in place of Delete. Untick anything it doesn't need, give the connection a name you'll recognise, and press Approve .
+
+A request to connect lasts 10 minutes. If it runs out, nothing was shared; start again from the app. We email you each time an assistant is connected.
+
+The assistant sees only the tools you allowed: list_ and get_ for each part it reads, create_ and update_ for each part it changes, and prepare_delete_ for each part it may ask to delete. What a partner shares and the community rooms are read only here too.
+
+## Deletes wait for your yes
+
+An assistant never deletes anything itself. When you ask it to, it prepares the delete and gives you a link to pregnancypal.aoneahsan.com/developers/confirm/… . The same pending deletes show under Asked to delete, waiting for you in Other apps.
+
+The page shows what it is, as your record shows it right now, and what goes with it: deleting a visit takes its reminders too, while your questions for the visit stay in your list. Press Delete it or Keep it . Deleting needs a sign-in from the last 10 minutes, or the six digits when two-step sign-in is on.
+
+Each request runs out 10 minutes after the assistant made it. There's no way to send the assistant a no: if you keep it, the request runs out on its own and the assistant is told it ran out. Nothing is deleted either way until you press Delete it.
+
+## Renaming and disconnecting
+
+Every connection is listed under Connected , with the app's own name, the address it sends you back to, and when it was last used.
+
+- Rename gives it a name of 1 to 60 characters. Leave it empty to go back to the app's own name.
+
+- Remove , then press again, disconnects it. It can't reach your record any more, from that moment.
+
+## How many you can connect
+
+3 assistants on Free, 10 on Plus and 25 on Family. Every request an assistant makes counts towards your plan's requests a day , with your keys.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Calendar feed
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/calendar-feed/
+
+A calendar feed is a private address your calendar app subscribes to. It checks the address now and then and shows what's in it: the parts of your record you chose, and nothing else. The feed only reads; nothing in your calendar changes your record.
+
+## Making a feed
+
+In Account , open Other apps , then Calendar feed , and press Make a feed . It asks two things.
+
+What goes in. Any of:
+
+- Visits and scans
+
+- Medication times
+
+- Your due date
+
+- Visit reminders
+
+What each event says.
+
+- Just "Pregnancy Pal" and the time. Every event is titled Pregnancy Pal.
+
+- The names in your record , like "Glucose test".
+
+Calendars are often shared with family or work. Plain titles keep what each one is between you and your record.
+
+The address shows once, when the feed is made. Anyone who has it can see what's in the feed, so keep it to your own calendar. We email you that a feed was made and what it shows.
+
+## Adding it to your calendar
+
+- Google Calendar: Other calendars, then From URL , and paste the address.
+
+- iPhone: Settings, Calendar, Accounts, Add Account, Other, Add Subscribed Calendar , and paste the address.
+
+The feed holds events from 90 days back to about 400 days ahead. Calendar apps decide how often they check, so a change can take a while to show.
+
+## Changing or removing a feed
+
+You can change what a feed shows and how its events are titled at any time; the address stays the same.
+
+Show the address shows it again within 10 minutes of a sign-in, with the six digits when two-step sign-in is on.
+
+Remove , then press again, and the calendar stops updating. It keeps what it already had until it next checks.
+
+## How many you can have
+
+2 feeds on Free, 10 on Plus and 20 on Family.
+
+For the same events in a script, use the /calendar endpoint with an access key.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Developers changelog
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/changelog/
+
+Newest first. The API is version v1 .
+
+## 2026-11-21: the open platform
+
+Your record opened to the tools you connect yourself, on every plan.
+
+- Access keys that start with pp_pat_ , with Read, Change and Delete ticked per part; Never only for a key that reads; shown again within 10 minutes of a sign-in; replaced with 24 hours of overlap.
+
+- The API at https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1 , with an OpenAPI document. Your own records read and change; the partner view, the partner link and the community rooms read only.
+
+- Assistants through the MCP server at https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp , for Claude, ChatGPT, Claude Code and Cursor. An assistant's delete waits for your yes.
+
+- Webhooks signed the Standard Webhooks way, carrying only an id, a kind and a time unless an address has Include what was written on.
+
+- Calendar feeds that choose their parts and their titles.
+
+- Two-step sign-in with ten recovery codes and an opt-in 7-day remembered browser.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Two-step sign-in
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/two-step-sign-in/
+
+Two-step sign-in asks for six digits from an authenticator app after you choose your Google account. Someone who gets into your Google account still can't open your record. It's your choice, and your record works the same either way. Turn it on in Account , then Security .
+
+Accounts that run the admin pages are the exception: those pages stay closed until two-step sign-in is on, and staff can't turn it off.
+
+## Setting it up
+
+- Press Set up two-step sign-in .
+
+- Add Pregnancy Pal to an authenticator app on your phone, such as Google Authenticator, Microsoft Authenticator or 1Password. Point the camera at the code, or type the setup key instead; choose "time-based" if it asks.
+
+- Type the six digits it shows, and press Check the code .
+
+- Keep your ten recovery codes, then press Turn on two-step sign-in .
+
+If a code doesn't match, check the phone's clock is set automatically; codes change every 30 seconds.
+
+## Recovery codes
+
+If you lose your phone, one recovery code gets you in instead of the six digits. You get ten, each works once, and we show them only when they're made, so keep them somewhere other than your phone: printed, or in a password manager. Copy all ten and Download as a file are there to help.
+
+Security shows how many are left. Make new recovery codes replaces the whole set; the old ten stop working as soon as the new ones are made. It needs a sign-in from the last 10 minutes and the six digits.
+
+## Signing in
+
+After Google, type the six digits for Pregnancy Pal. After five codes that don't match there's a 10-minute wait, or you can use a recovery code.
+
+Remember this browser for 7 days is unticked unless you tick it. Ticked, that browser asks for Google only until the week is up; signing out of it forgets it. Use it only on a browser that's yours alone. Security lists every browser that skips the code, with Forget on each and Forget every browser .
+
+A remembered browser still asks for the six digits to show a key or a secret, and for the admin pages.
+
+## Losing your phone
+
+With a recovery code: on the code page, choose Lost your phone? , then Use a recovery code instead . You're in, two-step sign-in stays on, and Pregnancy Pal asks you to set up an authenticator on the phone you have now. Do it straight away, so the next sign-in works. We email you that a recovery code was used.
+
+Without your phone or any recovery code: write to us from the contact page , from the email address on your account.
+
+## What support can and can't do
+
+To be sure it's you, we check at least two of these:
+
+- you wrote from the email address on the account
+
+- you named the month the account was made
+
+- you gave the reference on your last plan receipt
+
+We never ask about your record, your health or your dates to prove who you are.
+
+Once two checks pass, support can reset two-step sign-in. That turns it off and forgets every browser that skips the code, and we email you straight away. Every reset is logged with the help request it came from.
+
+Support can't reset it for an account that runs the admin pages, and can't reset a suspended account until it's restored. After a reset, turn it on again in Security whenever you like.
+
+## A new phone, or turning it off
+
+Set up a new phone , in Security, asks for a code from the phone you have now; the old phone stops working once the new one is set up.
+
+Turn off two-step sign-in needs a code from your phone as well. Your recovery codes stop working with it, and any browser that skipped the code goes back to asking for Google only.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Webhooks
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/developers/webhooks/
+
+Pregnancy Pal sends a short signed message to your server each time something you choose happens in your record. By default the message says what happened, its id and when. What you wrote stays in your record, and your server reads it with an access key if it needs it.
+
+## Adding an address
+
+In Account , open Other apps , then Webhooks , and press Add an address .
+
+- Where we send it. An https:// address on the public internet. We refuse plain http:// , a name and password inside the address, ports other than 443 and 8443, private networks, and Pregnancy Pal's own addresses.
+
+- When to send. Tick the events you want, at least one.
+
+- Include what was written. Off unless you turn it on. See the two kinds of payload .
+
+The signing secret shows once, when the address is added; it starts with whsec_ . We email you each time an address is added.
+
+3 addresses on Free, 20 on Plus and 40 on Family.
+
+## Events
+
+Event | When |
+pregnancy.updated | Due date, stage or details changed |
+period.logged · period.updated · period.deleted | A period written down, changed or removed |
+fertility.noted · fertility.deleted | A fertile-day note added or removed |
+reading.logged · reading.updated · reading.deleted | Weight, blood pressure, a symptom, kicks or a contraction, or a daily vitals row, written down, corrected or removed |
+wellness.logged · wellness.updated · wellness.deleted | Water, movement, posture, an eye break, exercise or a day's scores written down, changed or removed |
+medication.added · medication.updated · medication.removed | A tablet added to your list, a dose or time changed, taken off your list |
+medication.logged | A dose marked as taken or not taken |
+appointment.created · appointment.updated · appointment.deleted | A visit booked; changed, moved or cancelled; removed |
+diet_plan.created · diet_plan.updated · diet_plan.deleted | A food plan made, changed or removed |
+baby.logged · baby.deleted | A feed, a growth measurement or a vaccination written down or removed |
+reminder.set · reminder.changed · reminder.removed | A visit or wellness reminder set, its time changed, or removed |
+partner.linked · partner.unlinked | Your partner accepted the invite; sharing ended |
+webhook.test | You pressed Send a test event |
+
+A change is only sent when something you wrote changed, not when a row is merely saved again.
+
+## What a delivery carries
+
+Every delivery is a POST with a JSON body of type , timestamp and data .
+
+With Include what was written off , data holds only the record's id , its kind and the moment it happened:
+
+```
+{
+
+"type": "appointment.created",
+
+"timestamp": "2026-11-21T09:12:04.118Z",
+
+"data": {
+
+"id": "6f1d2c9e-41b8-4a57-9c3e-2b7a0d5e8f14",
+
+"kind": "checkup",
+
+"occurred_at": "2026-11-21T09:12:04.118412+00:00"
+
+}
+
+}
+```
+
+kind tells records of one event apart:
+
+Event family | kind |
+reading.* | the reading's kind ( weight , blood_pressure , symptom , kicks , contraction ), or vitals for a daily vitals row |
+wellness.* | the tracker ( water , movement , posture , eye_break , exercise ), or day for a day's scores |
+appointment.* | the visit's type ( checkup , ultrasound , test , specialist , class ) |
+baby.* | feed , growth or vaccination |
+reminder.* | visit , or the tracker for a wellness reminder |
+medication.* | medication |
+period.* , fertility.* , pregnancy.updated , diet_plan.* , partner.* | period , fertility , pregnancy , diet_plan , partner |
+
+With Include what was written on , data also holds the same fields the API returns for that record, no more:
+
+```
+{
+
+"type": "appointment.created",
+
+"timestamp": "2026-11-21T09:12:04.118Z",
+
+"data": {
+
+"id": "6f1d2c9e-41b8-4a57-9c3e-2b7a0d5e8f14",
+
+"kind": "checkup",
+
+"occurred_at": "2026-11-21T09:12:04.118412+00:00",
+
+"title": "Booking visit",
+
+"type": "checkup",
+
+"provider": "Riverside Midwives",
+
+"location": "Riverside Clinic",
+
+"date": "2026-12-03T09:30:00+00:00",
+
+"duration_minutes": 30,
+
+"notes": null,
+
+"status": "scheduled",
+
+"cancellation_reason": null,
+
+"created_at": "2026-11-21T09:12:04.118412+00:00",
+
+"updated_at": "2026-11-21T09:12:04.118412+00:00"
+
+}
+
+}
+```
+
+For a reading, a wellness log or a dose, occurred_at in this version is the record's own time. A deleted record sends what it held when it was removed.
+
+Turning it on needs a sign-in from the last 10 minutes, with the six digits when two-step sign-in is on. From then on, the readings, names and notes you write leave for that address, so anyone who can see your server's logs can see them. You can turn it off again at any time.
+
+webhook.test carries { "message": "Test event" } as its data .
+
+## Checking a delivery came from us
+
+Deliveries are signed the Standard Webhooks way. Each carries three headers:
+
+Header | |
+webhook-id | The message id, such as msg_… . The same on every retry and on Send again, so you can skip one you've seen |
+webhook-timestamp | When this attempt was signed, in seconds since 1970 |
+webhook-signature | v1, and a base64 HMAC-SHA256 of id.timestamp.body , keyed with your secret without its whsec_ and base64-decoded. During a secret change it holds two, separated by a space |
+
+Check the signature against the raw body exactly as received , before any JSON parsing, and refuse a timestamp more than five minutes from your clock.
+
+### Node
+
+```
+import { createHmac, timingSafeEqual } from 'node:crypto';
+
+const TOLERANCE_SECONDS = 300;
+
+export function verifyPregnancyPal(secret, headers, rawBody) {
+
+const id = headers['webhook-id'];
+
+const timestamp = headers['webhook-timestamp'];
+
+const signatures = headers['webhook-signature'];
+
+if (!id || !timestamp || !signatures) return false;
+
+if (Math.abs(Date.now() / 1000 - Number(timestamp)) > TOLERANCE_SECONDS) return false;
+
+const key = Buffer.from(secret.replace(/^whsec_/, ''), 'base64');
+
+const expected = createHmac('sha256', key).update(`${id}.${timestamp}.${rawBody}`).digest();
+
+return signatures.split(' ').some((entry) => {
+
+const [version, value] = entry.split(',');
+
+if (version !== 'v1' || !value) return false;
+
+const given = Buffer.from(value, 'base64');
+
+return given.length === expected.length && timingSafeEqual(given, expected);
+
+});
+
+}
+```
+
+With Express, read the body raw on that route, express.raw({ type: 'application/json' }) , and pass req.body.toString('utf8') .
+
+### Python
+
+```
+import base64
+
+import hashlib
+
+import hmac
+
+import time
+
+TOLERANCE_SECONDS = 300
+
+def verify_pregnancy_pal(secret: str, headers: dict, raw_body: bytes) -> bool:
+
+msg_id = headers.get("webhook-id")
+
+timestamp = headers.get("webhook-timestamp")
+
+signatures = headers.get("webhook-signature")
+
+if not msg_id or not timestamp or not signatures:
+
+return False
+
+if abs(time.time() - int(timestamp)) > TOLERANCE_SECONDS:
+
+return False
+
+key = base64.b64decode(secret.removeprefix("whsec_"))
+
+signed = f"{msg_id}.{timestamp}.".encode() + raw_body
+
+expected = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
+
+for entry in signatures.split(" "):
+
+version, _, value = entry.partition(",")
+
+if version == "v1" and hmac.compare_digest(value, expected):
+
+return True
+
+return False
+```
+
+With Flask, pass request.get_data() and request.headers .
+
+## Answering, retries and turning off
+
+Answer with any 2xx within 10 seconds and the delivery is done. Anything else, or no answer, is tried again: 5 seconds later, then 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours, eight tries in about 27 hours. After the last, the delivery shows as failed in the log.
+
+An address that fails without a break for 5 days is turned off, and so is one that answers 410 Gone , at once. We email you when it happens. Turn back on starts sending again; missed events aren't sent, so use Send again in the log for any you need. It goes with the same webhook-id .
+
+Every delivery carries the User-Agent PregnancyPal-Webhooks/1.0 .
+
+## Managing an address
+
+- What we sent lists each delivery with its id, when, and how your address answered.
+
+- Send a test event sends webhook.test now.
+
+- Pause stops sending until you press Resume .
+
+- Show the signing secret needs a sign-in from the last 10 minutes, with the six digits when two-step sign-in is on.
+
+- Replace the secret gives a new one. For 24 hours we sign with both, so your server keeps working while you swap it in.
+
+- Remove , then press again: nothing more is sent.
+
+Edit this page
+Last updated on Nov 21, 2026 by Ahsan Mahmood
+
+---
+
+# Sign in and set your dates
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/getting-started/sign-in/
+
+- Open Pregnancy Pal and press Continue with Google . There's no password to remember or lose, and the same account opens the same record on every device.
+
+- Tell us your stage: before, during or after.
+
+- Add your dates. Use the due date your clinic gave you. If you don't have one, the first day of your last period gives an estimate.
+
+You can change your dates whenever your clinic moves them, in Profile , under your pregnancy details. The tape on every page moves with them.
+
+## Had an account before?
+
+Most accounts have already moved across. If we wrote to you about yours, sign in with Google to claim it .
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Today, your main page
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/getting-started/today/
+
+Today is the page the app opens on. It shows where you are on the tape, from before pregnancy to the months after, and under that the few things you're likely to do now.
+
+## What's on it
+
+- Your week , and the days until your due date as your clinic set it.
+
+- Kicks , with a press for each one you feel.
+
+- Water , a press for each glass, counted out of 8.
+
+- Doses due today, to tick when you've taken them.
+
+- Your weight , with a link to all your readings.
+
+- Your next visit , with the report you'll bring to it one press away.
+
+If you've logged the same symptom on several of the last ten days, Today says so and suggests you ask your doctor about it. It doesn't say what it might mean. Suggestions can look across more of your record, if you turn them on.
+
+## A normal morning
+
+You wake up, tick your morning tablet, and press a glass of water. On the bus a question for Thursday's appointment comes to you, so you write it down. That's the day's record, and none of it needed a form.
+
+Kicks, water and doses save as you press them, even with no signal . Questions you write go first on your visit report .
+
+Not sure about something on the lunch menu? The Food page has a search.
+
+## If the week looks wrong
+
+Your week comes from the due date your clinic gave you, or from the first day of your last period. If the clinic moves your date, change it in Profile , under your pregnancy details. Setting your dates has the steps.
+
+## When you want to be shown
+
+Every main page has a Show me around button at the top, for a short tour of that page.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Contact and policies
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/help/contact/
+
+Use the contact page . A person on the team reads it, and we usually reply to email within two business days.
+
+That's too slow for anything urgent, and we can't give medical advice. For an urgent concern about your pregnancy, call your doctor or midwife. In a medical emergency, contact your local emergency services.
+
+## Help us help you
+
+If something isn't working, tell us:
+
+- which page you were on;
+
+- what you pressed, and what you saw;
+
+- whether it was the Android app or a browser, and which browser.
+
+Please leave health details out. We don't need your readings to fix a button.
+
+## Check these first
+
+You want to | Go to |
+Get back an account we wrote to you about | Claiming an older record |
+Download or delete everything | Export or delete your data |
+Know why a log says it's waiting | No signal, and updates |
+Change what your partner sees | Sharing with a partner |
+
+## An idea, or something missing
+
+Signed in, Feedback shows what other people have asked for. Add your voice to one of those, or write a new one.
+
+Midwives, doctors, dietitians, translators and designers are welcome too. The Get involved page has a short form.
+
+## The policies
+
+There's one copy of each, and it lives with the app: the Privacy Policy , the Terms of Service and the Cookie Policy .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Questions people ask
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/help/faq/
+
+These are the ones we hear most. There are more on the app's questions page , and you can always write to us .
+
+## I'm only planning right now. Is it for me?
+
+Yes. Start with your periods, fertile-day estimates and questions for your doctor. They carry over if you get pregnant.
+Periods and fertile days
+
+## How does it work out my week?
+
+From the first day of your last period, or the due date your clinic gave you. Use whichever you have, and change it if your clinic moves the date.
+Sign in and set your dates
+
+## Does Pregnancy Pal give medical advice?
+
+No. It keeps your record and can make suggestions from it. Only your doctor or another qualified professional can tell you what to do.
+What a suggestion is
+
+## Can my partner see everything?
+
+Only what you share, and only after you invite them. The invitation works once, for 7 days, and only for the Google account you made it for. You can take it back whenever you like.
+Sharing with a partner
+
+## What happens to my older history on Free?
+
+It stays stored, and it's in your export. On Free you look back through your current pregnancy. The rest shows again if you move to Plus or Family.
+Plans
+
+## Do you count what I do in the app?
+
+Yes. We count how the app is used, to improve it, and what you log stays out of those counts.
+Cookie Policy
+
+## Can I connect Claude, ChatGPT or my own app?
+
+Yes, on every plan. Each one reaches only the parts you tick, and an assistant's delete waits for your yes.
+Pregnancy Pal for developers
+
+## Is there an iPhone app?
+
+Not yet. Use it in Safari, with the same Google account and the same record.
+Get Pregnancy Pal
+
+## Can I bring my history from another app?
+
+There's no import. You copy your due date, your next visit, your medicines and recent period dates, and carry on from today.
+Coming from another app
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# No signal, and updates
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/help/offline-and-updates/
+
+Signal goes in lifts, hospital basements and on long drives. Here's what Pregnancy Pal does when that happens.
+
+## What you can still do
+
+With no signal | Works? |
+Read your record | Yes, anything already kept on that device |
+Kicks and contractions | Yes, they sync later |
+Water, symptoms, doses you've taken and feeds | Yes, they sync later |
+Save a blood pressure or weight reading, or log a period | Needs a connection |
+Add or change a visit or a medicine | Needs a connection |
+Speak and suggestions | Needs a connection |
+
+A banner says you're offline and how many logs are waiting. When you're back, they sync by themselves, with no duplicates.
+
+## Two things to watch
+
+In a browser, keep the tab open. Reloading the page needs a connection. The Android app opens without one, so if your clinic has no signal, take the app.
+
+Don't sign out with logs waiting. Signing out clears the device, and anything that hasn't synced goes with it.
+
+If one log can't be saved, we tell you and keep it on the device so you can try again. If it still won't save, tell us what you saw .
+
+## Updates
+
+Updates arrive by themselves. An open tab picks up the new version the next time you change page. Now and then an update is required. The app says so, with one button to update.
+
+## Before you go into hospital
+
+Open the app on the phone you're taking while you still have a signal, and look at your visits and your questions once. Then they're there to read. Contractions can be timed from the first one, signal or not. If you're not sure whether to go in, call your midwife or clinic. An app can't tell you.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# What Pregnancy Pal is
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/intro/
+
+Pregnancy Pal is one record for before, during and after pregnancy. It keeps your periods, visits, readings, medication, kicks, feeds and vaccinations together, and lets your partner see the parts you choose.
+
+It isn't only for a pregnancy. You can start with your periods or with planning, and everything carries over if you get pregnant. It doesn't stop at the birth either: your baby gets a section of their own.
+
+## What it won't do
+
+Pregnancy Pal keeps your record and can make suggestions from it. It doesn't diagnose or treat. If you think it's an emergency, contact your local emergency services. For anything urgent about your pregnancy, call your doctor or midwife.
+
+## Where it runs
+
+Any modern browser, and our Android app. Sign in with Google on either and it's the same record. There's no iPhone app yet, so on an iPhone use it in Safari.
+
+## Where to start
+
+- Sign in and set your dates
+
+- Today, your main page
+
+- What each plan includes
+
+- Questions people ask
+
+- Open the app
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Plans
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/plans/
+
+There are three plans. You can write everything down on Free, and you pay when you want the report, your older history or a seat for your partner.
+
+| Free | Plus | Family |
+Price | $0 | $3.99 a month | $6.99 a month |
+Periods, visits, medication, kicks, feeds | Yes | Yes | Yes |
+Reminders | 5 | 25 | 25 each |
+History you can look back through | Current pregnancy | All of it | All of it |
+The visit report and PDF records | | Yes | Yes |
+A seat for your partner | | | Yes |
+AI suggestions a month | 5 | 25 | 25 |
+Speak drafts a month | 20 | 100 | 100 |
+Export and delete your data | Yes | Yes | Yes |
+
+There's no card needed to start. Prices were read from the app on December 20, 2026, and the plans page always shows the current ones.
+
+## Which one fits
+
+Free is enough if you're keeping a record for yourself, or if you're only tracking periods for now.
+
+Plus is for appointments. The visit report puts your questions first, and you can print it or save a PDF. It also suits a second pregnancy, when you'll want to look back at the first.
+
+Family is Plus with a second person. Your partner signs in with their own Google account, gets their own 25 reminders, and sees only what you switch on . Your partner doesn't pay separately.
+
+## What counts as a reminder
+
+Each dose time and each visit reminder is one. A tablet you take morning and night uses two. If you've used them all you can still add the medicine or the visit. It just won't remind you.
+
+## If you go back to Free
+
+What you've written stays stored. Anything older than your current pregnancy is out of view but still in your export , and it shows again if you return to Plus or Family.
+
+## On every plan
+
+Medical reminders and safety notes are never behind a price.
+
+## Inviting a friend
+
+Your page has a link to send to a friend. When they join and their email is confirmed, you get points and a stamp, and enough friends earn a free month of a paid plan. The exact numbers are on your invite page . We show a count, never who joined, and we never contact anyone for you.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# After the birth
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/baby/
+
+The baby gets a section of their own, with three tabs: Feeds , Vaccinations and Growth . Your own record carries on beside it.
+
+## Feeds, with one hand
+
+Press a side to start. The timer keeps going if your phone locks or you leave the page, and pressing the other side switches. Press again to stop and save.
+
+The page shows today's feeds and minutes, when the last one was, and which side to start on next if you're switching. Feeds save with no signal , so it doesn't matter where you are.
+
+If you forgot to press the timer, use Add one by hand : the time, the side and the minutes.
+
+## The vaccination card
+
+Copy each entry from the card your clinic gave you: what they call the visit, the vaccine, the date, and whether it's been given or only booked. Years from now a school or a new doctor may ask, and it'll be here.
+
+Schedules differ by country, so we never tell you what's due. Your baby's doctor or clinic decides.
+
+## Weight and length
+
+Enter your baby's age in weeks and what the clinic measured. You get your baby's own line over time. There's no chart of other babies behind it, because your doctor or clinic is the one who can say what the numbers mean.
+
+If a number looks like a slip, 35 kilos for 3.5, the page asks you to check it against the clinic's note.
+
+## If you're worried
+
+Call your baby's doctor. In an emergency, contact your local emergency services. Nothing on this page can tell you if your baby is well.
+
+Already timing feeds in another app? Read moving from Huckleberry first. The baby's section isn't one of the parts a partner can see , so two people can't share the feeds.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Periods and fertile days
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/cycle/
+
+There are two pages. Cycle holds your periods and an estimate of the next one. Fertile days holds an estimate of those, with your own notes.
+
+## Log a period
+
+Enter the first day and how many days it lasted, from 1 to 15. Press any day on the calendar to put it in the form. Logged periods are filled in, and an estimated one has a ring around it.
+
+## How good is the estimate?
+
+It depends on how much you've logged. After one or two periods the page says it's a rough guess, and shows how many it's based on. Every start date you add brings it closer to your own pattern, so it's worth going back and adding the ones you remember.
+
+## Fertile days
+
+The shaded days are worked out from your usual cycle. Beside them you can note:
+
+- your temperature on waking, in Celsius or Fahrenheit;
+
+- cervical mucus;
+
+- an ovulation test, negative or positive;
+
+- anything else.
+
+Every field is optional except the date. The notes are there for you and your doctor. They don't change the estimate.
+
+## What an estimate isn't
+
+It isn't contraception, and it isn't a fertility test. It can be wrong, especially if your cycles vary. Ask your doctor if your periods change, or if you're trying and it's taking a while.
+
+## If you get pregnant
+
+Change your stage in Profile . The estimates pause, and your cycle history stays where it is. Today then shows your week.
+
+If you're bringing dates from another app, the pages for Flo , Clue and Stardust say what to copy.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Logging readings and symptoms
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/logging/
+
+Open Log to add a reading after a visit, or whenever you weigh yourself. Blood pressure, weight and symptoms each keep their date and whatever you noted that day.
+
+You see your own line, with no borrowed averages to compare yourself against. This is a record of what you entered, not a diagnosis. If a reading concerns you, speak with your doctor.
+
+## Kicks and contractions
+
+Counting kicks is something many doctors ask for in the third trimester. Press once for each kick. If your baby is moving less than usual, call your doctor or midwife. Don't wait, and don't rely on a counter.
+
+Contractions are timed from the same page, and they save with no signal too, because someone in labor may not have any.
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Medication
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/medication/
+
+Copy each medicine from your prescription or the label: the name, the dose, the time and a second time if there is one. You can add who prescribed it and a note about the refill. We won't suggest an amount or check the one you enter.
+
+## Tick as you go
+
+Today's doses lists what's due. Tick each one when you've taken it. It saves straight away, even with no signal.
+
+Under it is the week: a row for each medicine and a dot for each of the last seven days. If you took it on Tuesday and forgot to tick, press Tuesday's dot. Your visit report counts these ticks, so it's honest about missed doses too.
+
+## Reminders
+
+Turn on Remind me at these times when you add a medicine. On Android they arrive as notifications. They're inexact by design, so an 8:00 reminder may come a few minutes later. If a medicine must be taken at an exact minute, set an alarm as well.
+
+Each time uses one of your plan's reminders: 5 on Free and 25 on Plus. Past that, you can still add the medicine and tick it. How reminders are counted .
+
+## A worked example
+
+Your label says one tablet at breakfast and one at bedtime. Add it once, with 08:00 and 22:00. Today shows two doses to tick, the week shows one row, and it uses two reminders.
+
+## Never from here
+
+Don't start, stop or change a medicine because of anything on this page. Ask your doctor or pharmacist first. If you've taken too much of something, call them or your local emergency services now.
+
+To see doses in Google Calendar or on an iPhone, use a calendar feed .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Sharing with a partner
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/partner/
+
+Nothing's shared until you switch it on, and you can switch it off at any time.
+
+In Profile , press a capsule to move it. What's in the overlap is what your partner can see.
+
+There are four: visits and scans, kicks, medication, and symptoms and notes. Your cycle, the baby's section and everything else stay with you.
+
+The invite is a link you send them yourself. It works once, for 7 days, and only for the Google account you made it for. Your partner signs in with their own Google account. A partner seat comes with the Family plan.
+
+Outside apps see the same thing your partner does in the app and no more, and only read it: a key or an assistant of your partner's can never reach the rest of your record, and nothing outside Pregnancy Pal can change who your partner is. See what an outside app can reach .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# The visit report
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/visit-report/
+
+The report is one page built live from your own record. Your questions go first, because they're easy to forget.
+
+Print it, or save a PDF to send ahead. On Android, the phone's share sheet takes the file: Drive, Files, a printer or a message.
+
+The file's name and address say nothing about what's in it, and the PDF is made on your device, so your record doesn't go to a server to make it.
+
+The report is on the Plus and Family plans. See plans .
+
+Edit this page
+Last updated on Nov 7, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Visits and questions
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/record/visits/
+
+Visits has what's coming up, soonest first, and what's been and gone, with the notes you made.
+
+## Add one
+
+Say what it's for in your own words, or pick one of the usual names: midwife check, doctor visit, ultrasound scan, blood test or glucose test. Then the date, the time and the place. If something's already in that slot, the page tells you.
+
+Choose a reminder: an hour before, the day before or two days before, or none.
+
+The Notes box works on both sides of the visit. Before, write what to bring. After, write what they said, while you still remember it.
+
+## When it moves
+
+Appointments get moved. Press Move , give the new date and time, and the reminder moves too. If you remove a visit by mistake, undo it.
+
+## Questions for the next one
+
+Write a question whenever it comes to you, from Today or from here. They're collected for your next visit, and they go first on the visit report , because they're easy to forget in the room.
+
+Good questions are often plain ones: when should I call you, and which number do I use at night?
+
+## Good to know
+
+- Adding or changing a visit needs a connection. Reading them doesn't.
+
+- A visit reminder counts toward your plan's reminders .
+
+- You can see visits in Google Calendar or on an iPhone with a calendar feed , with plain titles if you'd rather nobody reads them over your shoulder.
+
+If something feels wrong before your visit, call your clinic. Don't wait for the appointment.
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# White-label and licensing
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/
+
+A white-label licence means we run Pregnancy Pal for an organization under that organization's name. We host it, connect their domain, and put their name, logo and colours on the record. The people they look after keep the same record this site describes: periods, visits, medication, kicks, contractions and the baby's feeds.
+
+There are two ways to have it:
+
+- A licence. We run it for you. You choose the web app, the mobile app (Android and iOS), or both. No source code changes hands, and we may license it to others until somebody buys it outright.
+
+- The buyout. The source code of every repository that builds what Pregnancy Pal ships becomes yours, with six months of our updates, and we stop selling it to anyone else. You pay us a royalty of 7% of the gross revenue it earns for as long as it earns, as the licence terms explain.
+
+Current prices are on the white-label prices page , which reads them from our licensing service. The plain-words licence is on the licence terms page , and the full text is in the Terms of Service .
+
+## Who it suits
+
+- A clinic or maternity practice that wants the people it sees to keep readings, doses and questions in one place between visits.
+
+- A women's health company that wants a finished pregnancy record under its own brand.
+
+- An employer or insurer offering it as part of a benefit.
+
+- A charity or community program supporting parents.
+
+## Your approvals stay with you
+
+Pregnancy Pal keeps a record and gives suggestions. It doesn't diagnose or treat, and it holds no clinical certification. If you offer it to patients, through a clinic or inside a health service, you're responsible for your own clinical, privacy and regulatory approvals wherever you offer it.
+
+## In this section
+
+- What's delivered
+
+- Setting up your deployment
+
+- Updates and renewals
+
+- Verifying a licence
+
+- Questions about licensing
+
+Edit this page
+Last updated on Nov 13, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# What's delivered
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/delivered/
+
+A licence covers the platforms you pay for. Each one is a whole platform, not a feature.
+
+## The web app
+
+The whole record in the browser, on your domain. It works on any phone, tablet or computer, and it's the same app as pregnancypal.aoneahsan.com .
+
+## The mobile app
+
+The Android app under your name, published to your own store account. The iOS app is part of the same platform, and we deliver it once you provide or fund an Apple developer account.
+
+## What a licence doesn't include
+
+- Source code. A licence doesn't disclose or transfer any. Code changes hands only with a buyout.
+
+- Changes made just for you. Those are quoted and paid for separately. Ask on the custom work page .
+
+- Third-party costs you choose, such as your domain, store accounts and paid services.
+
+## What the buyout hands over
+
+- The app's source code
+
+- The database migrations and server functions it runs on
+
+- The Android project, ready to build and sign with your own key
+
+- Six months of updates from the day you buy
+
+After a buyout we take Pregnancy Pal off sale. Licences sold before it keep their terms until they end.
+
+The buyout also carries a royalty: you pay us 7% of the gross revenue Pregnancy Pal earns, leaving out any sales tax or VAT you collect. It's paid every quarter with a revenue statement, for as long as Pregnancy Pal earns revenue, and it's still owed if you sell it on. The price is on the buyout page .
+
+Edit this page
+Last updated on Nov 13, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Questions about licensing
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/faq/
+
+What clinics, employers and charities tend to ask before they license Pregnancy Pal. If yours isn't here, ask on the custom work page .
+
+## What will the people we look after see?
+
+Your name, logo and colours on every screen and email, at your own web address. Underneath is the same record these docs describe: periods, visits, medication, kicks, contractions and the baby's feeds.
+What's delivered
+
+## Do we get the source code with a licence?
+
+No. A licence means we run Pregnancy Pal for you under your name. The code changes hands only with a buyout.
+Licence or buyout
+
+## Can another clinic license it too?
+
+Yes, until somebody buys it outright. After a buyout we stop selling it, and licences sold before then keep their terms.
+
+## Is there anything to pay after a buyout?
+
+Yes, a royalty of 7% of the gross revenue Pregnancy Pal earns, not counting sales tax or VAT you collect. You pay it every quarter with a revenue statement, for as long as it earns revenue, and it stays owed if you sell Pregnancy Pal on.
+Licence terms
+
+## What about iPhones?
+
+The mobile platform covers Android and iOS. We deliver the iOS app once you provide or fund an Apple developer account. Until then, people on an iPhone can use the web app in Safari.
+
+## What happens after the six months of updates?
+
+Your deployment keeps running on its last version, and people keep their records. A renewal of 3, 6 or 12 months brings the updates back.
+Updates and renewals
+
+## Can we have changes made just for us?
+
+Yes. Those are quoted and paid for separately.
+Ask for custom work
+
+## Can we offer it as a medical device?
+
+Not on our word. It keeps a record and gives suggestions, it doesn't diagnose or treat, and it holds no clinical certification. If you offer it to patients, or through a clinic or health service, getting and keeping your own clinical, privacy and regulatory approvals is your responsibility, and so is what you tell your users about it.
+
+## How can a patient check that we're licensed?
+
+They enter your web address on our verify page. It shows your organization's name, domains, platforms and dates, and never an email or a price.
+Verifying a licence
+
+## Where are the prices?
+
+On the white-label prices page, which reads them from our licensing service, so they're always the current ones.
+White-label prices
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Setting up your deployment
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/setup/
+
+Here's what happens after you pay, in the order it happens.
+
+- Your transfer is confirmed. You pay by Wise transfer from our payment page and send us the transfer reference. We check it against our account before anything else is sent.
+
+- Your licence email. It carries your licence key and a link to your licence certificate. Keep it: you'll need the key to renew.
+
+- We agree the details. We write to settle your domain (for example app.yourclinic.com ), your name, your logo and your colours.
+
+- Your domain. You point the domain at us, and we connect it and keep its certificate current.
+
+- Your branding. Your name replaces ours on every screen and email, and the rings take your colours.
+
+- It goes live. We deploy it, put each release live afterwards and keep an eye on errors.
+
+## Have these ready
+
+- The domain, and whoever at your organization can change its DNS.
+
+- The name exactly as it should appear, because it goes on every screen and email.
+
+- Your logo as an SVG if you have one, and your main colours.
+
+- For the mobile app, your own Google Play account. For iOS, an Apple developer account, or the funds for one.
+
+- The number your people should call when something is urgent. Pregnancy Pal tells them to call their doctor or midwife, so they need to know how to reach you.
+
+## Try it the way a patient would
+
+Before you tell anyone about it, open your new address on a phone and go through one real day:
+
+- Sign in and set a due date.
+
+- Add an appointment and a question for it.
+
+- Count a few kicks, then switch the phone to airplane mode and count a few more.
+
+- Open the visit report and hand it to a colleague who sees patients.
+
+The last step is the useful one. They'll tell you what they would want on it, and if it isn't something Pregnancy Pal does today, that's custom work .
+
+Still deciding? Questions about licensing covers iPhones, royalties and approvals.
+
+## The licence file
+
+Every deployment serves a licence file at /.well-known/pregnancypal-white-label-license.json and a copy of the certificate beside it. We add both when we deploy, so there's nothing for you to upload. Anyone can then check your domain .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Updates and renewals
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/updates/
+
+Every licence and buyout includes six months of what we improve in Pregnancy Pal, counted from the day you buy.
+
+## What counts as an update
+
+- Fixes for anything that stops working
+
+- Improvements to the screens and the record
+
+- Changes when Android, browsers or our providers change underneath it
+
+- New parts of Pregnancy Pal as we build them
+
+With a licence, we put each release live on the deployment we set up for you, so there's nothing for you to install. With a buyout the code is yours, and updates reach your copy.
+
+To see the kind of thing that arrives, read the Developers changelog . The API, assistants, webhooks, the calendar feed and two-step sign-in were all added in November 2026.
+
+## When the six months end
+
+Your deployment keeps running on the last version it had. Only new updates stop. The people you look after keep their records and can go on writing in them.
+
+Think about this before you let updates lapse. A pregnancy record is in use for the best part of a year, on phones that update themselves. An app that stands still will meet an Android version it wasn't checked on.
+
+## Renewing
+
+Renewals come in 3, 6 or 12 months. A renewal counts from the later of today and the day your current updates end, so renewing early loses nothing.
+
+You buy on March 1 | Your updates then end on |
+No renewal | September 1 |
+6 months, renewed on August 1 | March 1 the next year |
+6 months, renewed on November 1, after they had ended | May 1 the next year |
+
+Renew on the updates page with your licence key and the email the licence was sent to. The current renewal prices are there too. A buyer can renew after a buyout as well.
+
+Changes made only for you aren't updates. They're quoted separately .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Verifying a licence
+
+Source: https://pregnancypal-docs.aoneahsan.com/docs/white-label/verify/
+
+If a clinic or an employer gives you a pregnancy app under its own name, you can check that it's really licensed from us. So can the clinic, and so can anyone else. Use the verify page . The check is run by our licensing service.
+
+## Two ways to check
+
+- By domain. Enter the address the app runs on, such as app.yourclinic.com . We read the licence file it serves at /.well-known/pregnancypal-white-label-license.json , over https. This is the one to use if you're a patient or an employee, because you don't need a key.
+
+- By key. Paste the licence key from the licence email. It starts with PREGNANCYPAL-WL- .
+
+## What the answers mean
+
+Answer | Meaning | What to do |
+Valid | The key belongs to an active licence. | Nothing. |
+Being set up | The licence is paid for and its deployment is being set up. | Check the domain again once it's live. |
+Licensed | The domain serves a valid licence that covers it. | Nothing. |
+Not this domain | The licence file names a licence for a different domain. | Ask whoever runs the app which address is theirs. |
+No licence file | The domain doesn't serve a Pregnancy Pal licence file. | Check the spelling of the address, then ask them. |
+Revoked | The licence no longer covers any deployment. | Ask them before you write anything more in it. |
+Not found | No licence carries that key. | Paste the key again, whole. |
+
+A check shows only the organization's name, its domains, its platforms and its dates. It never shows an email or a price.
+
+## What a valid licence doesn't tell you
+
+It says the organization may run Pregnancy Pal. It doesn't say the app is clinically approved. Pregnancy Pal holds no clinical certification, and approvals belong to the organization that offers it . For what happens to your record there, read that organization's own privacy policy.
+
+If a site uses the Pregnancy Pal name without a valid licence, tell us .
+
+Edit this page
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# More from Zaions
+
+Source: https://pregnancypal-docs.aoneahsan.com/ecosystem/
+
+Zaions is the company behind Pregnancy Pal, founded by Ahsan Mahmood . These are its other products. Where one has docs of its own, they’re linked beside it. Pregnancy Pal has a page on his site too.
+
+## Apps and tools
+
+-
+
+### Rent Party
+
+Put the board away whenever you like. The deeds are where you left them when you come back.
+Visit Rent Party Rent Party docs
+-
+
+### LifeWell
+
+Your people come first. The sections for health, mind and life stages are there only if you want them.
+Visit LifeWell LifeWell docs
+-
+
+### Native Update
+
+You can use the hosted service, or run your own server to the documented contract. It updates Capacitor apps over the air.
+Visit Native Update Native Update docs
+-
+
+### Ahsan Mahmood
+
+Ahsan Mahmood built Pregnancy Pal and wrote it down here. His own site lists nine services, each scoped on a call before he quotes.
+Visit aoneahsan.com Ahsan Mahmood docs
+-
+
+### LabFlow
+
+A lab’s results stay drafts until they’ve been validated. Orders, samples, billing and stock are in the same place.
+Visit LabFlow LabFlow docs
+-
+
+### Video Controls Plus
+
+Works on HTML5 video, from a tenth of normal speed up to sixteen times, with sound up to 400%.
+Visit Video Controls Plus Video Controls Plus docs
+-
+
+### ZTools
+
+Every tool tells you where the work happens, in your own browser or on a server, so you know whether a file leaves your computer.
+Visit ZTools ZTools docs
+-
+
+### windowsweep
+
+Its dry run removes nothing, and it names a path before touching it. For Windows, with npx or as a desktop app.
+Visit windowsweep
+-
+
+### AchatAI
+
+No account is needed for an anonymous room. With one, people reach you by username, invite link or QR code.
+Visit AchatAI AchatAI docs
+-
+
+### ClearHire
+
+Nothing about where you’ve worked is public until you publish a profile or a resume link.
+Visit ClearHire ClearHire docs
+-
+
+### NetCage
+
+Cuts off only the Android apps you choose, on Wi-Fi, mobile data or both. A profile can do it on set days and times.
+Visit NetCage NetCage docs
+-
+
+### HabitForge
+
+There’s a leaderboard, and you can leave it. The rope you build by checking in stays yours.
+Visit HabitForge HabitForge docs
+-
+
+### Empora
+
+Modules you don’t need stay off. It’s one WordPress plugin for a WooCommerce shop, with a web dashboard for the licences.
+Visit Empora Empora docs
+-
+
+### Trizlink
+
+It makes short links, QR codes and link-in-bio pages. It drafts social posts too, but doesn’t publish them yet.
+Visit Trizlink Trizlink docs
+-
+
+### CallVault
+
+Cloud backup is off until you turn it on, so recorded Android calls stay on the phone.
+Visit CallVault CallVault docs
+-
+
+### Tilawah
+
+You can leave a lesson and come back to it. Tajweed and Tafseer are recorded; one-on-one recitation is live, and booked.
+Visit Tilawah
+-
+
+### macleanup
+
+Read which sections use the Trash and which delete for good before you run any of them. A dry run deletes nothing.
+Visit macleanup
+-
+
+### linux-cleanup
+
+Scanning deletes nothing, and neither does the dry run. The real cleanup on your Linux computer comes after both.
+Visit linux-cleanup linux-cleanup docs
+-
+
+### Waylock
+
+There’s no public install of this one yet. It’s an Android app in internal testing that turns a list of stops into a route for Google Maps.
+Visit Waylock Waylock docs
+
+## Packages and smaller projects
+
+-
+
+### Capacitor Auth Manager
+
+Version 4 signs people in with Google and nothing else, on the web, Android and iOS. Firebase isn’t required.
+Visit Capacitor Auth Manager Capacitor Auth Manager docs
+-
+
+### Eat This
+
+One serving of a food, and how much of a nutrient it gives. It also names a cheap pick.
+Visit Eat This Eat This docs
+-
+
+### SlackVault
+
+Read-only by design: it copies a team’s Slack messages and threads and can’t post, edit or delete any of them.
+Visit SlackVault SlackVault docs
+-
+
+### SMS App
+
+Until you release a job, no text is sent. After that you can still pause it, resume it or cancel it.
+Visit SMS App SMS App docs
+-
+
+### Strata Storage
+
+Install this one package and an app can save things in localStorage, IndexedDB, cookies or the phone's own storage, all called the same way.
+Visit Strata Storage Strata Storage docs
+Looking for help with your own record? Go back to the docs .
