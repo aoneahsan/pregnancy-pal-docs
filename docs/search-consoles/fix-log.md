@@ -102,3 +102,10 @@ printf '%s\n' "$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' $H/docs/
 curl -s "$H/docs/tags/developers/" | grep -o 'http-equiv="refresh"[^>]*'   # → /docs/developers/
 curl -s "$H/sitemap.xml" | grep -oE '<loc>[^<]*</loc>' | grep -vc '/</loc>'   # 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 56 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
