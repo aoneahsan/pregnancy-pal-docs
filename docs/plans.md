@@ -1,5 +1,6 @@
 ---
-title: "Plans"
+title: "Plans: Free, Plus and Family"
+sidebar_label: "Plans"
 description: "Free, Plus and Family in one table: prices, reminders, history, the visit report, AI suggestions and Speak, and how to tell which one you need."
 sidebar_position: 7
 last_update:

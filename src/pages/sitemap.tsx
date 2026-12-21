@@ -5,7 +5,7 @@ import docs from './doc-list.json';
 
 export default function DocsSitemap(): ReactNode {
   return (
-    <Layout title="Every page in the docs" description="Every page in the Pregnancy Pal docs, in one list.">
+    <Layout title="Every page in the docs" description="Every page in the Pregnancy Pal docs in one list, from signing in and your record to plans, developers and white-label, each with a line on what it covers.">
       <main className="container margin-vert--xl">
         <h1>Every page in the docs</h1>
         <p>Every page in the Pregnancy Pal docs, in one list. The same list for machines is at <a href="/sitemap.xml">/sitemap.xml</a>.</p>

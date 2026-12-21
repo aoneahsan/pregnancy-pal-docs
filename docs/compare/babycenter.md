@@ -1,6 +1,6 @@
 ---
 title: "Moving from BabyCenter to Pregnancy Pal"
-description: "BabyCenter is free, with a kick counter, a contraction timer and a parents' community. What Pregnancy Pal adds on either side of that, and how to start. Last checked December 20, 2026."
+description: "BabyCenter is free, with a kick counter, a contraction timer and a community. What Pregnancy Pal adds beside it, and how to start. Checked December 20, 2026."
 sidebar_position: 5
 last_update:
   date: 2026-12-20

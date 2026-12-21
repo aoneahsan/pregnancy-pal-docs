@@ -1,6 +1,6 @@
 ---
 title: "Export or delete your data"
-description: "Your whole record as a file you keep, and deleting your account, on every plan."
+description: "Download your whole record as a file you keep, or delete your account and the record with it, free on every plan. Who can see it, and what connected apps reach."
 sidebar_position: 1
 last_update:
   date: 2026-11-21

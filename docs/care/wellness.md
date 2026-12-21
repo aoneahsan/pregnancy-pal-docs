@@ -1,6 +1,6 @@
 ---
 title: "Wellness and reminders"
-description: "Water, posture, eye breaks, doses and visits. You choose which reminders you want and when they stay quiet."
+description: "Water, posture, eye breaks, doses and visits. Choose which reminders you want, set their times and quiet hours, and see how many each plan includes."
 sidebar_position: 4
 last_update:
   date: 2026-11-07

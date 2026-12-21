@@ -1,6 +1,6 @@
 ---
 title: "Logging readings and symptoms"
-description: "Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line, with no borrowed averages."
+description: "Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line with no borrowed averages, and when to call your doctor or midwife."
 sidebar_position: 1
 last_update:
   date: 2026-11-07

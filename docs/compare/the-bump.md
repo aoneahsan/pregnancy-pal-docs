@@ -1,6 +1,6 @@
 ---
 title: "Moving from The Bump to Pregnancy Pal"
-description: "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked December 20, 2026."
+description: "The Bump lets you download your information as a CSV or PDF file. What to do with that file, and how the two apps differ. Checked December 20, 2026."
 sidebar_position: 6
 last_update:
   date: 2026-12-20

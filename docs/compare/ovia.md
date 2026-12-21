@@ -1,6 +1,6 @@
 ---
 title: "Moving from Ovia to Pregnancy Pal"
-description: "Ovia now keeps its parenting reading in the same app as the pregnancy. What its page says about the baby, what it leaves out, and how to start here. Last checked December 20, 2026."
+description: "Ovia keeps its parenting reading in the same app as the pregnancy. What it says about the baby, what it leaves out, and how to start. Checked December 20, 2026."
 sidebar_position: 3
 last_update:
   date: 2026-12-20

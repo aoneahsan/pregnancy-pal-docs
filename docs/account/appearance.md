@@ -1,6 +1,6 @@
 ---
 title: "Appearance and units"
-description: "One control for colours, light and dark, text size and motion. Readings are shown in the units you choose."
+description: "One control for colours, light and dark, corners, spacing, text size, typeface and motion. Readings are stored one way and shown in the units you choose."
 sidebar_position: 3
 last_update:
   date: 2026-11-07

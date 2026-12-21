@@ -1,6 +1,6 @@
 ---
 title: "Moving from Flo to Pregnancy Pal"
-description: "How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked December 20, 2026."
+description: "How Flo and Pregnancy Pal differ once your cycle app has a pregnancy in it: prices, the two reports and what to copy over. Checked December 20, 2026."
 sidebar_position: 1
 last_update:
   date: 2026-12-20

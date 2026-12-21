@@ -1,6 +1,6 @@
 ---
 title: "Developers changelog"
-description: "What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first."
+description: "What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first, from the open platform of November 2026 on."
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

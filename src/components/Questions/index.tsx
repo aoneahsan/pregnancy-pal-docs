@@ -14,9 +14,16 @@ interface Question {
 
 /**
  * One list of questions, shown on the page and given to search engines in the same words (`src/data/questions.json`).
- * Use it once per page: a page has one FAQPage.
+ * Use it once per page: a page has one FAQPage. `level` is the questions' heading level: h2 when they sit straight
+ * under the page's h1, h3 under a section heading.
  */
-export default function Questions({set}: {set: keyof typeof sets}): ReactNode {
+export default function Questions({
+  set,
+  level = 'h3',
+}: {
+  set: keyof typeof sets;
+  level?: 'h2' | 'h3';
+}): ReactNode {
   const questions: readonly Question[] = sets[set];
   return (
     <>
@@ -31,7 +38,7 @@ export default function Questions({set}: {set: keyof typeof sets}): ReactNode {
       </Head>
       {questions.map(({q, a, to, href, link}) => (
         <section key={q}>
-          <Heading as="h3">{q}</Heading>
+          <Heading as={level}>{q}</Heading>
           <p>{a}</p>
           {link ? <p><Link to={to ?? href}>{link}</Link></p> : null}
         </section>

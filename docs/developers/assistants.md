@@ -1,6 +1,6 @@
 ---
 title: "Assistants: Claude, ChatGPT and Cursor"
-description: "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it."
+description: "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each reaches, confirm deletes, and disconnect."
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

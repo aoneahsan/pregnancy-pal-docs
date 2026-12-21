@@ -1,6 +1,6 @@
 ---
 title: "Today, your main page"
-description: "What is on the Today page, from your week to the glass of water you just drank, and what to do if the week looks wrong."
+description: "What is on the Today page, from your week to the glass of water you just drank, a normal morning with it, and what to do if the week it shows looks wrong."
 sidebar_position: 2
 last_update:
   date: 2026-12-20

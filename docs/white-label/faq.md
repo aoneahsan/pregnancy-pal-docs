@@ -12,4 +12,4 @@ import Questions from '@site/src/components/Questions';
 
 What clinics, employers and charities tend to ask before they license Pregnancy Pal. If yours isn't here, ask on the [custom work page](https://pregnancypal.aoneahsan.com/white-label/custom-work).
 
-<Questions set="whiteLabel" />
+<Questions set="whiteLabel" level="h2" />

@@ -19,8 +19,9 @@ export default function HomepageHero(): ReactNode {
           <p className={styles.label}>Pregnancy Pal docs</p>
           <h1 className={styles.title}>How each part of your record works.</h1>
           <p className={styles.lead}>
-            One record for before, during and after pregnancy. This is where to look when you want
-            to know what a page does, what it keeps and who can see it.
+            Pregnancy Pal is one record for before, during and after pregnancy, for you and your
+            partner. This is where to look when you want to know what a page does, what it keeps and
+            who can see it.
           </p>
           <div className={styles.actions}>
             <Link className={styles.primary} to="/docs/intro">

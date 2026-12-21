@@ -1,6 +1,6 @@
 ---
 title: "Claiming an older record"
-description: "If we wrote to you about an older account, sign in with the same Google account to bring your record across."
+description: "If we wrote to you about an older Pregnancy Pal account, sign in with the same Google account to bring your record across, and what happens after 60 days."
 sidebar_position: 2
 last_update:
   date: 2026-11-07

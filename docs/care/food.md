@@ -1,6 +1,7 @@
 ---
-title: "Food"
-description: "How the enjoy, limit and avoid lists work in Pregnancy Pal, how to filter for what you do not eat, and why there are no calorie targets."
+title: "Food lists: enjoy, limit, avoid"
+sidebar_label: "Food"
+description: "How the enjoy, limit and avoid lists work, how to filter out what you do not eat, what the page says for your week, and why there are no calorie targets."
 sidebar_position: 1
 last_update:
   date: 2026-12-20

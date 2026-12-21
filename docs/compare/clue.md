@@ -1,6 +1,6 @@
 ---
 title: "Moving from Clue to Pregnancy Pal"
-description: "Clue is a cycle tracker with a pregnancy mode and one for perimenopause. What its pages list, what Clue Plus costs, and which period dates to copy. Last checked December 20, 2026."
+description: "Clue is a cycle tracker with pregnancy and perimenopause modes. What Clue Plus costs, how it differs, and which period dates to copy. Checked December 20, 2026."
 sidebar_position: 2
 last_update:
   date: 2026-12-20

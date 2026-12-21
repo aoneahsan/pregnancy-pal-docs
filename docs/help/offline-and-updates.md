@@ -1,6 +1,6 @@
 ---
 title: "No signal, and updates"
-description: "Which logs save with no signal and which need one, why to keep the tab open, and what signing out does to logs that have not synced."
+description: "Which logs save with no signal and which need one, why to keep the tab open, what signing out does to unsynced logs, and how updates reach the app."
 sidebar_position: 1
 last_update:
   date: 2026-12-20

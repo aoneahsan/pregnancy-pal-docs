@@ -1,6 +1,6 @@
 ---
 title: "Visits and questions"
-description: "Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they are first on your report."
+description: "Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they come first on your report at the next visit."
 sidebar_position: 2
 last_update:
   date: 2026-12-20

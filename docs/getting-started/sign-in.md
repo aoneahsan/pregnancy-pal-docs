@@ -1,6 +1,6 @@
 ---
 title: "Sign in and set your dates"
-description: "Sign in with Google, tell us your stage and dates, and your week is worked out from them."
+description: "Sign in to Pregnancy Pal with Google, tell it your stage and dates, and your week is worked out from them. What to do if you had an account with us before."
 sidebar_position: 1
 last_update:
   date: 2026-11-07

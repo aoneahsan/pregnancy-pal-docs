@@ -1,6 +1,6 @@
 ---
 title: "Periods and fertile days"
-description: "Log a period in two fields, see how many periods an estimate is based on, and what to note on the Fertile days page. Not contraception."
+description: "Log a period in two fields, see how many periods an estimate rests on, and what the Fertile days page shows. It is not contraception, or a fertility test."
 sidebar_position: 5
 last_update:
   date: 2026-12-20

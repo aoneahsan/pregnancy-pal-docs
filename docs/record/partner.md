@@ -1,6 +1,6 @@
 ---
 title: "Sharing with a partner"
-description: "Nothing is shared until you switch it on. Invite your partner with a link and choose each part they can see."
+description: "Nothing is shared until you switch it on. Invite your partner with a one-time link, choose which of four parts they see, and switch it off whenever you like."
 sidebar_position: 7
 last_update:
   date: 2026-12-20

@@ -2,52 +2,52 @@
  {
   "to": "/docs/account/appearance",
   "title": "Appearance and units",
-  "description": "One control for colours, light and dark, text size and motion. Readings are shown in the units you choose."
+  "description": "One control for colours, light and dark, corners, spacing, text size, typeface and motion. Readings are stored one way and shown in the units you choose."
  },
  {
   "to": "/docs/account/old-record",
   "title": "Claiming an older record",
-  "description": "If we wrote to you about an older account, sign in with the same Google account to bring your record across."
+  "description": "If we wrote to you about an older Pregnancy Pal account, sign in with the same Google account to bring your record across, and what happens after 60 days."
  },
  {
   "to": "/docs/account/your-data",
   "title": "Export or delete your data",
-  "description": "Your whole record as a file you keep, and deleting your account, on every plan."
+  "description": "Download your whole record as a file you keep, or delete your account and the record with it, free on every plan. Who can see it, and what connected apps reach."
  },
  {
   "to": "/docs/care/exercise",
-  "title": "Exercise",
-  "description": "Exercises for your stage with step-by-step instructions, all optional. No streaks."
+  "title": "Exercises for your stage",
+  "description": "Exercises for your stage with step-by-step instructions, all optional. Mark the ones you were shown, press Done today, and nothing happens if you rest."
  },
  {
   "to": "/docs/care/food",
-  "title": "Food",
-  "description": "How the enjoy, limit and avoid lists work in Pregnancy Pal, how to filter for what you do not eat, and why there are no calorie targets."
+  "title": "Food lists: enjoy, limit, avoid",
+  "description": "How the enjoy, limit and avoid lists work, how to filter out what you do not eat, what the page says for your week, and why there are no calorie targets."
  },
  {
   "to": "/docs/care/guides",
-  "title": "Guides",
-  "description": "Short reads picked from your week. Calm, plain, and clear about when to call someone."
+  "title": "Guides picked from your week",
+  "description": "Short reads, some picked from the week in your record. Search or pick a topic, save a guide to find it again on any device, and know when to call someone."
  },
  {
   "to": "/docs/care/speak",
-  "title": "Speak",
+  "title": "Speak: say it, check it, save it",
   "description": "Say a weight, a symptom or a feed out loud and check the draft before it is saved. What gets sent, what is deleted after 24 hours, and the monthly count."
  },
  {
   "to": "/docs/care/suggestions",
   "title": "Suggestions",
-  "description": "Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, and how many you get each month."
+  "description": "Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, how many you get each month, and what suggestions can't do."
  },
  {
   "to": "/docs/care/wellness",
   "title": "Wellness and reminders",
-  "description": "Water, posture, eye breaks, doses and visits. You choose which reminders you want and when they stay quiet."
+  "description": "Water, posture, eye breaks, doses and visits. Choose which reminders you want, set their times and quiet hours, and see how many each plan includes."
  },
  {
   "to": "/docs/community",
   "title": "Community",
-  "description": "Small rooms by stage. Read without posting, report or block anyone, and posts telling people to change treatment come down."
+  "description": "Small rooms by stage. Read without posting, post with your first name and week, report or block anyone, and posts telling people to change treatment come down."
  },
  {
   "to": "/docs/compare",
@@ -57,42 +57,42 @@
  {
   "to": "/docs/compare/babycenter",
   "title": "Moving from BabyCenter to Pregnancy Pal",
-  "description": "BabyCenter is free, with a kick counter, a contraction timer and a parents' community. What Pregnancy Pal adds on either side of that, and how to start. Last checked December 20, 2026."
+  "description": "BabyCenter is free, with a kick counter, a contraction timer and a community. What Pregnancy Pal adds beside it, and how to start. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/clue",
   "title": "Moving from Clue to Pregnancy Pal",
-  "description": "Clue is a cycle tracker with a pregnancy mode and one for perimenopause. What its pages list, what Clue Plus costs, and which period dates to copy. Last checked December 20, 2026."
+  "description": "Clue is a cycle tracker with pregnancy and perimenopause modes. What Clue Plus costs, how it differs, and which period dates to copy. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/flo",
   "title": "Moving from Flo to Pregnancy Pal",
-  "description": "How Flo and Pregnancy Pal differ for someone whose cycle app now has a pregnancy in it: prices, the two reports and what to copy over. Last checked December 20, 2026."
+  "description": "How Flo and Pregnancy Pal differ once your cycle app has a pregnancy in it: prices, the two reports and what to copy over. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/huckleberry",
-  "title": "Moving from Huckleberry to Pregnancy Pal",
+  "title": "From Huckleberry to Pregnancy Pal",
   "description": "Huckleberry is for baby sleep, and we do not do sleep plans. When to use it, when to use Pregnancy Pal, and how feeds carry on. Last checked December 20, 2026."
  },
  {
   "to": "/docs/compare/nurture",
-  "title": "Moving from Nurture by Glow to Pregnancy Pal",
-  "description": "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked December 20, 2026."
+  "title": "From Nurture by Glow to Pregnancy Pal",
+  "description": "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which don't, and what to do before leaving. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/ovia",
   "title": "Moving from Ovia to Pregnancy Pal",
-  "description": "Ovia now keeps its parenting reading in the same app as the pregnancy. What its page says about the baby, what it leaves out, and how to start here. Last checked December 20, 2026."
+  "description": "Ovia keeps its parenting reading in the same app as the pregnancy. What it says about the baby, what it leaves out, and how to start. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/pregnancy-plus",
   "title": "Moving from Pregnancy+ to Pregnancy Pal",
-  "description": "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked December 20, 2026."
+  "description": "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/sprout",
   "title": "Moving from Sprout to Pregnancy Pal",
-  "description": "Sprout keeps the pregnancy, the newborn and your cycle in three separate apps. What that means for one record, what Premium costs, and what to save first. Last checked December 20, 2026."
+  "description": "Sprout keeps pregnancy, newborn and cycle in three apps. What that means for one record, what Premium costs, and what to save first. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/stardust",
@@ -102,86 +102,86 @@
  {
   "to": "/docs/compare/the-bump",
   "title": "Moving from The Bump to Pregnancy Pal",
-  "description": "The Bump lets you download your information as CSV or PDF, so you can leave with a file. What to do with it, and how the two apps differ. Last checked December 20, 2026."
+  "description": "The Bump lets you download your information as a CSV or PDF file. What to do with that file, and how the two apps differ. Checked December 20, 2026."
  },
  {
   "to": "/docs/compare/what-to-expect",
-  "title": "Moving from What to Expect to Pregnancy Pal",
-  "description": "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked December 20, 2026."
+  "title": "From What to Expect to Pregnancy Pal",
+  "description": "What to Expect is mostly for reading and asking other parents; Pregnancy Pal is for writing things down. Using either, or both. Checked December 20, 2026."
  },
  {
   "to": "/docs/developers",
   "title": "Pregnancy Pal for developers",
-  "description": "Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your own server or your calendar, and what an outside app can never touch."
+  "description": "Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your server or a calendar, and what an outside app can never touch."
  },
  {
   "to": "/docs/developers/access-keys",
   "title": "Access keys",
-  "description": "Make a Pregnancy Pal access key that reads, changes or deletes only the parts of your record you tick, show it again, replace it with a day's overlap, or remove it."
+  "description": "Make a Pregnancy Pal access key that reads, changes or deletes only the parts you tick, show it again, replace it with a day of overlap, or remove it."
  },
  {
   "to": "/docs/developers/api",
   "title": "The Pregnancy Pal API",
-  "description": "The Pregnancy Pal REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits, and a curl example for every part of your record."
+  "description": "The Pregnancy Pal REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits and a curl example for each part."
  },
  {
   "to": "/docs/developers/assistants",
   "title": "Assistants: Claude, ChatGPT and Cursor",
-  "description": "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it."
+  "description": "Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each reaches, confirm deletes, and disconnect."
  },
  {
   "to": "/docs/developers/calendar-feed",
   "title": "Calendar feed",
-  "description": "Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or the names in your record."
+  "description": "Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or your record's names."
  },
  {
   "to": "/docs/developers/changelog",
   "title": "Developers changelog",
-  "description": "What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first."
+  "description": "What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first, from the open platform of November 2026 on."
  },
  {
   "to": "/docs/developers/two-step-sign-in",
   "title": "Two-step sign-in",
-  "description": "Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 7 days, a lost phone, and what support can and can't do."
+  "description": "Add a second step after Google to your Pregnancy Pal account: setup, ten recovery codes, a browser remembered for 7 days, a lost phone, and what support can do."
  },
  {
   "to": "/docs/developers/webhooks",
-  "title": "Webhooks",
-  "description": "Pregnancy Pal webhooks: every event and the short payload it sends, the optional payload with what was written, Standard Webhooks verification in Node and Python, retries, and turning an address off."
+  "title": "Webhooks for your record",
+  "description": "Pregnancy Pal webhooks: every event and its short payload, the optional one with what was written, Standard Webhooks checks in Node and Python, and retries."
  },
  {
   "to": "/docs/getting-started/sign-in",
   "title": "Sign in and set your dates",
-  "description": "Sign in with Google, tell us your stage and dates, and your week is worked out from them."
+  "description": "Sign in to Pregnancy Pal with Google, tell it your stage and dates, and your week is worked out from them. What to do if you had an account with us before."
  },
  {
   "to": "/docs/getting-started/today",
   "title": "Today, your main page",
-  "description": "What is on the Today page, from your week to the glass of water you just drank, and what to do if the week looks wrong."
+  "description": "What is on the Today page, from your week to the glass of water you just drank, a normal morning with it, and what to do if the week it shows looks wrong."
  },
  {
   "to": "/docs/help/contact",
   "title": "Contact and policies",
-  "description": "How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, and who to call when it is urgent."
+  "description": "How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, what to check first, and who to call when something is urgent."
  },
  {
   "to": "/docs/help/faq",
   "title": "Questions people ask",
-  "description": "Is there an iPhone app? Does it give medical advice? Can my partner see everything? Short answers to what people ask about Pregnancy Pal."
+  "description": "Is there an iPhone app? Does Pregnancy Pal give medical advice? Can my partner see everything? Short answers to the questions people ask most about it."
  },
  {
   "to": "/docs/help/offline-and-updates",
   "title": "No signal, and updates",
-  "description": "Which logs save with no signal and which need one, why to keep the tab open, and what signing out does to logs that have not synced."
+  "description": "Which logs save with no signal and which need one, why to keep the tab open, what signing out does to unsynced logs, and how updates reach the app."
  },
  {
   "to": "/docs/intro",
   "title": "What Pregnancy Pal is",
-  "description": "One record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs and what it will not do."
+  "description": "Pregnancy Pal is one record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs, where it runs and what it won't do."
  },
  {
   "to": "/docs/plans",
-  "title": "Plans",
+  "title": "Plans: Free, Plus and Family",
   "description": "Free, Plus and Family in one table: prices, reminders, history, the visit report, AI suggestions and Speak, and how to tell which one you need."
  },
  {
@@ -192,32 +192,32 @@
  {
   "to": "/docs/record/cycle",
   "title": "Periods and fertile days",
-  "description": "Log a period in two fields, see how many periods an estimate is based on, and what to note on the Fertile days page. Not contraception."
+  "description": "Log a period in two fields, see how many periods an estimate rests on, and what the Fertile days page shows. It is not contraception, or a fertility test."
  },
  {
   "to": "/docs/record/logging",
   "title": "Logging readings and symptoms",
-  "description": "Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line, with no borrowed averages."
+  "description": "Blood pressure, weight, symptoms, kicks and contractions, each with its date. Your own line with no borrowed averages, and when to call your doctor or midwife."
  },
  {
   "to": "/docs/record/medication",
   "title": "Medication",
-  "description": "Copy a prescription, tick each dose, fix a day you forgot, and see how reminders count. Pregnancy Pal never suggests or checks an amount."
+  "description": "Copy a prescription, tick each dose, fix a day you forgot and see how reminders count, with a worked example. Pregnancy Pal never suggests or checks an amount."
  },
  {
   "to": "/docs/record/partner",
   "title": "Sharing with a partner",
-  "description": "Nothing is shared until you switch it on. Invite your partner with a link and choose each part they can see."
+  "description": "Nothing is shared until you switch it on. Invite your partner with a one-time link, choose which of four parts they see, and switch it off whenever you like."
  },
  {
   "to": "/docs/record/visit-report",
   "title": "The visit report",
-  "description": "One page for your doctor, built live from your own record, with your questions first. Print it or save a PDF."
+  "description": "One page for your doctor, built live from your own record with your questions first. Print it or save a PDF that is made on your device. On Plus and Family."
  },
  {
   "to": "/docs/record/visits",
   "title": "Visits and questions",
-  "description": "Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they are first on your report."
+  "description": "Add a scan or a midwife check, move it when the clinic does, and collect the questions you want to ask so they come first on your report at the next visit."
  },
  {
   "to": "/docs/white-label",
@@ -226,8 +226,8 @@
  },
  {
   "to": "/docs/white-label/delivered",
-  "title": "What's delivered with a licence or a buyout",
-  "description": "What each platform in a Pregnancy Pal white-label licence covers, what the buyout hands over, and what stays with us."
+  "title": "What a licence or a buyout delivers",
+  "description": "What each platform in a Pregnancy Pal white-label licence covers, what a licence doesn't include, what the buyout hands over, and what stays with us."
  },
  {
   "to": "/docs/white-label/faq",

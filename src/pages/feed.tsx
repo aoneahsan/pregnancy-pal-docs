@@ -5,7 +5,7 @@ import docs from './doc-list.json';
 
 export default function DocsFeed(): ReactNode {
   return (
-    <Layout title="What’s new in the docs" description="The Pregnancy Pal docs as a feed: what each page covers and when it last changed.">
+    <Layout title="What’s new in the docs" description="The Pregnancy Pal docs as a feed you can follow in any reader: one entry for each page, with what the page covers and the day it last changed.">
       <main className="container margin-vert--xl">
         <h1>What’s new in the docs</h1>
         <p>

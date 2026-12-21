@@ -1,6 +1,7 @@
 ---
-title: "Exercise"
-description: "Exercises for your stage with step-by-step instructions, all optional. No streaks."
+title: "Exercises for your stage"
+sidebar_label: "Exercise"
+description: "Exercises for your stage with step-by-step instructions, all optional. Mark the ones you were shown, press Done today, and nothing happens if you rest."
 sidebar_position: 2
 last_update:
   date: 2026-11-07

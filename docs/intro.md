@@ -1,6 +1,6 @@
 ---
 title: "What Pregnancy Pal is"
-description: "One record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs and what it will not do."
+description: "Pregnancy Pal is one record for before, during and after pregnancy, for you and your partner. What it keeps, what it costs, where it runs and what it won't do."
 sidebar_position: 1
 last_update:
   date: 2026-11-07

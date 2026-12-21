@@ -1,6 +1,6 @@
 ---
 title: "Suggestions"
-description: "Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, and how many you get each month."
+description: "Exactly which facts go to the AI provider, which are always left out, what a suggestion looks like, how many you get each month, and what suggestions can't do."
 sidebar_position: 5
 last_update:
   date: 2026-12-20

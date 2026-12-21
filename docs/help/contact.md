@@ -1,6 +1,6 @@
 ---
 title: "Contact and policies"
-description: "How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, and who to call when it is urgent."
+description: "How to write to the Pregnancy Pal team, how long a reply takes, what to put in the message, what to check first, and who to call when something is urgent."
 sidebar_position: 3
 last_update:
   date: 2026-12-20

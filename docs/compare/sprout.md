@@ -1,6 +1,6 @@
 ---
 title: "Moving from Sprout to Pregnancy Pal"
-description: "Sprout keeps the pregnancy, the newborn and your cycle in three separate apps. What that means for one record, what Premium costs, and what to save first. Last checked December 20, 2026."
+description: "Sprout keeps pregnancy, newborn and cycle in three apps. What that means for one record, what Premium costs, and what to save first. Checked December 20, 2026."
 sidebar_position: 9
 last_update:
   date: 2026-12-20

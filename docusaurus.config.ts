@@ -179,7 +179,12 @@ const config: Config = {
       },
     },
     // Open Graph baseline (per-page can override)
-    { tagName: 'meta', attributes: { property: 'og:site_name', content: 'Pregnancy Pal Documentation' } },
+    { tagName: 'meta', attributes: { property: 'og:site_name', content: 'Pregnancy Pal Docs' } },
+    // The docs feed, for readers and crawlers that follow it from the head.
+    {
+      tagName: 'link',
+      attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'Pregnancy Pal Docs', href: '/feed.xml' },
+    },
     { tagName: 'meta', attributes: { property: 'og:type', content: 'website' } },
     { tagName: 'meta', attributes: { property: 'og:locale', content: 'en_US' } },
     // Twitter card baseline
@@ -209,6 +214,8 @@ const config: Config = {
       logo: {
         alt: 'Pregnancy Pal logo',
         src: 'img/logo.svg',
+        width: 32,
+        height: 32,
       },
       items: [
         {

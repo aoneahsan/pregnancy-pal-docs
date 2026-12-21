@@ -1,6 +1,6 @@
 ---
 title: "Moving from Pregnancy+ to Pregnancy Pal"
-description: "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Last checked December 20, 2026."
+description: "Pregnancy+ exports your birth plan and, going by its page, nothing else. What to take with you, what it costs, and how we differ. Checked December 20, 2026."
 sidebar_position: 7
 last_update:
   date: 2026-12-20

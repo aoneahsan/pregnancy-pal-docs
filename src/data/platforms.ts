@@ -26,7 +26,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get Pregnancy Pal',
-  description: 'Every place Pregnancy Pal is released: the web app, the Android app on Google Play, and these docs.',
+  description:
+    'Every place Pregnancy Pal is released: the web app in any modern browser, the Android app on Google Play, and these docs, with the same record on each.',
   lead: 'One record on the web and on your phone, with these guides a tab away.',
 } as const;
 

@@ -1,6 +1,7 @@
 ---
-title: "Moving from Nurture by Glow to Pregnancy Pal"
-description: "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which do not, and what to do before you leave. Last checked December 20, 2026."
+title: "From Nurture by Glow to Pregnancy Pal"
+sidebar_label: "Moving from Nurture by Glow to Pregnancy Pal"
+description: "Nurture by Glow is built around its community. Which parts have a match in Pregnancy Pal, which don't, and what to do before leaving. Checked December 20, 2026."
 sidebar_position: 8
 last_update:
   date: 2026-12-20

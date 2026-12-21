@@ -1,0 +1,98 @@
+{
+  "id": "pregnancypal",
+  "name": "Pregnancy Pal",
+  "alternateNames": ["PregnancyPal"],
+  "kind": "product",
+  "tagline": "Everything you’d carry to the clinic, kept in one record.",
+  "definition": "Pregnancy Pal is one record for before, during and after pregnancy, for you and your partner.",
+  "description": "Pregnancy Pal keeps periods, visits, medication, kicks, feeds and vaccines in one record you can share with your partner. It suggests; your doctor advises.",
+  "primaryKeyword": "pregnancy record",
+  "secondaryKeywords": [
+    "pregnancy tracker you can share with your partner",
+    "kick counter and contraction log",
+    "pregnancy visit report for your doctor",
+    "period and fertile-day tracker",
+    "baby feed and vaccination record"
+  ],
+  "audience": "Someone planning a pregnancy, pregnant or recently given birth, and the partner she chooses to share her record with.",
+  "category": "HealthApplication",
+  "platforms": ["Web browser", "Android"],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "features": "/features",
+    "about": "/about",
+    "changelog": "https://pregnancypal-docs.aoneahsan.com/docs/developers/changelog/",
+    "ecosystem": "/ecosystem",
+    "compare": "/compare",
+    "faq": "/faq",
+    "contact": "/contact",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    { "name": "Free", "price": 0, "currency": "USD", "unit": null, "includes": "The everyday record, 5 reminders, export and deletion" },
+    { "name": "Plus", "price": 3.99, "currency": "USD", "unit": "month", "includes": "Visit reports, PDF records, all of your history and 25 reminders" },
+    { "name": "Family", "price": 6.99, "currency": "USD", "unit": "month", "includes": "Everything in Plus and a seat for your partner" }
+  ],
+  "releaseDate": "2024",
+  "version": "",
+  "themeColor": "#3a0f33",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": ["https://github.com/aoneahsan", "https://www.linkedin.com/in/aoneahsan"]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icon-512.png",
+    "og": "/og/pregnancy-pal.png",
+    "screenshots": ["/how/how-1-phone-orchid-light.webp", "/how/how-3-phone-orchid-light.webp", "/how/how-6-phone-orchid-light.webp"]
+  },
+  "alternatives": [
+    { "name": "Flo", "comparePath": "/compare/flo", "factsCheckedOn": "2026-12-20" },
+    { "name": "Clue", "comparePath": "/compare/clue", "factsCheckedOn": "2026-12-20" },
+    { "name": "Ovia", "comparePath": "/compare/ovia", "factsCheckedOn": "2026-12-20" },
+    { "name": "What to Expect", "comparePath": "/compare/what-to-expect", "factsCheckedOn": "2026-12-20" },
+    { "name": "BabyCenter", "comparePath": "/compare/babycenter", "factsCheckedOn": "2026-12-20" },
+    { "name": "The Bump", "comparePath": "/compare/the-bump", "factsCheckedOn": "2026-12-20" },
+    { "name": "Pregnancy+", "comparePath": "/compare/pregnancy-plus", "factsCheckedOn": "2026-12-20" },
+    { "name": "Nurture by Glow", "comparePath": "/compare/nurture", "factsCheckedOn": "2026-12-20" },
+    { "name": "Sprout", "comparePath": "/compare/sprout", "factsCheckedOn": "2026-12-20" },
+    { "name": "Huckleberry", "comparePath": "/compare/huckleberry", "factsCheckedOn": "2026-12-20" },
+    { "name": "Stardust", "comparePath": "/compare/stardust", "factsCheckedOn": "2026-12-20" }
+  ],
+  "facts": [
+    { "label": "Price", "value": "Free; Plus $3.99 a month; Family $6.99 a month", "source": "/pricing", "checkedOn": "2026-12-21" },
+    { "label": "Where it runs", "value": "Any modern browser, and Android from Google Play", "source": "/apps", "checkedOn": "2026-12-21" },
+    { "label": "Medical advice", "value": "None: it keeps a record and can make suggestions; a doctor gives advice", "source": "/about", "checkedOn": "2026-12-21" }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/auth", "/claim", "/onboarding", "/error", "/error-401", "/error-403", "/error-404", "/error-500",
+    "/dashboard", "/tracking", "/appointments", "/report", "/period", "/fertility", "/baby", "/wellness",
+    "/diet-plan", "/exercise", "/education", "/suggestions", "/speak", "/community", "/profile", "/invite",
+    "/billing", "/feedback", "/admin", "/white-label/thank-you", "/oauth", "/developers/confirm"
+  ],
+  "locales": ["en"],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://pregnancypal.aoneahsan.com",
+      "indexNowKey": "108c1e9ef641ea7c5ba531cfb83528d5",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://pregnancypal-docs.aoneahsan.com",
+      "indexNowKey": "108c1e9ef641ea7c5ba531cfb83528d5",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

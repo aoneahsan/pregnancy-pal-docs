@@ -1,6 +1,6 @@
 ---
 title: "Pregnancy Pal for developers"
-description: "Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your own server or your calendar, and what an outside app can never touch."
+description: "Reach your own Pregnancy Pal record from a script, an assistant such as Claude or ChatGPT, your server or a calendar, and what an outside app can never touch."
 last_update:
   date: 2026-11-21
   author: Ahsan Mahmood

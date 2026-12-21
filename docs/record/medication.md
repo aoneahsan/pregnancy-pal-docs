@@ -1,6 +1,6 @@
 ---
 title: "Medication"
-description: "Copy a prescription, tick each dose, fix a day you forgot, and see how reminders count. Pregnancy Pal never suggests or checks an amount."
+description: "Copy a prescription, tick each dose, fix a day you forgot and see how reminders count, with a worked example. Pregnancy Pal never suggests or checks an amount."
 sidebar_position: 4
 last_update:
   date: 2026-12-20

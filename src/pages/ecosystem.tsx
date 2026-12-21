@@ -8,8 +8,9 @@ import styles from '@site/src/components/MoreFromZaions/styles.module.css';
 import {ECOSYSTEM, MAIN_ECOSYSTEM} from '@site/src/data/ecosystem';
 import {OWNER_URL, PERSON, PROJECT_PAGE_URL, PUBLISHER} from '@site/src/data/publisher';
 
-const TITLE = 'More from Zaions, with the docs for each';
-const DESCRIPTION = 'Every other product from the makers of Pregnancy Pal, one line on each, with a link to the site and to its docs where it has them.';
+const TITLE = 'More from Zaions, with docs for each';
+const DESCRIPTION =
+  'Every other product from the makers of Pregnancy Pal, with one line on what each does and a link to its website, and to its own docs where it has them.';
 
 /** `/ecosystem`: every other product Zaions shows, the main ones first. */
 export default function Ecosystem(): ReactNode {

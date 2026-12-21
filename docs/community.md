@@ -1,6 +1,6 @@
 ---
 title: "Community"
-description: "Small rooms by stage. Read without posting, report or block anyone, and posts telling people to change treatment come down."
+description: "Small rooms by stage. Read without posting, post with your first name and week, report or block anyone, and posts telling people to change treatment come down."
 sidebar_position: 6
 last_update:
   date: 2026-11-21

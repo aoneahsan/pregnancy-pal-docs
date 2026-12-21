@@ -1,0 +1,10 @@
+{
+  "project": "pregnancypal",
+  "note": "Pages outside pregnancypal-docs.aoneahsan.com that link to it. `live` means the link was read in the page's HTML on `checked`. Nothing here is bought or exchanged.",
+  "links": [
+    { "source": "https://aoneahsan.com/", "target": "https://pregnancypal-docs.aoneahsan.com", "rel": "follow", "status": "live", "checked": "2026-12-21" },
+    { "source": "https://zaions.com/", "target": "https://pregnancypal-docs.aoneahsan.com", "rel": "follow", "status": "live", "checked": "2026-12-21" },
+    { "source": "https://aoneahsan.com/ecosystem/pregnancypal", "target": "https://pregnancypal-docs.aoneahsan.com", "rel": "follow", "status": "live", "checked": "2026-12-21" },
+    { "source": "https://zaions.com/ecosystem/pregnancypal", "target": "https://pregnancypal-docs.aoneahsan.com", "rel": "follow", "status": "live", "checked": "2026-12-21" }
+  ]
+}

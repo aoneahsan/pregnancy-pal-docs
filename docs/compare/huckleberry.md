@@ -1,5 +1,6 @@
 ---
-title: "Moving from Huckleberry to Pregnancy Pal"
+title: "From Huckleberry to Pregnancy Pal"
+sidebar_label: "Moving from Huckleberry to Pregnancy Pal"
 description: "Huckleberry is for baby sleep, and we do not do sleep plans. When to use it, when to use Pregnancy Pal, and how feeds carry on. Last checked December 20, 2026."
 sidebar_position: 10
 last_update:

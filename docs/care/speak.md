@@ -1,5 +1,6 @@
 ---
-title: "Speak"
+title: "Speak: say it, check it, save it"
+sidebar_label: "Speak"
 description: "Say a weight, a symptom or a feed out loud and check the draft before it is saved. What gets sent, what is deleted after 24 hours, and the monthly count."
 sidebar_position: 6
 last_update:

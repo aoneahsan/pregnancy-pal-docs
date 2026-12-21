@@ -1,6 +1,7 @@
 ---
-title: "What's delivered with a licence or a buyout"
-description: "What each platform in a Pregnancy Pal white-label licence covers, what the buyout hands over, and what stays with us."
+title: "What a licence or a buyout delivers"
+sidebar_label: "What's delivered with a licence or a buyout"
+description: "What each platform in a Pregnancy Pal white-label licence covers, what a licence doesn't include, what the buyout hands over, and what stays with us."
 sidebar_position: 2
 last_update:
   date: 2026-11-13

@@ -1,6 +1,7 @@
 ---
-title: "Moving from What to Expect to Pregnancy Pal"
-description: "What to Expect is mostly for reading and asking other parents. Pregnancy Pal is for writing things down. How to use either, or both. Last checked December 20, 2026."
+title: "From What to Expect to Pregnancy Pal"
+sidebar_label: "Moving from What to Expect to Pregnancy Pal"
+description: "What to Expect is mostly for reading and asking other parents; Pregnancy Pal is for writing things down. Using either, or both. Checked December 20, 2026."
 sidebar_position: 4
 last_update:
   date: 2026-12-20
