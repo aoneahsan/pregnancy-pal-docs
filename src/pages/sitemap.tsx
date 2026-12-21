@@ -18,6 +18,7 @@ export default function DocsSitemap(): ReactNode {
           <li><Link to="/apps">Get Pregnancy Pal</Link>: the web app, the Android app and these docs.</li>
           <li><Link to="/feed">What’s new in the docs</Link>: which pages changed, and when.</li>
           <li><Link to="/ecosystem">More from Zaions</Link>: the other products from the people who make Pregnancy Pal.</li>
+          <li><Link to="/about-developer">About the developer</Link>: who builds Pregnancy Pal, and the dates it got here.</li>
         </ul>
       </main>
     </Layout>

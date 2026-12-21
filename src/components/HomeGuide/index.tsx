@@ -4,6 +4,8 @@ import Heading from '@theme/Heading';
 import Questions from '@site/src/components/Questions';
 import {platformHref} from '@site/src/data/platforms';
 import {HOME_UPDATED} from '@site/src/data/home';
+import {AWeek, FirstTenMinutes, HowItFits, PartnerAndBaby, Reminders} from './HomeWalk';
+import {AboutDocs, DataAndOthers, Fixes, NoSignal, SpeakAndSuggestions, Words} from './HomeReference';
 import styles from './styles.module.css';
 
 const APP_URL = platformHref('web');
@@ -29,7 +31,7 @@ export default function HomeGuide(): ReactNode {
     <>
       <section className={styles.section}>
         <div className={styles.inner}>
-          <Heading as="h2" className={styles.title}>What you&rsquo;ll find here</Heading>
+          <Heading as="h2" id="what-youll-find-here" className={styles.title}>What you&rsquo;ll find here</Heading>
           <div className={styles.prose}>
             <p>
               <Link href={APP_URL}>Pregnancy Pal</Link> is a place to write down a pregnancy as it happens: the due date,
@@ -61,7 +63,7 @@ export default function HomeGuide(): ReactNode {
 
       <section className={`${styles.section} ${styles.butter}`}>
         <div className={styles.inner}>
-          <Heading as="h2" className={styles.title}>Start here</Heading>
+          <Heading as="h2" id="start-here" className={styles.title}>Start here</Heading>
           <ol className={styles.steps}>
             <li><Link to="/docs/getting-started/sign-in">Sign in and set your dates</Link>. Use the due date your clinic gave you, or the first day of your last period.</li>
             <li><Link to="/docs/record/visits">Add your next appointment</Link>, with a reminder and one thing you want to ask.</li>
@@ -74,7 +76,7 @@ export default function HomeGuide(): ReactNode {
 
       <section className={styles.section}>
         <div className={styles.inner}>
-          <Heading as="h2" className={styles.title}>Popular guides</Heading>
+          <Heading as="h2" id="popular-guides" className={styles.title}>Popular guides</Heading>
           <ul className={styles.guides}>
             {GUIDES.map((guide) => <li key={guide.to}><Link to={guide.to}>{guide.title}</Link>: {guide.text}</li>)}
           </ul>
@@ -82,9 +84,20 @@ export default function HomeGuide(): ReactNode {
         </div>
       </section>
 
+      <FirstTenMinutes />
+      <AWeek />
+      <HowItFits />
+      <Reminders />
+      <PartnerAndBaby />
+      <NoSignal />
+      <SpeakAndSuggestions />
+      <Words />
+      <Fixes />
+      <DataAndOthers />
+
       <section className={`${styles.section} ${styles.butter}`}>
         <div className={`${styles.inner} ${styles.questions}`}>
-          <Heading as="h2" className={styles.title}>Questions before you start</Heading>
+          <Heading as="h2" id="questions-before-you-start" className={styles.title}>Questions before you start</Heading>
           <Questions set="home" />
           <p>
             There are more in <Link to="/docs/help/faq">questions people ask</Link>, or you can{' '}
@@ -93,6 +106,8 @@ export default function HomeGuide(): ReactNode {
           <p>If you&rsquo;re worried about your health or your baby, call your doctor or midwife. Don&rsquo;t wait for an answer from us.</p>
         </div>
       </section>
+
+      <AboutDocs />
     </>
   );
 }

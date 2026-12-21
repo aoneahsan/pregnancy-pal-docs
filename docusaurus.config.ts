@@ -278,6 +278,7 @@ const config: Config = {
           items: [
             { label: 'The Pregnancy Pal project page', href: PROJECT_PAGE_URL },
             { label: 'More from Zaions', to: '/ecosystem' },
+            { label: 'About the developer', to: '/about-developer' },
             { label: 'Portfolio', href: AUTHOR_URL },
             { label: 'LinkedIn', href: AUTHOR_LINKEDIN },
             { label: 'GitHub', href: ORG_GITHUB },
@@ -286,7 +287,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Pregnancy Pal. Built and maintained by <a href="${AUTHOR_URL}" target="_blank" rel="noopener">Ahsan Mahmood</a>. Documentation licensed under MIT.`,
+      copyright: `PregnancyPal — developed with love by the Zaions team. © ${new Date().getFullYear()} Pregnancy Pal. Built and maintained by <a href="${AUTHOR_URL}" target="_blank" rel="noopener">Ahsan Mahmood</a>. Documentation licensed under MIT.`,
     },
     prism: {
       theme: prismThemes.github,

@@ -79,3 +79,4 @@ Pregnancy Pal is made by Zaions (https://zaions.com), founded by Ahsan Mahmood (
 
 - [The Pregnancy Pal project page](https://aoneahsan.com/projects/com.aoneahsan.pregnancypal): what it is and how it was made, on his site.
 - [More from Zaions](https://pregnancypal-docs.aoneahsan.com/ecosystem/): its other products, one line each.
+- [About the developer](https://pregnancypal-docs.aoneahsan.com/about-developer/): who builds Pregnancy Pal, what he meant it to be, and its dated journey.

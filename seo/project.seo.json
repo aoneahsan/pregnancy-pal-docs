@@ -35,7 +35,7 @@
     { "name": "Plus", "price": 3.99, "currency": "USD", "unit": "month", "includes": "Visit reports, PDF records, all of your history and 25 reminders" },
     { "name": "Family", "price": 6.99, "currency": "USD", "unit": "month", "includes": "Everything in Plus and a seat for your partner" }
   ],
-  "releaseDate": "2024",
+  "releaseDate": "2025-11-08",
   "version": "",
   "themeColor": "#3a0f33",
   "author": {
