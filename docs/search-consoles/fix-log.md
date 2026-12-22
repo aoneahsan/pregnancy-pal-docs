@@ -3,6 +3,15 @@
 Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest first. Not published: excluded in
 `docusaurus.config.ts`. The audit session retests with the commands under **Retest**.
 
+## Page speed on the home page · 2026-12-23
+
+Status: live since 2026-12-23. The live speed check is still to be repeated on a quiet machine.
+
+The live gate failed SEO-34 on `/` (blocking time 367 ms). React now has a file of its own, the code highlighter comes
+only with a code block, links on screen are fetched one at a time, the two typefaces are preloaded and declared once in
+the head, and a long page's lower blocks are laid out as they come near. Start-up script: 513,969 to 402,544 bytes
+(159 to 125 KB compressed).
+
 ## pregnancy-pal-docs#1: compare pages brought up to the refreshed facts · 2026-12-20
 
 Status: live-verified 2026-12-20, google-pending. Commit `9433fd6`, gh-pages `69a8dbd9`. The 11 compare pages are

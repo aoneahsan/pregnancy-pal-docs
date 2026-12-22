@@ -1,5 +1,4 @@
-@font-face { font-family: "Gloock"; src: url("/fonts/gloock-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Atkinson Next"; src: url("/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+/* Gloock and Atkinson Next are declared in the page head (docusaurus.config.ts, FACES). */
 
 /* The app's Afterglow tokens, so the docs read as the same product. */
 :root {
@@ -20,7 +19,7 @@
   --ifm-background-surface-color: var(--milk);
   --ifm-font-color-base: var(--night);
   --ifm-heading-color: var(--night);
-  --ifm-font-family-base: 'Atkinson Next', system-ui, sans-serif;
+  --ifm-font-family-base: 'Atkinson Next', sans-serif;
   --ifm-heading-font-family: Gloock, Georgia, serif;
   --ifm-heading-font-weight: 400;
   --ifm-navbar-background-color: var(--milk);
@@ -52,3 +51,8 @@
 .footer__copyright a { color: inherit; }
 .markdown h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
 .markdown td, .markdown th { vertical-align: top; }
+
+/* A page here is long, and a phone laid all of it out before showing the top. What starts below the first screens is
+   laid out as it comes near. Headings are not held back: links and the contents list aim at them. */
+.markdown > :nth-child(n + 14):not(h2, h3, h4) { content-visibility: auto; contain-intrinsic-size: auto 6rem; }
+.theme-layout-footer { content-visibility: auto; contain-intrinsic-size: auto 24rem; }

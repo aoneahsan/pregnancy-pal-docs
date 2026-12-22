@@ -5,6 +5,8 @@ import { OTHER_PLATFORMS, platformHref } from './src/data/platforms';
 import { PROJECT_PAGE_URL, publisherGraph } from './src/data/publisher';
 import { seoRedirects } from './plugins/seo-redirects';
 import noLocalPaths from './plugins/no-local-paths';
+import noGlobalHighlighter from './plugins/no-global-highlighter';
+import reactApart from './plugins/react-apart';
 
 const SITE_TITLE = 'Pregnancy Pal Docs';
 const SITE_TAGLINE =
@@ -18,6 +20,15 @@ const AUTHOR_NAME = 'Ahsan Mahmood';
 const AUTHOR_URL = 'https://aoneahsan.com';
 const AUTHOR_EMAIL = 'aoneahsan@gmail.com';
 const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/aoneahsan';
+
+/**
+ * The app's two typefaces. They are declared in the head, not in custom.css: the bundler gives a stylesheet's font a
+ * second address, so a preloaded file would be fetched twice and the page laid out again when the late copy arrived.
+ */
+const FACES = [
+  { family: 'Gloock', file: 'gloock-latin-400-normal', weight: '400' },
+  { family: 'Atkinson Next', file: 'atkinson-hyperlegible-next-latin-wght-normal', weight: '200 800' },
+];
 
 const config: Config = {
   title: SITE_TITLE,
@@ -86,8 +97,12 @@ const config: Config = {
     ],
   ],
 
+  clientModules: ['./src/clientModules/quietPrefetch.ts'],
+
   plugins: [
     noLocalPaths,
+    reactApart,
+    noGlobalHighlighter,
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -167,6 +182,15 @@ const config: Config = {
   ],
 
   headTags: [
+    ...FACES.map(({ file }) => ({
+      tagName: 'link',
+      attributes: { rel: 'preload', href: `${BASE_URL}fonts/${file}.woff2`, as: 'font', type: 'font/woff2', crossorigin: 'anonymous' },
+    })),
+    {
+      tagName: 'style',
+      attributes: {},
+      innerHTML: FACES.map(({ family, file, weight }) => `@font-face{font-family:'${family}';src:url('${BASE_URL}fonts/${file}.woff2') format('woff2');font-weight:${weight};font-style:normal;font-display:swap}`).join(''),
+    },
     { tagName: 'meta', attributes: { name: 'yandex-verification', content: 'bfb02722189028cf' } },
     // Author + theme color
     { tagName: 'meta', attributes: { name: 'author', content: AUTHOR_NAME } },
