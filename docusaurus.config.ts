@@ -97,7 +97,7 @@ const config: Config = {
     ],
   ],
 
-  clientModules: ['./src/clientModules/quietPrefetch.ts'],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
 
   plugins: [
     noLocalPaths,

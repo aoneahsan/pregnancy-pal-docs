@@ -12,6 +12,13 @@ only with a code block, links on screen are fetched one at a time, the two typef
 the head, and a long page's lower blocks are laid out as they come near. Start-up script: 513,969 to 402,544 bytes
 (159 to 125 KB compressed).
 
+The first release of this (`e3fd4f4`) put the code blocks of 4 pages at the end of the served HTML, where a script moved
+them into place. The code block now loads without waiting, so every page is served with its code where it is read.
+
+Section links on a phone: a link past the held-back blocks could land about 100 px low, because those blocks still had
+guessed heights. The whole page is now laid out the moment a section link is followed (`wholePageForLinks.ts`).
+30 links on the longest pages, clicked at 390 px: none is off now.
+
 ## pregnancy-pal-docs#1: compare pages brought up to the refreshed facts · 2026-12-20
 
 Status: live-verified 2026-12-20, google-pending. Commit `9433fd6`, gh-pages `69a8dbd9`. The 11 compare pages are
