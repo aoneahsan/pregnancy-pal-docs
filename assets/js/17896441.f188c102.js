@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkpregnancy_pal_docs=globalThis.webpackChunkpregnancy_pal_docs||[]).push([[8401],{6334(e,n,l){l.d(n,{A:()=>r});var s=l(6540),a=l(4848);const c=(0,s.lazy)(()=>Promise.all([l.e(1869),l.e(9403)]).then(l.bind(l,9403)));function r(e){return(0,a.jsx)(s.Suspense,{fallback:(0,a.jsx)("pre",{children:e.children}),children:(0,a.jsx)(c,{...e})})}}}]);
