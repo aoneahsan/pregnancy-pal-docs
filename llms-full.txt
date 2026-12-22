@@ -1265,7 +1265,6 @@ Press Remove , then press again. It stops working straight away.
 
 ```
 curl -s "https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1/token" \
-
 -H "Authorization: Bearer $PP_KEY"
 ```
 
@@ -1273,19 +1272,12 @@ The answer names the kind of credential and its scopes:
 
 ```
 {
-
 "data": {
-
 "kind": "pat",
-
 "user_id": "…",
-
 "client_id": null,
-
 "scopes": ["visits:read", "visits:write"]
-
 }
-
 }
 ```
 
@@ -1306,7 +1298,6 @@ The API answers at one base URL, takes an access key as a bearer token and answe
 
 ```
 BASE=https://glmjdzqcparrcykstllr.supabase.co/functions/v1/api/v1
-
 PP_KEY=pp_pat_your_key_here
 ```
 
@@ -1314,7 +1305,6 @@ Every example below uses those two. The OpenAPI document needs no key, and neith
 
 ```
 curl -s "$BASE/openapi.json"
-
 curl -s "$BASE/openapi.md"
 ```
 
@@ -1334,23 +1324,14 @@ One record is wrapped in data . A list adds meta :
 
 ```
 {
-
 "data": [
-
 {
-
 "id": "…",
-
 "body": "Can I keep swimming in the third trimester?",
-
 "created_at": "2026-11-21T08:02:11.401Z"
-
 }
-
 ],
-
 "meta": { "next_cursor": null, "limit": 20 }
-
 }
 ```
 
@@ -1362,17 +1343,11 @@ Every error has the same shape. correlation_id lets us find the request in our l
 
 ```
 {
-
 "error": {
-
 "code": "invalid_token",
-
 "message": "The credential is missing, invalid, expired or revoked.",
-
 "correlation_id": "req_e179961729fddfc7"
-
 }
-
 }
 ```
 
@@ -1395,7 +1370,6 @@ A list returns 20 records unless you ask for between 1 and 50 with limit . When 
 
 ```
 curl -s "$BASE/readings?limit=50&sort=occurred_at" -H "Authorization: Bearer $PP_KEY"
-
 curl -s "$BASE/readings?limit=50&sort=occurred_at&cursor=CURSOR_FROM_META" -H "Authorization: Bearer $PP_KEY"
 ```
 
@@ -1419,7 +1393,6 @@ Fields: stage ( planning , pregnant or after ), expected_due_date , last_menstru
 curl -s "$BASE/pregnancy" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X PATCH "$BASE/pregnancy/PREGNANCY_ID" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"clinic":"Riverside Clinic"}'
 ```
 
@@ -1435,7 +1408,6 @@ Fertility notes ( /fertility_notes ): what you noticed on a day while planning: 
 curl -s "$BASE/periods?start_date.gte=2026-01-01" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X POST "$BASE/periods" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"start_date":"2026-11-18T00:00:00Z"}'
 
 curl -s "$BASE/fertility_notes?day.gte=2026-11-01" -H "Authorization: Bearer $PP_KEY"
@@ -1457,11 +1429,9 @@ Wellness days ( /wellness_days ): how a day felt, as you scored it: date , mood 
 curl -s "$BASE/readings?kind.eq=kicks&day.gte=2026-11-01" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X POST "$BASE/readings" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"kind":"kicks","day":"2026-11-21","kick_count":10}'
 
 curl -s -X POST "$BASE/wellness_logs" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"kind":"water","day":"2026-11-21","glasses":1}'
 
 curl -s -X DELETE "$BASE/readings/READING_ID" -H "Authorization: Bearer $PP_KEY"
@@ -1479,13 +1449,10 @@ Doses ( /doses ): each time you marked a dose taken or not taken: medication_id 
 curl -s "$BASE/medications" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X POST "$BASE/doses" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{"medication_id":"MEDICATION_ID","day":"2026-11-21","scheduled_time":"08:00","taken":true}'
 
 curl -s -X PATCH "$BASE/medications/MEDICATION_ID" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"removed_at":"2026-11-21T10:00:00Z"}'
 ```
 
@@ -1501,13 +1468,10 @@ Visit questions ( /visit_questions ): the questions kept for your next visit, ea
 curl -s "$BASE/appointments?date.gte=2026-11-21T00:00:00Z" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X POST "$BASE/appointments" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" \
-
 -d '{"title":"Booking visit","type":"checkup","date":"2026-12-03T09:30:00Z","duration_minutes":30,"location":"Riverside Clinic"}'
 
 curl -s -X POST "$BASE/visit_questions" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"body":"Which scans are booked after week 20?"}'
 ```
 
@@ -1519,7 +1483,6 @@ Scopes food:read , food:write , food:delete . Diet plans ( /diet_plans ): name ,
 curl -s "$BASE/diet_plans" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X PATCH "$BASE/diet_plans/PLAN_ID" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"name":"Second trimester, vegetarian"}'
 ```
 
@@ -1537,7 +1500,6 @@ Vaccinations ( /baby_vaccinations ): what the clinic gave or booked, in the clin
 curl -s "$BASE/baby_feeds?day.gte=2026-11-20" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X POST "$BASE/baby_vaccinations" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"visit_name":"Eight-week visit","status":"booked"}'
 ```
 
@@ -1551,11 +1513,9 @@ Wellness reminders ( /wellness_reminders ): one per tracker, so its id is the tr
 
 ```
 curl -s -X POST "$BASE/visit_reminders" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"appointment_id":"APPOINTMENT_ID","time":"2026-12-02T18:00:00Z"}'
 
 curl -s -X PATCH "$BASE/wellness_reminders/water" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"enabled":true,"from_time":"09:00","until_time":"18:00","every_minutes":60}'
 ```
 
@@ -1567,7 +1527,6 @@ Scopes preferences:read , preferences:write . One row, which you can read and ch
 curl -s "$BASE/preferences" -H "Authorization: Bearer $PP_KEY"
 
 curl -s -X PATCH "$BASE/preferences/PREFERENCES_ID" -H "Authorization: Bearer $PP_KEY" \
-
 -H "Content-Type: application/json" -d '{"quiet_from":"22:00","quiet_to":"07:00"}'
 ```
 
@@ -1658,13 +1617,9 @@ Open ~/.cursor/mcp.json , or create it, and add:
 
 ```
 {
-
 "mcpServers": {
-
 "pregnancy-pal": { "url": "https://glmjdzqcparrcykstllr.supabase.co/functions/v1/mcp" }
-
 }
-
 }
 ```
 
@@ -1905,21 +1860,13 @@ With Include what was written off , data holds only the record's id , its kind a
 
 ```
 {
-
 "type": "appointment.created",
-
 "timestamp": "2026-11-21T09:12:04.118Z",
-
 "data": {
-
 "id": "6f1d2c9e-41b8-4a57-9c3e-2b7a0d5e8f14",
-
 "kind": "checkup",
-
 "occurred_at": "2026-11-21T09:12:04.118412+00:00"
-
 }
-
 }
 ```
 
@@ -1938,43 +1885,24 @@ With Include what was written on , data also holds the same fields the API retur
 
 ```
 {
-
 "type": "appointment.created",
-
 "timestamp": "2026-11-21T09:12:04.118Z",
-
 "data": {
-
 "id": "6f1d2c9e-41b8-4a57-9c3e-2b7a0d5e8f14",
-
 "kind": "checkup",
-
 "occurred_at": "2026-11-21T09:12:04.118412+00:00",
-
 "title": "Booking visit",
-
 "type": "checkup",
-
 "provider": "Riverside Midwives",
-
 "location": "Riverside Clinic",
-
 "date": "2026-12-03T09:30:00+00:00",
-
 "duration_minutes": 30,
-
 "notes": null,
-
 "status": "scheduled",
-
 "cancellation_reason": null,
-
 "created_at": "2026-11-21T09:12:04.118412+00:00",
-
 "updated_at": "2026-11-21T09:12:04.118412+00:00"
-
 }
-
 }
 ```
 
@@ -2003,33 +1931,21 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 const TOLERANCE_SECONDS = 300;
 
 export function verifyPregnancyPal(secret, headers, rawBody) {
-
 const id = headers['webhook-id'];
-
 const timestamp = headers['webhook-timestamp'];
-
 const signatures = headers['webhook-signature'];
-
 if (!id || !timestamp || !signatures) return false;
-
 if (Math.abs(Date.now() / 1000 - Number(timestamp)) > TOLERANCE_SECONDS) return false;
 
 const key = Buffer.from(secret.replace(/^whsec_/, ''), 'base64');
-
 const expected = createHmac('sha256', key).update(`${id}.${timestamp}.${rawBody}`).digest();
 
 return signatures.split(' ').some((entry) => {
-
 const [version, value] = entry.split(',');
-
 if (version !== 'v1' || !value) return false;
-
 const given = Buffer.from(value, 'base64');
-
 return given.length === expected.length && timingSafeEqual(given, expected);
-
 });
-
 }
 ```
 
@@ -2039,45 +1955,29 @@ With Express, read the body raw on that route, express.raw({ type: 'application/
 
 ```
 import base64
-
 import hashlib
-
 import hmac
-
 import time
 
 TOLERANCE_SECONDS = 300
 
 def verify_pregnancy_pal(secret: str, headers: dict, raw_body: bytes) -> bool:
-
 msg_id = headers.get("webhook-id")
-
 timestamp = headers.get("webhook-timestamp")
-
 signatures = headers.get("webhook-signature")
-
 if not msg_id or not timestamp or not signatures:
-
 return False
-
 if abs(time.time() - int(timestamp)) > TOLERANCE_SECONDS:
-
 return False
 
 key = base64.b64decode(secret.removeprefix("whsec_"))
-
 signed = f"{msg_id}.{timestamp}.".encode() + raw_body
-
 expected = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
 
 for entry in signatures.split(" "):
-
 version, _, value = entry.partition(",")
-
 if version == "v1" and hmac.compare_digest(value, expected):
-
 return True
-
 return False
 ```
 
