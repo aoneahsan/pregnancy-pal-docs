@@ -30,6 +30,14 @@ const FACES = [
   { family: 'Atkinson Next', file: 'atkinson-hyperlegible-next-latin-wght-normal', weight: '200 800' },
 ];
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   title: SITE_TITLE,
   tagline: SITE_TAGLINE,
@@ -56,6 +64,8 @@ const config: Config = {
     mermaid: true,
   },
   themes: ['@docusaurus/theme-mermaid'],
+
+  customFields: { pageCount: { id: gaMeasurementId } },
 
   presets: [
     [
@@ -97,7 +107,7 @@ const config: Config = {
     ],
   ],
 
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  clientModules: ['./src/clientModules/pageCount.ts', './src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
 
   plugins: [
     noLocalPaths,
