@@ -18,8 +18,8 @@
   {
     "id": "native-update",
     "name": "Native Update",
-    "liveUrl": "https://nativeupdate.aoneahsan.com",
-    "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+    "liveUrl": "https://nativeupdate.com",
+    "docsUrl": "https://docs.nativeupdate.com",
     "main": true,
     "line": "You can use the hosted service, or run your own server to the documented contract. It updates Capacitor apps over the air."
   },
@@ -99,8 +99,8 @@
   {
     "id": "empora",
     "name": "Empora",
-    "liveUrl": "https://empora.aoneahsan.com",
-    "docsUrl": "https://empora-docs.aoneahsan.com",
+    "liveUrl": "https://emporacommerce.com",
+    "docsUrl": "https://docs.emporacommerce.com",
     "main": true,
     "line": "Modules you don’t need stay off. It’s one WordPress plugin for a WooCommerce shop, with a web dashboard for the licences."
   },
