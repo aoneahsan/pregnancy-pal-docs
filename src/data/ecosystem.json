@@ -2,16 +2,16 @@
   {
     "id": "rentparty",
     "name": "Rent Party",
-    "liveUrl": "https://rentparty.aoneahsan.com",
-    "docsUrl": "https://rentparty-docs.aoneahsan.com",
+    "liveUrl": "https://playrentparty.com",
+    "docsUrl": "https://docs.playrentparty.com",
     "main": true,
     "line": "Put the board away whenever you like. The deeds are where you left them when you come back."
   },
   {
     "id": "lifewell",
     "name": "LifeWell",
-    "liveUrl": "https://lifewell.aoneahsan.com",
-    "docsUrl": "https://lifewell-docs.aoneahsan.com",
+    "liveUrl": "https://lifewellapp.com",
+    "docsUrl": "https://docs.lifewellapp.com",
     "main": true,
     "line": "Your people come first. The sections for health, mind and life stages are there only if you want them."
   },

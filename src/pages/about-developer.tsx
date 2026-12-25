@@ -11,7 +11,7 @@ const TITLE = 'About the developer of Pregnancy Pal';
 const DESCRIPTION =
   'Ahsan Mahmood, aoneahsan online, builds Pregnancy Pal and writes these docs with the Zaions team. What he wanted the app to be, and its dates since 2025.';
 const APP_URL = platformHref('web');
-const LIFEWELL_URL = 'https://lifewell.aoneahsan.com';
+const LIFEWELL_URL = 'https://lifewellapp.com';
 
 /** Each date is from the project's git history, its release records or its store record. */
 const JOURNEY = [

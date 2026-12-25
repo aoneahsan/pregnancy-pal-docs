@@ -9,7 +9,7 @@ import {PERSON, PLANS, PROJECT_PAGE_URL, PUBLISHER} from '../src/data/publisher.
 export const TITLE_LIMIT = 70;
 const HOME_WORDS = 500;
 /** Our own hosts, whose links are always followed. Everyone else's are `nofollow`. */
-const OWN_HOST = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com)$/;
+const OWN_HOST = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com|lifewellapp\.com|playrentparty\.com|nativeupdate\.com|emporacommerce\.com)$/;
 /** Our accounts and listings on other people's hosts. The last is the host the Pregnancy Pal API answers on. */
 const OWN_PAGES = [
   'https://github.com/aoneahsan', 'https://www.linkedin.com/in/aoneahsan', 'https://www.npmjs.com/~aoneahsan',
