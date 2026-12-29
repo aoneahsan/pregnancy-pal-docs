@@ -142,7 +142,7 @@
  {
   "to": "/docs/developers/two-step-sign-in",
   "title": "Two-step sign-in",
-  "description": "Add a second step after Google to your Pregnancy Pal account: setup, ten recovery codes, a browser remembered for 7 days, a lost phone, and what support can do."
+  "description": "Add a second step after Google to your Pregnancy Pal account: setup, ten recovery codes, a browser remembered for 30 days, a lost phone, and what support can do."
  },
  {
   "to": "/docs/developers/webhooks",

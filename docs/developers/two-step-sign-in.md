@@ -1,8 +1,8 @@
 ---
 title: "Two-step sign-in"
-description: "Add a second step after Google to your Pregnancy Pal account: setup, ten recovery codes, a browser remembered for 7 days, a lost phone, and what support can do."
+description: "Add a second step after Google to your Pregnancy Pal account: setup, ten recovery codes, a browser remembered for 30 days, a lost phone, and what support can do."
 last_update:
-  date: 2026-11-21
+  date: 2026-12-29
   author: Ahsan Mahmood
 ---
 
@@ -31,7 +31,7 @@ Security shows how many are left. **Make new recovery codes** replaces the whole
 
 After Google, type the six digits for Pregnancy Pal. After five codes that don't match there's a 10-minute wait, or you can use a recovery code.
 
-**Remember this browser for 7 days** is unticked unless you tick it. Ticked, that browser asks for Google only until the week is up; signing out of it forgets it. Use it only on a browser that's yours alone. Security lists every browser that skips the code, with **Forget** on each and **Forget every browser**.
+**Remember this browser for 30 days** is unticked unless you tick it. Ticked, that browser asks for Google only until the 30 days are up; signing out of it forgets it. Use it only on a browser that's yours alone. Security lists every browser that skips the code, with **Forget** on each and **Forget every browser**.
 
 A remembered browser still asks for the six digits to show a key or a secret, and for the admin pages.
 
