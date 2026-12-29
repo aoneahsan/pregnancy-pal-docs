@@ -59,7 +59,7 @@ Your own Pregnancy Pal record from a script, an assistant (Claude, ChatGPT, Clau
 - [Assistants: Claude, ChatGPT and Cursor](https://pregnancypal-docs.aoneahsan.com/docs/developers/assistants/): Connect Claude, ChatGPT, Claude Code or Cursor to your Pregnancy Pal record through its MCP server, choose what each can reach, confirm the deletes it asks for, and disconnect it.
 - [Webhooks](https://pregnancypal-docs.aoneahsan.com/docs/developers/webhooks/): Pregnancy Pal webhooks: every event and the short payload it sends, the optional payload with what was written, Standard Webhooks verification in Node and Python, retries, and turning an address off.
 - [Calendar feed](https://pregnancypal-docs.aoneahsan.com/docs/developers/calendar-feed/): Show your Pregnancy Pal visits, medication times, due date and visit reminders in Google Calendar or on an iPhone, with plain titles or the names in your record.
-- [Two-step sign-in](https://pregnancypal-docs.aoneahsan.com/docs/developers/two-step-sign-in/): Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 7 days, a lost phone, and what support can and can't do.
+- [Two-step sign-in](https://pregnancypal-docs.aoneahsan.com/docs/developers/two-step-sign-in/): Add a second step after Google to your Pregnancy Pal account: setting it up, ten recovery codes, remembering a browser for 30 days, a lost phone, and what support can and can't do.
 - [Developers changelog](https://pregnancypal-docs.aoneahsan.com/docs/developers/changelog/): What changed in Pregnancy Pal's API, assistant server, webhooks, calendar feed and two-step sign-in, newest first.
 
 ## White-label and licensing
