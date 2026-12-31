@@ -26,3 +26,10 @@ the published static site. Recheck at the next Docusaurus, webpack and
 node-gyp release; update the parent packages and remove the `qs` resolution
 once their declared ranges incorporate the fixes. Keep the audit visible;
 do not force incompatible transitive majors into the build.
+
+## 2026-12-31: every package at its latest
+
+- **`package.json`:** 4 updated; majors: `typescript` ~6.0.3 → ~7.1.2.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
