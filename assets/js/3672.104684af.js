@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkpregnancy_pal_docs)?globalThis.webpackChunkpregnancy_pal_docs:globalThis.webpackChunkpregnancy_pal_docs=[]).push([[3672],{73672(n,a,s){s.d(a,{ascii:()=>r});var c=s(85143),e=s(94858);function r(n,a,s){const r=new c.H(0,0,s.styleCells);return e.m(r,0,0,a.text),r.ownership?.finish(0,0,[]),r.toString()}}}]);

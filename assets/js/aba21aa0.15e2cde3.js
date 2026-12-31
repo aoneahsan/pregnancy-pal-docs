@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkpregnancy_pal_docs)?globalThis.webpackChunkpregnancy_pal_docs:globalThis.webpackChunkpregnancy_pal_docs=[]).push([[5742],{27093(a){a.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"default"}')}}]);
