@@ -1823,7 +1823,7 @@ After Google, type the six digits for Pregnancy Pal. After five codes that don't
 
 Remember this browser for 30 days is unticked unless you tick it. Ticked, that browser asks for Google only until the 30 days are up; signing out of it forgets it. Use it only on a browser that's yours alone. Security lists every browser that skips the code, with Forget on each and Forget every browser .
 
-A remembered browser still asks for the six digits to show a key or a secret, and for the admin pages.
+A remembered browser still asks for the six digits to show a key or a secret.
 
 ## Losing your phone
 
@@ -1854,7 +1854,7 @@ Set up a new phone , in Security, asks for a code from the phone you have now; t
 Turn off two-step sign-in needs a code from your phone as well. Your recovery codes stop working with it, and any browser that skipped the code goes back to asking for Google only.
 
 Edit this page
-Last updated on Dec 29, 2026 by Ahsan Mahmood
+Last updated on Jan 1, 2027 by Ahsan Mahmood
 
 ---
 
